@@ -26,13 +26,15 @@
     var last = ticks.length ? ticks[ticks.length - 1] : null;
     if (last) { if (last.nextSibling !== m) last.insertAdjacentElement("afterend", m); }
     else if (p.lastElementChild !== m) p.appendChild(m);
+    var x = p.querySelectorAll(".host-extra"), at = m;
+    for (var i = 0; i < x.length; i++) { if (at.nextSibling !== x[i]) at.insertAdjacentElement("afterend", x[i]); at = x[i]; }
   }
   function mark() {
     var links = document.querySelectorAll("#category-view p > a, #alpha-view p > a");
     Array.prototype.forEach.call(links, function (a) {
       var p = a.parentNode;
       if (!p) return;
-      var have = p.querySelector(".host-mark");
+      var have = p.querySelector(".host-mark:not(.host-extra)");
       if (have) { place(p, have); return; }
       var h = hostOf(a.getAttribute("href") || "");
       if (!h) return;
@@ -51,32 +53,65 @@
     return days < 7 ? "#00ff00" : days < 30 ? "#ffff00" : days < 60 ? "#ffa500" : days < 90 ? "#ff4444" : "#888888";
   }
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
-  /* one list section per extra host, placed before the GitHub Pages section */
-  function hostList(sites, title, cls, tagColor, tagOf) {
-    var web = sites.filter(function (s) { return s.kind === "site"; });
-    if (!web.length) return;
+  /* Sites on other hosts join the normal lists: Unsorted in Category View (or the category named in CATS),
+     and their sorted spot in Alphabetical View. A site that already has a row gets an extra host mark instead. */
+  var CATS = {};
+  function key(s) { return String(s || "").toLowerCase().replace(/[^a-z0-9]/g, ""); }
+  function rowName(p) { var a = p.querySelector("a"); return a ? a.textContent.trim() : ""; }
+  function section(box, title) {
+    var hs = box.querySelectorAll("h2");
+    for (var i = 0; i < hs.length; i++) if (hs[i].textContent.trim() === title) return hs[i];
+    return null;
+  }
+  function insertSorted(box, head, row, name) {
+    var n = head ? head.nextElementSibling : box.firstElementChild;
+    while (n && n.tagName === "P" && rowName(n).toLowerCase() < name.toLowerCase()) n = n.nextElementSibling;
+    while (n && n.tagName === "DIV" && n.className.indexOf("troll-panel") >= 0) n = n.nextElementSibling;
+    box.insertBefore(row, n || null);
+  }
+  function extraMark(p, h) {
+    if (p.querySelector('.host-extra[data-h="' + h.name + '"]')) return;
+    var m = document.createElement("span");
+    m.className = "host-mark host-extra";
+    m.setAttribute("data-h", h.name);
+    m.textContent = h.mark;
+    m.title = "Also on " + h.name;
+    m.setAttribute("aria-label", m.title);
+    m.style.background = h.color;
+    p.appendChild(m);
+  }
+  function addSites(list) {
+    var web = list.filter(function (s) { return s.kind === "site"; });
     ["category-view", "alpha-view"].forEach(function (id) {
       var box = document.getElementById(id);
-      if (!box || box.querySelector("." + cls)) return;
-      var h = document.createElement("h2");
-      h.className = cls;
-      h.textContent = title;
-      var gp = box.querySelector(".gp-head");
-      if (gp) box.insertBefore(h, gp); else box.appendChild(h);
+      if (!box) return;
+      var have = {};
+      Array.prototype.forEach.call(box.querySelectorAll("p > a"), function (a) { have[key(a.textContent)] = a.parentNode; });
       web.forEach(function (s) {
+        var h = hostOf("https://" + s.domain);
+        var old = have[key(s.name)];
+        if (old) { if (!old.getAttribute("data-xhost")) { if (hostOf(old.querySelector("a").getAttribute("href") || "").name !== h.name) extraMark(old, h); } return; }
         var p = document.createElement("p");
-        p.className = "rws-row";
-        p.innerHTML = '<a href="https://' + esc(s.domain) + '" style="color:' + ageColor(s.lastDeploy) + '">' + esc(s.name) + '</a><span class="tag" style="color:' + tagColor + '">-' + esc(tagOf(s)) + '</span>';
-        box.insertBefore(p, gp || null);
+        p.setAttribute("data-xhost", h.name);
+        p.innerHTML = '<a href="https://' + esc(s.domain) + '" style="color:' + ageColor(s.lastDeploy) + '">' + esc(s.name) + '</a>';
+        if (id === "alpha-view") insertSorted(box, null, p, s.name);
+        else {
+          var head = section(box, CATS[s.name] || "Unsorted");
+          if (!head) { head = document.createElement("h2"); head.textContent = "Unsorted"; box.appendChild(head); }
+          var n = head.nextElementSibling;
+          while (n && n.tagName !== "H2") n = n.nextElementSibling;
+          box.insertBefore(p, n || null);
+        }
+        have[key(s.name)] = p;
       });
     });
   }
   function start() {
     css();
     var load = function (f) { return fetch(f + "?t=" + Math.floor(Date.now() / 600000), { cache: "no-store" }).then(function (r) { return r.ok ? r.json() : { sites: [] }; }).catch(function () { return { sites: [] }; }); };
-    Promise.all([load("railway-sites-v1.json"), load("cloudflare-sites-v1.json")]).then(function (j) {
-      hostList((j[0] && j[0].sites) || [], "Railway", "rws-head", "#7a3cff", function (s) { return s.project; });
-      hostList((j[1] && j[1].sites) || [], "Cloudflare", "cfs-head", "#f38020", function (s) { return s.type === "worker" ? "worker" : "pages"; });
+    Promise.all([load("railway-sites-v1.json"), load("cloudflare-sites-v1.json"), load("pages-v1.json")]).then(function (j) {
+      var pages = ((j[2] && j[2].sites) || []).map(function (g) { return { name: g.name, domain: String(g.url).replace(/^https?:\/\//, "").replace(/\/$/, ""), kind: "site", lastDeploy: g.built || g.pushed }; });
+      addSites(((j[0] && j[0].sites) || []).concat((j[1] && j[1].sites) || [], pages));
       mark();
     });
     var n = 0, t = setInterval(function () { mark(); if (++n > 16) clearInterval(t); }, 1500);
