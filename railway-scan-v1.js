@@ -31,7 +31,7 @@ async function get(url, ms) {
         const r = await get("https://" + domain + "/");
         code = r.status;
         const type = r.headers.get("content-type") || "";
-        kind = /text\/html/i.test(type) ? "site" : "api";
+        kind = /text\/html/i.test(type) && r.ok ? "site" : r.ok ? "api" : "error";
       } catch (e) { kind = "down"; }
       sites.push({ name: s.name, project: p.name, domain, kind, code, status: s.status, lastDeploy: (s.lastDeploy || "").slice(0, 10), repo: s.repo || null, sleeping: !!s.sleeping });
       console.log(kind, code, domain, s.name);
