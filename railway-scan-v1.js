@@ -11,7 +11,7 @@ async function get(url, ms) {
 (async () => {
   let feed;
   try { feed = await (await get(FEED, 60000)).json(); } catch (e) { console.log("Railway feed did not answer:", e.message); process.exit(1); }
-  if (!feed || !Array.isArray(feed.projects)) { console.log("Railway feed came back without projects"); process.exit(1); }
+  if (!feed || !Array.isArray(feed.projects)) { console.log("Railway feed came back without projects:", JSON.stringify(feed).slice(0, 300)); process.exit(1); }
   const sites = [];
   for (const p of feed.projects) {
     for (const s of p.services || []) {
