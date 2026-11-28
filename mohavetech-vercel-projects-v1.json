@@ -36,7 +36,7 @@
  },
  {
   "name": "2026-10-30-orange-scores",
-  "date": "2026-11-26",
+  "date": "2026-11-28",
   "aliases": [
    "2026-10-30-orange-scores.vercel.app",
    "2026-10-30-orange-scores-sudosilo2-1771s-projects.vercel.app",
@@ -683,11 +683,10 @@
  },
  {
   "name": "dronecamp",
-  "date": "2026-11-27",
+  "date": "2026-11-28",
   "aliases": [
    "dronecamp.vercel.app",
-   "dronecamp-sudosilo2-1771s-projects.vercel.app",
-   "dronecamp-git-master-sudosilo2-1771s-projects.vercel.app"
+   "dronecamp-sudosilo2-1771s-projects.vercel.app"
   ]
  },
  {
@@ -762,10 +761,11 @@
  },
  {
   "name": "field-study",
-  "date": "2026-10-08",
+  "date": "2026-11-28",
   "aliases": [
    "field-study-pi.vercel.app",
-   "field-study-sudosilo2-1771s-projects.vercel.app"
+   "field-study-sudosilo2-1771s-projects.vercel.app",
+   "field-study-git-master-sudosilo2-1771s-projects.vercel.app"
   ]
  },
  {
@@ -814,7 +814,7 @@
  },
  {
   "name": "flipcount-game",
-  "date": "2026-11-14",
+  "date": "2026-11-28",
   "aliases": [
    "flipcount-game.vercel.app",
    "flipcount-game-sudosilo2-1771s-projects.vercel.app",
@@ -911,11 +911,10 @@
  },
  {
   "name": "hire-portal",
-  "date": "2026-11-24",
+  "date": "2026-11-28",
   "aliases": [
    "hire-portal-six.vercel.app",
-   "hire-portal-sudosilo2-1771s-projects.vercel.app",
-   "hire-portal-git-main-sudosilo2-1771s-projects.vercel.app"
+   "hire-portal-sudosilo2-1771s-projects.vercel.app"
   ]
  },
  {
@@ -952,7 +951,7 @@
  },
  {
   "name": "itchy-troll",
-  "date": "2026-11-27",
+  "date": "2026-11-28",
   "aliases": [
    "itchy-troll.vercel.app",
    "itchy-troll-sudosilo2-1771s-projects.vercel.app",
@@ -1064,7 +1063,7 @@
  },
  {
   "name": "mobbyhill",
-  "date": "2026-11-18",
+  "date": "2026-11-28",
   "aliases": [
    "mobbyhill.vercel.app",
    "mobbyhill-sudosilo2-1771s-projects.vercel.app",
