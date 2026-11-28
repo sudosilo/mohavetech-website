@@ -51,31 +51,34 @@
     return days < 7 ? "#00ff00" : days < 30 ? "#ffff00" : days < 60 ? "#ffa500" : days < 90 ? "#ff4444" : "#888888";
   }
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
-  function railwayLists(sites) {
+  /* one list section per extra host, placed before the GitHub Pages section */
+  function hostList(sites, title, cls, tagColor, tagOf) {
     var web = sites.filter(function (s) { return s.kind === "site"; });
     if (!web.length) return;
     ["category-view", "alpha-view"].forEach(function (id) {
       var box = document.getElementById(id);
-      if (!box || box.querySelector(".rws-head")) return;
+      if (!box || box.querySelector("." + cls)) return;
       var h = document.createElement("h2");
-      h.className = "rws-head";
-      h.textContent = "Railway";
+      h.className = cls;
+      h.textContent = title;
       var gp = box.querySelector(".gp-head");
       if (gp) box.insertBefore(h, gp); else box.appendChild(h);
       web.forEach(function (s) {
         var p = document.createElement("p");
         p.className = "rws-row";
-        p.innerHTML = '<a href="https://' + esc(s.domain) + '" style="color:' + ageColor(s.lastDeploy) + '">' + esc(s.name) + '</a><span class="tag" style="color:#7a3cff">-' + esc(s.project) + '</span>';
+        p.innerHTML = '<a href="https://' + esc(s.domain) + '" style="color:' + ageColor(s.lastDeploy) + '">' + esc(s.name) + '</a><span class="tag" style="color:' + tagColor + '">-' + esc(tagOf(s)) + '</span>';
         box.insertBefore(p, gp || null);
       });
     });
   }
   function start() {
     css();
-    fetch("railway-sites-v1.json?t=" + Math.floor(Date.now() / 600000), { cache: "no-store" })
-      .then(function (r) { return r.ok ? r.json() : { sites: [] }; })
-      .then(function (j) { railwayLists((j && j.sites) || []); mark(); })
-      .catch(function () { mark(); });
+    var load = function (f) { return fetch(f + "?t=" + Math.floor(Date.now() / 600000), { cache: "no-store" }).then(function (r) { return r.ok ? r.json() : { sites: [] }; }).catch(function () { return { sites: [] }; }); };
+    Promise.all([load("railway-sites-v1.json"), load("cloudflare-sites-v1.json")]).then(function (j) {
+      hostList((j[0] && j[0].sites) || [], "Railway", "rws-head", "#7a3cff", function (s) { return s.project; });
+      hostList((j[1] && j[1].sites) || [], "Cloudflare", "cfs-head", "#f38020", function (s) { return s.type === "worker" ? "worker" : "pages"; });
+      mark();
+    });
     var n = 0, t = setInterval(function () { mark(); if (++n > 16) clearInterval(t); }, 1500);
   }
   if (document.readyState === "complete") setTimeout(start, 900);
