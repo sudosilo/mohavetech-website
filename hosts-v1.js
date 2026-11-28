@@ -2,7 +2,7 @@
    and a Railway section listing every Railway service that serves a web page (railway-sites-v1.json, every three hours). */
 (function () {
   var HOSTS = [
-    { test: /\.vercel\.app$|(^|\.)mohave\.wtf$/, name: "Vercel", mark: "▲", color: "#222222" },
+    { test: /\.vercel\.app$|(^|\.)mohave\.wtf$/, name: "Vercel", mark: String.fromCharCode(0x25b2), color: "#222222" },
     { test: /\.up\.railway\.app$|\.railway\.app$/, name: "Railway", mark: "R", color: "#7a3cff" },
     { test: /\.github\.io$/, name: "GitHub Pages", mark: "G", color: "#2da44e" },
     { test: /\.pages\.dev$|\.workers\.dev$/, name: "Cloudflare", mark: "C", color: "#f38020" },
