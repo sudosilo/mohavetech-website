@@ -16,15 +16,24 @@
   }
   function css() {
     var s = document.createElement("style");
-    s.textContent = ".host-mark{display:inline-block;min-width:1.1em;height:1.1em;line-height:1.1em;margin-right:4px;font-size:.72em;font-weight:700;text-align:center;border-radius:3px;color:#fff;-webkit-text-fill-color:#fff;vertical-align:.12em;font-family:system-ui,sans-serif}"
+    s.textContent = ".host-mark{display:inline-block;min-width:1.1em;height:1.1em;line-height:1.1em;margin-left:10px;font-size:.72em;font-weight:700;text-align:center;border-radius:3px;color:#fff;-webkit-text-fill-color:#fff;vertical-align:.12em;font-family:system-ui,sans-serif}"
       + ".host-mark.vercel{background:transparent!important;color:inherit;-webkit-text-fill-color:currentColor;opacity:.75}";
     document.head.appendChild(s);
+  }
+  /* the host mark goes at the end of the row, after the colored dropdown ticks */
+  function place(p, m) {
+    var ticks = p.querySelectorAll(".troll-toggle");
+    var last = ticks.length ? ticks[ticks.length - 1] : null;
+    if (last) { if (last.nextSibling !== m) last.insertAdjacentElement("afterend", m); }
+    else if (p.lastElementChild !== m) p.appendChild(m);
   }
   function mark() {
     var links = document.querySelectorAll("#category-view p > a, #alpha-view p > a");
     Array.prototype.forEach.call(links, function (a) {
       var p = a.parentNode;
-      if (!p || p.querySelector(".host-mark")) return;
+      if (!p) return;
+      var have = p.querySelector(".host-mark");
+      if (have) { place(p, have); return; }
       var h = hostOf(a.getAttribute("href") || "");
       if (!h) return;
       var m = document.createElement("span");
@@ -33,7 +42,7 @@
       m.title = "Hosted on " + h.name;
       m.setAttribute("aria-label", m.title);
       if (h.name !== "Vercel") m.style.background = h.color;
-      p.insertBefore(m, a);
+      place(p, m);
     });
   }
   function ageColor(d) {
@@ -67,7 +76,7 @@
       .then(function (r) { return r.ok ? r.json() : { sites: [] }; })
       .then(function (j) { railwayLists((j && j.sites) || []); mark(); })
       .catch(function () { mark(); });
-    var n = 0, t = setInterval(function () { mark(); if (++n > 12) clearInterval(t); }, 1500);
+    var n = 0, t = setInterval(function () { mark(); if (++n > 16) clearInterval(t); }, 1500);
   }
   if (document.readyState === "complete") setTimeout(start, 900);
   else window.addEventListener("load", function () { setTimeout(start, 900); });
