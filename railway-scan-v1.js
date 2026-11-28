@@ -10,7 +10,16 @@ async function get(url, ms) {
 
 (async () => {
   let feed;
-  try { feed = await (await get(FEED, 60000)).json(); } catch (e) { console.log("Railway feed did not answer:", e.message); process.exit(1); }
+  if (process.env.RAILWAY_TOKEN) {
+    // read Railway directly with the same code the hub's Railway tab uses
+    const handler = require("./api/railway-v1.js");
+    feed = await new Promise(done => {
+      const res = { statusCode: 200, setHeader() {}, end(body) { try { done(JSON.parse(body)); } catch (e) { done({ error: "bad answer" }); } } };
+      handler({}, res);
+    });
+  } else {
+    try { feed = await (await get(FEED, 60000)).json(); } catch (e) { console.log("Railway feed did not answer:", e.message); process.exit(1); }
+  }
   if (!feed || !Array.isArray(feed.projects)) { console.log("Railway feed came back without projects:", JSON.stringify(feed).slice(0, 300)); process.exit(1); }
   const sites = [];
   for (const p of feed.projects) {

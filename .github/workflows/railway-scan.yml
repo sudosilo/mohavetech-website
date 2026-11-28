@@ -20,6 +20,8 @@ jobs:
         with:
           node-version: 20
       - name: Find Railway web addresses
+        env:
+          RAILWAY_TOKEN: ${{ secrets.RAILWAY_TOKEN }}
         run: node railway-scan-v1.js
       - name: Save
         run: |
