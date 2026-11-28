@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T12:28:25.702Z",
+ "generated": "2026-11-28T20:37:46.483Z",
  "sites": [
   {
    "name": "2026-11-26-green-ghostwing",
@@ -9,17 +9,17 @@
    "built": "2026-11-28",
    "source": "master",
    "status": "built",
-   "description": "Early Ghost Wing repo whose page is a tile placing map building game."
+   "description": "Aircraft game with a hangar, five aircraft, loadouts, and drone defense missions."
   },
   {
    "name": "2026-11-27-blue-familytree",
    "url": "sudosilo.github.io/2026-11-27-blue-familytree/",
    "repo": "sudosilo/2026-11-27-blue-familytree",
-   "pushed": "2026-11-27",
+   "pushed": "2026-11-28",
    "built": "2026-11-28",
    "source": "main",
    "status": "built",
-   "description": ""
+   "description": "A year by year family and career simulation with money, skills, and a growing tree."
   },
   {
    "name": "2026-11-27-purple-sodashelf",
@@ -29,14 +29,14 @@
    "built": "2026-11-28",
    "source": "main",
    "status": "built",
-   "description": "Isometric pixel soda stocking game, first build: one kiosk, one shelf, twenty sodas"
+   "description": "Isometric pixel game where you stock a soda kiosk shelf and sell to customers."
   },
   {
    "name": "bpm-finder",
    "url": "sudosilo.github.io/bpm-finder/",
    "repo": "sudosilo/bpm-finder",
-   "pushed": "2026-11-25",
-   "built": "2026-11-25",
+   "pushed": "2026-11-28",
+   "built": "2026-11-28",
    "source": "main",
    "status": "built",
    "description": "Hold a phone near a speaker and read the tempo of the music in beats per minute"
