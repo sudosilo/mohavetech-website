@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T20:37:46.483Z",
+ "generated": "2026-11-29T02:41:44.438Z",
  "sites": [
   {
    "name": "2026-11-26-green-ghostwing",
@@ -32,6 +32,26 @@
    "description": "Isometric pixel game where you stock a soda kiosk shelf and sell to customers."
   },
   {
+   "name": "2026-11-28-blue-supplydrop",
+   "url": "sudosilo.github.io/2026-11-28-blue-supplydrop/",
+   "repo": "sudosilo/2026-11-28-blue-supplydrop",
+   "pushed": "2026-11-29",
+   "built": "2026-11-29",
+   "source": "main",
+   "status": "built",
+   "description": ""
+  },
+  {
+   "name": "2026-11-28-blue-trebuchet",
+   "url": "sudosilo.github.io/2026-11-28-blue-trebuchet/",
+   "repo": "sudosilo/2026-11-28-blue-trebuchet",
+   "pushed": "2026-11-28",
+   "built": "2026-11-28",
+   "source": "main",
+   "status": "built",
+   "description": ""
+  },
+  {
    "name": "bpm-finder",
    "url": "sudosilo.github.io/bpm-finder/",
    "repo": "sudosilo/bpm-finder",
@@ -40,6 +60,16 @@
    "source": "main",
    "status": "built",
    "description": "Hold a phone near a speaker and read the tempo of the music in beats per minute"
+  },
+  {
+   "name": "dronecamp",
+   "url": "sudosilo.github.io/dronecamp/",
+   "repo": "sudosilo/dronecamp",
+   "pushed": "2026-11-28",
+   "built": "2026-11-28",
+   "source": "master",
+   "status": "built",
+   "description": "Landing page for a Part 107 drone pilot training program in northern Arizona."
   },
   {
    "name": "sudosilo.github.io",
