@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T12:42:03.533Z",
+ "generated": "2026-11-29T18:21:53.876Z",
  "sites": [
   {
    "name": "2026-11-26-green-ghostwing",
@@ -39,12 +39,22 @@
    "built": "2026-11-29",
    "source": "main",
    "status": "built",
-   "description": ""
+   "description": "Fly a freighter over drop zones and drop free fall crates with wind and night runs."
   },
   {
    "name": "2026-11-28-blue-trebuchet",
    "url": "sudosilo.github.io/2026-11-28-blue-trebuchet/",
    "repo": "sudosilo/2026-11-28-blue-trebuchet",
+   "pushed": "2026-11-29",
+   "built": "2026-11-29",
+   "source": "main",
+   "status": "built",
+   "description": "Siege launcher game with a trebuchet, bungee, onager and air cannon."
+  },
+  {
+   "name": "2026-11-28-green-buffet-tycoon",
+   "url": "sudosilo.github.io/2026-11-28-green-buffet-tycoon/",
+   "repo": "sudosilo/2026-11-28-green-buffet-tycoon",
    "pushed": "2026-11-29",
    "built": "2026-11-29",
    "source": "main",
@@ -59,7 +69,17 @@
    "built": "2026-11-29",
    "source": "gh-pages",
    "status": "built",
-   "description": ""
+   "description": "Arcade game where you steer a reticle and drop balloons on targets from the air."
+  },
+  {
+   "name": "bitfield-synth",
+   "url": "sudosilo.github.io/bitfield-synth/",
+   "repo": "sudosilo/bitfield-synth",
+   "pushed": "2026-11-28",
+   "built": "2026-11-29",
+   "source": "master",
+   "status": "built",
+   "description": "Pixel field visualizer driven by math expressions, audio, and images."
   },
   {
    "name": "bpm-finder",
@@ -75,11 +95,21 @@
    "name": "dronecamp",
    "url": "sudosilo.github.io/dronecamp/",
    "repo": "sudosilo/dronecamp",
-   "pushed": "2026-11-28",
-   "built": "2026-11-28",
+   "pushed": "2026-11-29",
+   "built": "2026-11-29",
    "source": "master",
    "status": "built",
-   "description": "Landing page for a Part 107 drone pilot training program in northern Arizona."
+   "description": "Landing page and student courseware for a Part 107 drone pilot training program."
+  },
+  {
+   "name": "pipeline-builder",
+   "url": "sudosilo.github.io/pipeline-builder/",
+   "repo": "sudosilo/pipeline-builder",
+   "pushed": "2026-11-25",
+   "built": "2026-11-29",
+   "source": "master",
+   "status": "built",
+   "description": "A stack planning tool with a builder, randomizer, diagram, and templates."
   },
   {
    "name": "sudosilo.github.io",
@@ -90,6 +120,26 @@
    "source": "main",
    "status": "built",
    "description": ""
+  },
+  {
+   "name": "termbeat",
+   "url": "sudosilo.github.io/termbeat/",
+   "repo": "sudosilo/termbeat",
+   "pushed": "2026-11-25",
+   "built": "2026-11-29",
+   "source": "main",
+   "status": "built",
+   "description": "Audio reactive terminal that reacts to music or the microphone, with themes and small games."
+  },
+  {
+   "name": "welcome-to-the-madness",
+   "url": "sudosilo.github.io/welcome-to-the-madness/",
+   "repo": "sudosilo/welcome-to-the-madness",
+   "pushed": "2026-11-25",
+   "built": "2026-11-29",
+   "source": "main",
+   "status": "built",
+   "description": "A kitchen rush game where you pull orders before they burn."
   }
  ]
 }
