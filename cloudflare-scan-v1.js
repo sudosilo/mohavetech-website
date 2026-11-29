@@ -25,7 +25,14 @@ async function probe(domain) {
   const sites = [];
   for (const a of accounts) {
     let pages = [];
-    try { pages = await cf(`/accounts/${a.id}/pages/projects?per_page=100`); } catch (e) { console.log("pages:", e.message); }
+    try {
+      for (let n = 1; n <= 20; n++) {
+        const batch = await cf(`/accounts/${a.id}/pages/projects?page=${n}`);
+        if (!batch || !batch.length) break;
+        pages = pages.concat(batch);
+        if (batch.length < 10) break;
+      }
+    } catch (e) { console.log("pages:", e.message); }
     for (const p of pages || []) {
       const domain = (p.domains || []).find(d => !/\.pages\.dev$/.test(d)) || p.subdomain || (p.name + ".pages.dev");
       const r = await probe(domain);
