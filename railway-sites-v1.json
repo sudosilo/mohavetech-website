@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T07:55:38.114Z",
+ "generated": "2026-11-29T18:16:23.173Z",
  "sites": [
   {
    "name": "access-terminal-admin",
@@ -172,7 +172,7 @@
    "domain": "fieldtwin-api-production.up.railway.app",
    "kind": "api",
    "code": 200,
-   "status": "SUCCESS",
+   "status": "SLEEPING",
    "lastDeploy": "2026-11-16",
    "repo": null,
    "sleeping": true
@@ -249,7 +249,7 @@
    "domain": "qsr-tracker-backend-production.up.railway.app",
    "kind": "api",
    "code": 200,
-   "status": "SUCCESS",
+   "status": "SLEEPING",
    "lastDeploy": "2026-10-23",
    "repo": "sudosilo/qsr-tracker-backend",
    "sleeping": true
