@@ -569,8 +569,8 @@
   "name": "control-troll",
   "date": "2026-11-29",
   "aliases": [
-   "control-troll.vercel.app",
-   "control-troll-sudosilo2-1771s-projects.vercel.app"
+   "control-troll-sudosilo2-1771s-projects.vercel.app",
+   "control-troll-git-main-sudosilo2-1771s-projects.vercel.app"
   ]
  },
  {
@@ -587,14 +587,6 @@
   "aliases": [
    "cross-venue-equivalence-engine.vercel.app",
    "cross-venue-equivalence-engine-sudosilo2-1771s-projects.vercel.app"
-  ]
- },
- {
-  "name": "cypher-wars",
-  "date": "2026-09-11",
-  "aliases": [
-   "cypher-wars.vercel.app",
-   "cypher-wars-sudosilo2-1771s-projects.vercel.app"
   ]
  },
  {
@@ -855,15 +847,6 @@
    "groundcore-nine.vercel.app",
    "groundcore-sudosilo2-1771s-projects.vercel.app",
    "groundcore-git-main-sudosilo2-1771s-projects.vercel.app"
-  ]
- },
- {
-  "name": "hackercons",
-  "date": "2026-06-15",
-  "aliases": [
-   "hackercons.vercel.app",
-   "hackercons-sudosilo2-1771s-projects.vercel.app",
-   "hackercons-sudosilo2-1771-sudosilo2-1771s-projects.vercel.app"
   ]
  },
  {
@@ -1268,7 +1251,7 @@
  },
  {
   "name": "rat-site",
-  "date": "2026-10-21",
+  "date": "2026-11-29",
   "aliases": [
    "rat-site-gilt.vercel.app",
    "rat-site-sudosilo2-1771s-projects.vercel.app",
@@ -1529,14 +1512,6 @@
    "thanks-for-watching.vercel.app",
    "thanks-for-watching-sudosilo2-1771s-projects.vercel.app",
    "thanks-for-watching-git-main-sudosilo2-1771s-projects.vercel.app"
-  ]
- },
- {
-  "name": "threat-atlas",
-  "date": "2026-09-11",
-  "aliases": [
-   "threat-atlas-two.vercel.app",
-   "threat-atlas-sudosilo2-1771s-projects.vercel.app"
   ]
  },
  {
