@@ -77,7 +77,6 @@ const baseDates = {
   "diamond-driller": "2026-11-27",
   "doctrine-duel-qx": "2026-11-28",
   "downfree-foundry": "2026-11-26",
-  "dronecamp": "2026-11-28",
   "dronesim-blue": "2026-09-11",
   "ebutuoy": "2026-11-09",
   "edmia": "2026-11-27",
