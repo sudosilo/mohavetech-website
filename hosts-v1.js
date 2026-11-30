@@ -3,10 +3,10 @@
 (function () {
   var HOSTS = [
     { test: /\.vercel\.app$|(^|\.)mohave\.wtf$/, name: "Vercel", mark: String.fromCharCode(0x25b2), color: "#222222" },
-    { test: /\.up\.railway\.app$|\.railway\.app$/, name: "Railway", mark: "R", color: "#7a3cff" },
-    { test: /\.github\.io$/, name: "GitHub Pages", mark: "G", color: "#2da44e" },
-    { test: /\.pages\.dev$|\.workers\.dev$/, name: "Cloudflare", mark: "C", color: "#f38020" },
-    { test: /\.netlify\.app$/, name: "Netlify", mark: "N", color: "#00a7b5" },
+    { test: /\.up\.railway\.app$|\.railway\.app$/, name: "Railway", mark: String.fromCodePoint(0x1f682), color: "#7a3cff", emoji: true },
+    { test: /\.github\.io$/, name: "GitHub Pages", mark: String.fromCodePoint(0x1f4c3), color: "#2da44e", emoji: true },
+    { test: /\.pages\.dev$|\.workers\.dev$/, name: "Cloudflare", mark: String.fromCodePoint(0x2601, 0xfe0f), color: "#f38020", emoji: true },
+    { test: /\.netlify\.app$/, name: "Netlify", mark: String.fromCodePoint(0x1f310), color: "#00a7b5", emoji: true },
     { test: /\.itch\.io$/, name: "itch.io", mark: "i", color: "#fa5c5c" },
     { test: /(^|\.)etsy\.com$/, name: "Etsy", mark: String.fromCodePoint(0x1f9f6), color: "#f1641e", emoji: true },
     { test: /\.myshopify\.com$|(^|\.)shop\.app$/, name: "Shopify", mark: String.fromCodePoint(0x1f6d2), color: "#5e8e3e", emoji: true },
@@ -31,7 +31,10 @@
     (gh || a).insertAdjacentElement("afterend", b);
   }
   /* store links sit with the GitHub and game controller buttons, boxed the same way */
+  /* hosts that already have their own boxed button from another script */
+  var OWN = { "GitHub Pages": ".gp-btn", "Railway": ".rw-btn", "Cloudflare": ".cf-btn" };
   function storeBtn(p, h, href) {
+    if (OWN[h.name] && p.querySelector(OWN[h.name])) return;
     if (p.querySelector('.store-btn[data-h="' + h.name + '"]')) return;
     var a = p.querySelector("a");
     if (!a) return;
@@ -80,6 +83,7 @@
     Array.prototype.forEach.call(links, function (a) {
       var p = a.parentNode;
       if (!p) return;
+      Array.prototype.forEach.call(p.querySelectorAll(".store-btn"), function (x) { var o = OWN[x.getAttribute("data-h")]; if (o && p.querySelector(o)) x.remove(); });
       var sb = p.querySelectorAll(".store-btn");
       for (var j = 0; j < sb.length; j++) { var spot = storeSpot(p); if (spot !== sb[j] && spot.nextElementSibling !== sb[j]) spot.insertAdjacentElement("afterend", sb[j]); }
       var have = p.querySelector(".host-mark:not(.host-extra)");
