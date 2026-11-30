@@ -1,0 +1,35 @@
+name: stores-scan
+# Finds every app listed on itch.io, Etsy and Shopify and saves stores-v1.json for the hub.
+# Runs every three hours and on demand. The push it makes is deployed by Vercel like any other push.
+on:
+  schedule:
+    - cron: "57 */3 * * *"
+  workflow_dispatch:
+  push:
+    branches: [master]
+    paths: [stores-scan-v1.js, .github/workflows/stores-scan.yml]
+permissions:
+  contents: write
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Find store listings
+        env:
+          ETSY_KEY: ${{ secrets.ETSY_KEY }}
+          SHOPIFY_STORE: ${{ vars.SHOPIFY_STORE }}
+        run: node stores-scan-v1.js
+      - name: Save
+        run: |
+          git config user.name "mohave-sync-bot"
+          git config user.email "mohave-sync-bot@users.noreply.github.com"
+          git add stores-v1.json
+          git diff --cached --quiet && exit 0
+          git commit -m "refresh store listings"
+          git pull --rebase origin master
+          git push

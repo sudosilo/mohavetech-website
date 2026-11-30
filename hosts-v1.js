@@ -6,7 +6,10 @@
     { test: /\.up\.railway\.app$|\.railway\.app$/, name: "Railway", mark: "R", color: "#7a3cff" },
     { test: /\.github\.io$/, name: "GitHub Pages", mark: "G", color: "#2da44e" },
     { test: /\.pages\.dev$|\.workers\.dev$/, name: "Cloudflare", mark: "C", color: "#f38020" },
-    { test: /\.netlify\.app$/, name: "Netlify", mark: "N", color: "#00a7b5" }
+    { test: /\.netlify\.app$/, name: "Netlify", mark: "N", color: "#00a7b5" },
+    { test: /\.itch\.io$/, name: "itch.io", mark: "i", color: "#fa5c5c" },
+    { test: /(^|\.)etsy\.com$/, name: "Etsy", mark: "E", color: "#f1641e" },
+    { test: /\.myshopify\.com$|(^|\.)shop\.app$/, name: "Shopify", mark: "S", color: "#5e8e3e" }
   ];
   function hostOf(href) {
     var h = "";
@@ -90,7 +93,8 @@
       web.forEach(function (s) {
         var h = hostOf("https://" + s.domain);
         var old = have[key(s.name)];
-        if (old) { if (!old.getAttribute("data-xhost")) { if (hostOf(old.querySelector("a").getAttribute("href") || "").name !== h.name) extraMark(old, h); } return; }
+        if (!old && s.store) { var k = key(s.name); for (var n in have) if (n.length >= 5 && k.indexOf(n) >= 0 && (!old || n.length > key(rowName(old)).length)) old = have[n]; }
+        if (old) { if (s.store || !old.getAttribute("data-xhost")) { if (hostOf(old.querySelector("a").getAttribute("href") || "").name !== h.name) extraMark(old, h); } return; }
         var p = document.createElement("p");
         p.setAttribute("data-xhost", h.name);
         p.innerHTML = '<a href="https://' + esc(s.domain) + '" style="color:' + ageColor(s.lastDeploy) + '">' + esc(s.name) + '</a>';
@@ -109,9 +113,9 @@
   function start() {
     css();
     var load = function (f) { return fetch(f + "?t=" + Math.floor(Date.now() / 600000), { cache: "no-store" }).then(function (r) { return r.ok ? r.json() : { sites: [] }; }).catch(function () { return { sites: [] }; }); };
-    Promise.all([load("railway-sites-v1.json"), load("cloudflare-sites-v1.json"), load("pages-v1.json")]).then(function (j) {
+    Promise.all([load("railway-sites-v1.json"), load("cloudflare-sites-v1.json"), load("pages-v1.json"), load("stores-v1.json")]).then(function (j) {
       var pages = ((j[2] && j[2].sites) || []).map(function (g) { return { name: g.name, domain: String(g.url).replace(/^https?:\/\//, "").replace(/\/$/, ""), kind: "site", lastDeploy: g.built || g.pushed }; });
-      addSites(((j[0] && j[0].sites) || []).concat((j[1] && j[1].sites) || [], pages));
+      addSites(((j[0] && j[0].sites) || []).concat((j[1] && j[1].sites) || [], pages, (j[3] && j[3].sites) || []));
       mark();
     });
     var n = 0, t = setInterval(function () { mark(); if (++n > 16) clearInterval(t); }, 1500);
