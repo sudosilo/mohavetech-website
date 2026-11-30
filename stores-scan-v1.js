@@ -3,7 +3,7 @@
 const fs = require("fs");
 const ITCH = "sudosilo.itch.io";
 const ETSY_SHOP = "mohavetech";
-const SHOPIFY = process.env.SHOPIFY_STORE || ""; // store address, like name.myshopify.com
+const SHOPIFY = process.env.SHOPIFY_STORE || "ia1hub-9v.myshopify.com"; // store address, like name.myshopify.com
 
 const day = t => (t ? new Date(t).toISOString().slice(0, 10) : null);
 const decode = s => s.replace(/&amp;/g, "&").replace(/&#39;|&#x27;/g, "'").replace(/&quot;/g, '"').replace(/&lt;/g, "<").replace(/&gt;/g, ">").trim();
