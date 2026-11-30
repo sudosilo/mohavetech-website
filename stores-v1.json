@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T08:52:35.943Z",
+ "generated": "2026-11-30T08:54:08.551Z",
  "sites": [
   {
    "name": "Tile-topia",
@@ -98,6 +98,13 @@
    "kind": "site",
    "store": "Shopify",
    "lastDeploy": "2026-11-30"
+  },
+  {
+   "name": "MobbyHill",
+   "domain": "silosurge.gumroad.com/l/xjwdxh",
+   "kind": "site",
+   "store": "Gumroad",
+   "lastDeploy": null
   }
  ]
 }
