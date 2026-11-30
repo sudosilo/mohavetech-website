@@ -4,6 +4,7 @@ const fs = require("fs");
 const ITCH = "sudosilo.itch.io";
 const ETSY_SHOP = "mohavetech";
 const GUMROAD = "silosurge.gumroad.com";
+const NEWGROUNDS = (process.env.NEWGROUNDS_USER || "sudosilo,silosurge,mohavetech").split(",");
 const SHOPIFY = process.env.SHOPIFY_STORE || "ia1hub-9v.myshopify.com"; // store address, like name.myshopify.com
 
 const day = t => (t ? new Date(t).toISOString().slice(0, 10) : null);
@@ -60,6 +61,27 @@ async function gumroad() {
   return out;
 }
 
+async function newgrounds() {
+  const out = [], seen = {};
+  for (const user of NEWGROUNDS) {
+    let html;
+    try { html = await (await get("https://" + user + ".newgrounds.com/games")).text(); } catch (e) { console.log("newgrounds " + user + ": " + e.message); continue; }
+    const re = /href="(?:https?:)?\/\/www\.newgrounds\.com\/portal\/view\/(\d+)"[^>]*?(?:title="([^"]*)")?[^>]*>([\s\S]{0,600}?)<\/a>/g;
+    let m, n = 0;
+    while ((m = re.exec(html))) {
+      if (seen[m[1]]) continue;
+      const h = m[3].match(/<h4[^>]*>([^<]+)</) || m[3].match(/alt="([^"]+)"/);
+      const name = decode(m[2] || (h && h[1]) || "");
+      if (!name) continue;
+      seen[m[1]] = 1; n++;
+      out.push({ name, domain: "www.newgrounds.com/portal/view/" + m[1], kind: "site", store: "Newgrounds", lastDeploy: null });
+    }
+    console.log("newgrounds " + user + ": " + n + " games");
+    if (n) break;
+  }
+  return out;
+}
+
 async function shopify() {
   if (!SHOPIFY) { console.log("shopify: no store address yet, skipped"); return []; }
   const out = [];
@@ -73,7 +95,7 @@ async function shopify() {
 
 (async () => {
   const sites = [];
-  for (const [name, fn] of [["itch.io", itch], ["Etsy", etsy], ["Shopify", shopify], ["Gumroad", gumroad]]) {
+  for (const [name, fn] of [["itch.io", itch], ["Etsy", etsy], ["Shopify", shopify], ["Gumroad", gumroad], ["Newgrounds", newgrounds]]) {
     try { const s = await fn(); sites.push(...s); console.log(name + ": " + s.length + " listings"); s.forEach(x => console.log("  " + x.name)); }
     catch (e) { console.log(name + ": " + e.message); }
   }
