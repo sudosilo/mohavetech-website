@@ -1,8 +1,9 @@
 /* Finds every app listed on Orange's stores and saves stores-v1.json for the hub, so each app row shows a store mark.
-   itch.io and Shopify are read from their public pages. Etsy needs an ETSY_KEY secret (keystring:shared_secret). */
+   itch.io, Shopify and Gumroad are read from their public pages. Etsy needs an ETSY_KEY secret (keystring:shared_secret). */
 const fs = require("fs");
 const ITCH = "sudosilo.itch.io";
 const ETSY_SHOP = "mohavetech";
+const GUMROAD = "silosurge.gumroad.com";
 const SHOPIFY = process.env.SHOPIFY_STORE || "ia1hub-9v.myshopify.com"; // store address, like name.myshopify.com
 
 const day = t => (t ? new Date(t).toISOString().slice(0, 10) : null);
@@ -42,6 +43,23 @@ async function etsy() {
   return out;
 }
 
+async function gumroad() {
+  const html = (await (await get("https://" + GUMROAD + "/")).text()).replace(/\\\//g, "/");
+  const slugs = [...new Set([...html.matchAll(/gumroad\.com\/l\/([A-Za-z0-9_-]+)/g)].map(m => m[1]))];
+  const out = [];
+  for (const slug of slugs) {
+    const url = GUMROAD + "/l/" + slug;
+    let name = slug;
+    try {
+      const page = await (await get("https://" + url)).text();
+      const t = page.match(/<meta[^>]+property="og:title"[^>]+content="([^"]+)"/) || page.match(/<title>([^<]+)<\/title>/);
+      if (t) name = decode(t[1]).replace(/\s*[|\-]\s*Gumroad\s*$/i, "");
+    } catch (e) {}
+    out.push({ name, domain: url, kind: "site", store: "Gumroad", lastDeploy: null });
+  }
+  return out;
+}
+
 async function shopify() {
   if (!SHOPIFY) { console.log("shopify: no store address yet, skipped"); return []; }
   const out = [];
@@ -55,7 +73,7 @@ async function shopify() {
 
 (async () => {
   const sites = [];
-  for (const [name, fn] of [["itch.io", itch], ["Etsy", etsy], ["Shopify", shopify]]) {
+  for (const [name, fn] of [["itch.io", itch], ["Etsy", etsy], ["Shopify", shopify], ["Gumroad", gumroad]]) {
     try { const s = await fn(); sites.push(...s); console.log(name + ": " + s.length + " listings"); s.forEach(x => console.log("  " + x.name)); }
     catch (e) { console.log(name + ": " + e.message); }
   }

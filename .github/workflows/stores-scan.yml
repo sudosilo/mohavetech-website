@@ -1,5 +1,5 @@
 name: stores-scan
-# Finds every app listed on itch.io, Etsy and Shopify and saves stores-v1.json for the hub.
+# Finds every app listed on itch.io, Etsy, Shopify and Gumroad and saves stores-v1.json for the hub.
 # Runs every three hours and on demand. The push it makes is deployed by Vercel like any other push.
 on:
   schedule:

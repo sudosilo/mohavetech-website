@@ -9,7 +9,8 @@
     { test: /\.netlify\.app$/, name: "Netlify", mark: "N", color: "#00a7b5" },
     { test: /\.itch\.io$/, name: "itch.io", mark: "i", color: "#fa5c5c" },
     { test: /(^|\.)etsy\.com$/, name: "Etsy", mark: "E", color: "#f1641e" },
-    { test: /\.myshopify\.com$|(^|\.)shop\.app$/, name: "Shopify", mark: "S", color: "#5e8e3e" }
+    { test: /\.myshopify\.com$|(^|\.)shop\.app$/, name: "Shopify", mark: "S", color: "#5e8e3e" },
+    { test: /(^|\.)gumroad\.com$/, name: "Gumroad", mark: "g", color: "#ff5ec8" }
   ];
   function hostOf(href) {
     var h = "";
