@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T08:40:26.655Z",
+ "generated": "2026-11-30T08:41:21.938Z",
  "sites": [
   {
    "name": "Tile-topia",
@@ -49,6 +49,55 @@
    "kind": "site",
    "store": "itch.io",
    "lastDeploy": null
+  },
+  {
+   "name": "EDMIA",
+   "domain": "ia1hub-9v.myshopify.com/products/digital-product-6",
+   "kind": "site",
+   "store": "Shopify",
+   "lastDeploy": "2026-11-30"
+  },
+  {
+   "name": "Gladhand Dockyard",
+   "domain": "ia1hub-9v.myshopify.com/products/digital-product-5",
+   "kind": "site",
+   "store": "Shopify",
+   "lastDeploy": "2026-11-30"
+  },
+  {
+   "name": "Mill-ionaire",
+   "domain": "ia1hub-9v.myshopify.com/products/digital-product-4",
+   "kind": "site",
+   "store": "Shopify",
+   "lastDeploy": "2026-11-30"
+  },
+  {
+   "name": "Sky Flow",
+   "domain": "ia1hub-9v.myshopify.com/products/digital-product-3",
+   "kind": "site",
+   "store": "Shopify",
+   "lastDeploy": "2026-11-30"
+  },
+  {
+   "name": "MobbyHill",
+   "domain": "ia1hub-9v.myshopify.com/products/digital-product-2",
+   "kind": "site",
+   "store": "Shopify",
+   "lastDeploy": "2026-11-30"
+  },
+  {
+   "name": "Packet Baron",
+   "domain": "ia1hub-9v.myshopify.com/products/digital-product-1",
+   "kind": "site",
+   "store": "Shopify",
+   "lastDeploy": "2026-11-30"
+  },
+  {
+   "name": "Tile-topia",
+   "domain": "ia1hub-9v.myshopify.com/products/digital-product",
+   "kind": "site",
+   "store": "Shopify",
+   "lastDeploy": "2026-11-30"
   }
  ]
 }
