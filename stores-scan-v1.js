@@ -82,6 +82,17 @@ async function newgrounds() {
   return out;
 }
 
+/* Stores that block scans (Newgrounds, CrazyGames): add each live game here by hand as { name, url }. */
+const MANUAL = {
+  Newgrounds: [],
+  CrazyGames: []
+};
+async function manual() {
+  const out = [];
+  for (const store in MANUAL) MANUAL[store].forEach(g => out.push({ name: g.name, domain: g.url.replace(/^https?:\/\//, ""), kind: "site", store, lastDeploy: null }));
+  return out;
+}
+
 async function shopify() {
   if (!SHOPIFY) { console.log("shopify: no store address yet, skipped"); return []; }
   const out = [];
@@ -95,7 +106,7 @@ async function shopify() {
 
 (async () => {
   const sites = [];
-  for (const [name, fn] of [["itch.io", itch], ["Etsy", etsy], ["Shopify", shopify], ["Gumroad", gumroad], ["Newgrounds", newgrounds]]) {
+  for (const [name, fn] of [["itch.io", itch], ["Etsy", etsy], ["Shopify", shopify], ["Gumroad", gumroad], ["Newgrounds", newgrounds], ["Manual", manual]]) {
     try { const s = await fn(); sites.push(...s); console.log(name + ": " + s.length + " listings"); s.forEach(x => console.log("  " + x.name)); }
     catch (e) { console.log(name + ": " + e.message); }
   }
