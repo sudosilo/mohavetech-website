@@ -80,6 +80,8 @@
   /* Sites on other hosts join the normal lists: Unsorted in Category View (or the category named in CATS),
      and their sorted spot in Alphabetical View. A site that already has a row gets an extra host mark instead. */
   var CATS = {};
+  /* store listing title to hub row, when the names differ */
+  var ALIAS = { packetbaron: "2026-11-19-orange-packets", skyflow: "skyflow-orange" };
   function key(s) { return String(s || "").toLowerCase().replace(/[^a-z0-9]/g, ""); }
   function rowName(p) { var a = p.querySelector("a"); return a ? a.textContent.trim() : ""; }
   function section(box, title) {
@@ -116,7 +118,8 @@
       web.forEach(function (s) {
         var h = hostOf("https://" + s.domain);
         var old = have[key(s.name)];
-        if (!old && s.store) { var k = key(s.name); for (var n in have) if (n.length >= 5 && k.indexOf(n) >= 0 && (!old || n.length > key(rowName(old)).length)) old = have[n]; }
+        if (!old && s.store) old = have[key(ALIAS[key(s.name)] || "")];
+        if (!old && s.store) { var k = key(s.name); for (var n in have) if (n.length >= 5 && (k.indexOf(n) >= 0 || n.indexOf(k) >= 0) && (!old || n.length > key(rowName(old)).length)) old = have[n]; }
         if (old) { if (s.store || !old.getAttribute("data-xhost")) { if (hostOf(old.querySelector("a").getAttribute("href") || "").name !== h.name) extraMark(old, h, "https://" + s.domain); } return; }
         var p = document.createElement("p");
         p.setAttribute("data-xhost", h.name);
