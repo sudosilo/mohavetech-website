@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T08:54:08.551Z",
+ "generated": "2026-11-30T09:04:03.380Z",
  "sites": [
   {
    "name": "Tile-topia",
@@ -98,6 +98,48 @@
    "kind": "site",
    "store": "Shopify",
    "lastDeploy": "2026-11-30"
+  },
+  {
+   "name": "EDMIA",
+   "domain": "silosurge.gumroad.com/l/vvqum",
+   "kind": "site",
+   "store": "Gumroad",
+   "lastDeploy": null
+  },
+  {
+   "name": "Gladhand Dockyard",
+   "domain": "silosurge.gumroad.com/l/qyote",
+   "kind": "site",
+   "store": "Gumroad",
+   "lastDeploy": null
+  },
+  {
+   "name": "Mill-ionaire",
+   "domain": "silosurge.gumroad.com/l/qepdes",
+   "kind": "site",
+   "store": "Gumroad",
+   "lastDeploy": null
+  },
+  {
+   "name": "Sky Flow",
+   "domain": "silosurge.gumroad.com/l/oiggd",
+   "kind": "site",
+   "store": "Gumroad",
+   "lastDeploy": null
+  },
+  {
+   "name": "Packet Baron",
+   "domain": "silosurge.gumroad.com/l/wqgjw",
+   "kind": "site",
+   "store": "Gumroad",
+   "lastDeploy": null
+  },
+  {
+   "name": "Tile-topia",
+   "domain": "silosurge.gumroad.com/l/vycfe",
+   "kind": "site",
+   "store": "Gumroad",
+   "lastDeploy": null
   },
   {
    "name": "MobbyHill",
