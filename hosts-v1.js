@@ -39,13 +39,18 @@
     b.type = "button";
     b.className = "store-btn";
     b.setAttribute("data-h", h.name);
-    b.textContent = h.mark;
+    b.innerHTML = '<span style="display:inline-block;width:14px;height:14px;font-size:12px;line-height:14px;text-align:center;vertical-align:middle">' + h.mark + '</span>';
     b.title = "Open " + a.textContent.trim() + " on " + h.name;
     b.setAttribute("aria-label", b.title);
-    b.style.cssText = "margin-left:8px;background:black;color:#ffffff;border:1px solid #888888;padding:1px 5px;cursor:pointer;line-height:1;font-size:14px;vertical-align:middle;";
+    b.style.cssText = "margin-left:8px;background:black;color:#ffffff;border:1px solid #888888;padding:1px 5px;cursor:pointer;line-height:1;";
     b.onclick = function () { window.open(href, "_blank", "noopener"); };
-    var tick = p.querySelector(".troll-toggle");
-    if (tick) p.insertBefore(b, tick); else p.appendChild(b);
+    storeSpot(p).insertAdjacentElement("afterend", b);
+  }
+  /* right after the GitHub, link and game controller buttons */
+  function storeSpot(p) {
+    var a = p.querySelector("a"), last = a, n = a.nextElementSibling;
+    while (n && (n.classList.contains("gh-btn") || n.classList.contains("store-btn") || (n.tagName === "BUTTON" && !n.classList.contains("troll-toggle") && /itch|link|open|visit/i.test(n.title || n.getAttribute("aria-label") || "")) || (n.tagName === "A" && n !== a && !n.classList.contains("host-mark")))) { last = n; n = n.nextElementSibling; }
+    return last;
   }
   function hostOf(href) {
     var h = "";
@@ -75,8 +80,8 @@
     Array.prototype.forEach.call(links, function (a) {
       var p = a.parentNode;
       if (!p) return;
-      var sb = p.querySelectorAll(".store-btn"), tk = p.querySelector(".troll-toggle");
-      if (tk) for (var j = 0; j < sb.length; j++) if (sb[j].compareDocumentPosition(tk) & 2) p.insertBefore(sb[j], tk);
+      var sb = p.querySelectorAll(".store-btn");
+      for (var j = 0; j < sb.length; j++) { var spot = storeSpot(p); if (spot !== sb[j] && spot.nextElementSibling !== sb[j]) spot.insertAdjacentElement("afterend", sb[j]); }
       var have = p.querySelector(".host-mark:not(.host-extra)");
       if (have) { place(p, have); return; }
       var h = hostOf(a.getAttribute("href") || "");
