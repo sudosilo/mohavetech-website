@@ -30,6 +30,23 @@
     var gh = p.querySelector(".gh-btn");
     (gh || a).insertAdjacentElement("afterend", b);
   }
+  /* store links sit with the GitHub and game controller buttons, boxed the same way */
+  function storeBtn(p, h, href) {
+    if (p.querySelector('.store-btn[data-h="' + h.name + '"]')) return;
+    var a = p.querySelector("a");
+    if (!a) return;
+    var b = document.createElement("button");
+    b.type = "button";
+    b.className = "store-btn";
+    b.setAttribute("data-h", h.name);
+    b.textContent = h.mark;
+    b.title = "Open " + a.textContent.trim() + " on " + h.name;
+    b.setAttribute("aria-label", b.title);
+    b.style.cssText = "margin-left:8px;background:black;color:#ffffff;border:1px solid #888888;padding:1px 5px;cursor:pointer;line-height:1;font-size:14px;vertical-align:middle;";
+    b.onclick = function () { window.open(href, "_blank", "noopener"); };
+    var tick = p.querySelector(".troll-toggle");
+    if (tick) p.insertBefore(b, tick); else p.appendChild(b);
+  }
   function hostOf(href) {
     var h = "";
     try { h = new URL(href, location.href).hostname; } catch (e) { return null; }
@@ -58,11 +75,14 @@
     Array.prototype.forEach.call(links, function (a) {
       var p = a.parentNode;
       if (!p) return;
+      var sb = p.querySelectorAll(".store-btn"), tk = p.querySelector(".troll-toggle");
+      if (tk) for (var j = 0; j < sb.length; j++) if (sb[j].compareDocumentPosition(tk) & 2) p.insertBefore(sb[j], tk);
       var have = p.querySelector(".host-mark:not(.host-extra)");
       if (have) { place(p, have); return; }
       var h = hostOf(a.getAttribute("href") || "");
       if (!h) return;
       if (h.name === "itch.io") { itchPad(p, a.href); return; }
+      if (h.emoji) { storeBtn(p, h, a.href); return; }
       var m = document.createElement("span");
       m.className = "host-mark" + (h.name === "Vercel" ? " vercel" : "");
       m.textContent = h.mark;
@@ -105,6 +125,7 @@
     box.insertBefore(row, n || null);
   }
   function extraMark(p, h, href) {
+    if (h.emoji) { if (href) storeBtn(p, h, href); return; }
     if (h.name === "itch.io") { if (href) itchPad(p, href); return; }
     if (p.querySelector('.host-extra[data-h="' + h.name + '"]')) return;
     var m = document.createElement(href ? "a" : "span");
