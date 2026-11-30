@@ -8,9 +8,9 @@
     { test: /\.pages\.dev$|\.workers\.dev$/, name: "Cloudflare", mark: "C", color: "#f38020" },
     { test: /\.netlify\.app$/, name: "Netlify", mark: "N", color: "#00a7b5" },
     { test: /\.itch\.io$/, name: "itch.io", mark: "i", color: "#fa5c5c" },
-    { test: /(^|\.)etsy\.com$/, name: "Etsy", mark: "E", color: "#f1641e" },
-    { test: /\.myshopify\.com$|(^|\.)shop\.app$/, name: "Shopify", mark: "S", color: "#5e8e3e" },
-    { test: /(^|\.)gumroad\.com$/, name: "Gumroad", mark: "g", color: "#ff5ec8" }
+    { test: /(^|\.)etsy\.com$/, name: "Etsy", mark: String.fromCodePoint(0x1f9f6), color: "#f1641e", emoji: true },
+    { test: /\.myshopify\.com$|(^|\.)shop\.app$/, name: "Shopify", mark: String.fromCodePoint(0x1f6d2), color: "#5e8e3e", emoji: true },
+    { test: /(^|\.)gumroad\.com$/, name: "Gumroad", mark: String.fromCodePoint(0x1f36c), color: "#ff5ec8", emoji: true }
   ];
   var PAD = '<svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" style="vertical-align:middle;fill:currentColor"><path d="M4.6 3.5h6.8c1.6 0 2.7 1 3.1 2.6l1.1 4.6c.4 1.7-.6 2.8-1.9 2.8-.9 0-1.5-.5-2-1.2l-.8-1.1H5.1l-.8 1.1c-.5.7-1.1 1.2-2 1.2-1.3 0-2.3-1.1-1.9-2.8l1.1-4.6c.4-1.6 1.5-2.6 3.1-2.6z"/><path d="M4.1 6.2h1v1.1h1.1v1h-1.1v1.1h-1V8.3H3V7.3h1.1z" fill="#000"/><circle cx="11.2" cy="6.9" r=".8" fill="#000"/><circle cx="12.6" cy="8.4" r=".8" fill="#000"/></svg><span style="display:none">itch</span>';
   /* itch.io always shows as the game controller button, the same one the Itchy Troll ledger adds */
@@ -40,6 +40,7 @@
     var s = document.createElement("style");
     s.textContent = ".host-mark{display:inline-block;min-width:1.1em;height:1.1em;line-height:1.1em;margin-left:10px;font-size:.72em;font-weight:700;text-align:center;border-radius:3px;color:#fff;-webkit-text-fill-color:#fff;vertical-align:.12em;font-family:system-ui,sans-serif}"
       + "a.host-mark{text-decoration:none;cursor:pointer}a.host-mark:hover{filter:brightness(1.15)}"
+      + ".host-mark.emoji{background:transparent!important;font-size:.95em;font-weight:400;min-width:auto;-webkit-text-fill-color:initial}"
       + ".host-mark.vercel{background:transparent!important;color:inherit;-webkit-text-fill-color:currentColor;opacity:.75}";
     document.head.appendChild(s);
   }
@@ -67,7 +68,7 @@
       m.textContent = h.mark;
       m.title = "Hosted on " + h.name;
       m.setAttribute("aria-label", m.title);
-      if (h.name !== "Vercel") m.style.background = h.color;
+      if (h.emoji) m.className += " emoji"; else if (h.name !== "Vercel") m.style.background = h.color;
       place(p, m);
     });
   }
@@ -113,7 +114,7 @@
     m.textContent = h.mark;
     m.title = href ? "Open on " + h.name : "Also on " + h.name;
     m.setAttribute("aria-label", m.title);
-    m.style.background = h.color;
+    if (h.emoji) m.className += " emoji"; else m.style.background = h.color;
     p.appendChild(m);
   }
   function addSites(list) {
