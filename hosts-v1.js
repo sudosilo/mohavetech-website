@@ -12,6 +12,24 @@
     { test: /\.myshopify\.com$|(^|\.)shop\.app$/, name: "Shopify", mark: "S", color: "#5e8e3e" },
     { test: /(^|\.)gumroad\.com$/, name: "Gumroad", mark: "g", color: "#ff5ec8" }
   ];
+  var PAD = '<svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" style="vertical-align:middle;fill:currentColor"><path d="M4.6 3.5h6.8c1.6 0 2.7 1 3.1 2.6l1.1 4.6c.4 1.7-.6 2.8-1.9 2.8-.9 0-1.5-.5-2-1.2l-.8-1.1H5.1l-.8 1.1c-.5.7-1.1 1.2-2 1.2-1.3 0-2.3-1.1-1.9-2.8l1.1-4.6c.4-1.6 1.5-2.6 3.1-2.6z"/><path d="M4.1 6.2h1v1.1h1.1v1h-1.1v1.1h-1V8.3H3V7.3h1.1z" fill="#000"/><circle cx="11.2" cy="6.9" r=".8" fill="#000"/><circle cx="12.6" cy="8.4" r=".8" fill="#000"/></svg><span style="display:none">itch</span>';
+  /* itch.io always shows as the game controller button, the same one the Itchy Troll ledger adds */
+  function itchPad(p, page) {
+    if (p.getAttribute("data-itch")) return;
+    var a = p.querySelector("a");
+    if (!a) return;
+    var name = a.textContent.trim();
+    p.setAttribute("data-itch", "1");
+    var b = document.createElement("button");
+    b.type = "button";
+    b.innerHTML = PAD;
+    b.title = "Play " + name + " on itch.io";
+    b.setAttribute("aria-label", b.title);
+    b.style.cssText = "margin-left:8px;background:black;color:#b48cf0;border:1px solid #888888;padding:1px 5px;cursor:pointer;line-height:1;";
+    b.onclick = function () { window.open(page, "_blank", "noopener"); };
+    var gh = p.querySelector(".gh-btn");
+    (gh || a).insertAdjacentElement("afterend", b);
+  }
   function hostOf(href) {
     var h = "";
     try { h = new URL(href, location.href).hostname; } catch (e) { return null; }
@@ -43,6 +61,7 @@
       if (have) { place(p, have); return; }
       var h = hostOf(a.getAttribute("href") || "");
       if (!h) return;
+      if (h.name === "itch.io") { itchPad(p, a.href); return; }
       var m = document.createElement("span");
       m.className = "host-mark" + (h.name === "Vercel" ? " vercel" : "");
       m.textContent = h.mark;
@@ -75,6 +94,7 @@
     box.insertBefore(row, n || null);
   }
   function extraMark(p, h, href) {
+    if (h.name === "itch.io") { if (href) itchPad(p, href); return; }
     if (p.querySelector('.host-extra[data-h="' + h.name + '"]')) return;
     var m = document.createElement(href ? "a" : "span");
     if (href) { m.href = href; m.target = "_blank"; m.rel = "noopener"; }
