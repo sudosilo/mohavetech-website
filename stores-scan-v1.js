@@ -65,7 +65,7 @@ async function newgrounds() {
   const out = [], seen = {};
   for (const user of NEWGROUNDS) {
     let html;
-    try { html = await (await get("https://" + user + ".newgrounds.com/games")).text(); } catch (e) { console.log("newgrounds " + user + ": " + e.message); continue; }
+    try { html = await (await get("https://" + user + ".newgrounds.com/games", { "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36", "Accept": "text/html,application/xhtml+xml", "Accept-Language": "en-US,en;q=0.9" })).text(); } catch (e) { console.log("newgrounds " + user + ": " + e.message); continue; }
     const re = /href="(?:https?:)?\/\/www\.newgrounds\.com\/portal\/view\/(\d+)"[^>]*?(?:title="([^"]*)")?[^>]*>([\s\S]{0,600}?)<\/a>/g;
     let m, n = 0;
     while ((m = re.exec(html))) {
