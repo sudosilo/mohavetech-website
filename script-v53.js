@@ -1,5 +1,5 @@
 const baseDates = {
-  "2026-10-18-orange-testbed": "2026-11-29",
+  "2026-10-18-orange-testbed": "2026-11-30",
   "2026-10-20-orange-dialbeat": "2026-11-25",
   "2026-10-22-orange-agent": "2026-11-27",
   "2026-10-23-orange-smash": "2026-11-27",
@@ -140,7 +140,7 @@ const baseDates = {
   "qsr-receipt-sim": "2026-10-08",
   "qsr-timeline": "2026-10-28",
   "rainbow-run": "2026-11-11",
-  "raineurysm": "2026-11-20",
+  "raineurysm": "2026-11-30",
   "rat-site": "2026-11-29",
   "rat30-deck": "2026-10-08",
   "repo-cloner": "2026-11-18",
