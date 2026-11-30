@@ -158,7 +158,7 @@
       web.forEach(function (s) {
         var h = hostOf("https://" + s.domain);
         var old = have[key(s.name)];
-        if (!old && s.store) old = have[key(ALIAS[key(s.name)] || "")];
+        if (!old && s.store) { var sk = key(s.name); for (var al in ALIAS) if (sk.indexOf(al) === 0) old = have[key(ALIAS[al])]; }
         if (!old && s.store) { var k = key(s.name); for (var n in have) if (n.length >= 5 && (k.indexOf(n) >= 0 || n.indexOf(k) >= 0) && (!old || n.length > key(rowName(old)).length)) old = have[n]; }
         if (old) { if (s.store || !old.getAttribute("data-xhost")) { if (hostOf(old.querySelector("a").getAttribute("href") || "").name !== h.name) extraMark(old, h, "https://" + s.domain); } return; }
         var p = document.createElement("p");
