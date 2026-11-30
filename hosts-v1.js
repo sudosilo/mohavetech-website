@@ -21,6 +21,7 @@
   function css() {
     var s = document.createElement("style");
     s.textContent = ".host-mark{display:inline-block;min-width:1.1em;height:1.1em;line-height:1.1em;margin-left:10px;font-size:.72em;font-weight:700;text-align:center;border-radius:3px;color:#fff;-webkit-text-fill-color:#fff;vertical-align:.12em;font-family:system-ui,sans-serif}"
+      + "a.host-mark{text-decoration:none;cursor:pointer}a.host-mark:hover{filter:brightness(1.15)}"
       + ".host-mark.vercel{background:transparent!important;color:inherit;-webkit-text-fill-color:currentColor;opacity:.75}";
     document.head.appendChild(s);
   }
@@ -73,13 +74,14 @@
     while (n && n.tagName === "DIV" && n.className.indexOf("troll-panel") >= 0) n = n.nextElementSibling;
     box.insertBefore(row, n || null);
   }
-  function extraMark(p, h) {
+  function extraMark(p, h, href) {
     if (p.querySelector('.host-extra[data-h="' + h.name + '"]')) return;
-    var m = document.createElement("span");
+    var m = document.createElement(href ? "a" : "span");
+    if (href) { m.href = href; m.target = "_blank"; m.rel = "noopener"; }
     m.className = "host-mark host-extra";
     m.setAttribute("data-h", h.name);
     m.textContent = h.mark;
-    m.title = "Also on " + h.name;
+    m.title = href ? "Open on " + h.name : "Also on " + h.name;
     m.setAttribute("aria-label", m.title);
     m.style.background = h.color;
     p.appendChild(m);
@@ -95,7 +97,7 @@
         var h = hostOf("https://" + s.domain);
         var old = have[key(s.name)];
         if (!old && s.store) { var k = key(s.name); for (var n in have) if (n.length >= 5 && k.indexOf(n) >= 0 && (!old || n.length > key(rowName(old)).length)) old = have[n]; }
-        if (old) { if (s.store || !old.getAttribute("data-xhost")) { if (hostOf(old.querySelector("a").getAttribute("href") || "").name !== h.name) extraMark(old, h); } return; }
+        if (old) { if (s.store || !old.getAttribute("data-xhost")) { if (hostOf(old.querySelector("a").getAttribute("href") || "").name !== h.name) extraMark(old, h, "https://" + s.domain); } return; }
         var p = document.createElement("p");
         p.setAttribute("data-xhost", h.name);
         p.innerHTML = '<a href="https://' + esc(s.domain) + '" style="color:' + ageColor(s.lastDeploy) + '">' + esc(s.name) + '</a>';
