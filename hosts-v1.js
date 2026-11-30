@@ -79,7 +79,15 @@
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
   /* Sites on other hosts join the normal lists: Unsorted in Category View (or the category named in CATS),
      and their sorted spot in Alphabetical View. A site that already has a row gets an extra host mark instead. */
-  var CATS = {};
+  var CATS = {
+    "2026-11-28-green-buffet-tycoon": "Games", "welcome-to-the-madness": "Games", "skwiglemint": "Games",
+    "termbeat": "Music and Visualizers", "bitfield-synth": "Music and Visualizers",
+    "pipeline-builder": "Tools", "dollar-stumbler": "Tools",
+    "Matop-railway": "Business and Equipment",
+    "buffet-tycoon": "Games", "2026-11-26-green-ghostwing": "Games", "2026-11-27-purple-sodashelf": "Games",
+    "2026-11-28-blue-supplydrop": "Games", "2026-11-28-blue-trebuchet": "Games", "2026-11-28-orange-balloondrop": "Games",
+    "skwiggle-mint-pin": "Backends, not for visitors", "sudosilo.github.io": "Backends, not for visitors"
+  };
   /* store listing title to hub row, when the names differ */
   var ALIAS = { packetbaron: "2026-11-19-orange-packets", skyflow: "skyflow-orange" };
   function key(s) { return String(s || "").toLowerCase().replace(/[^a-z0-9]/g, ""); }
