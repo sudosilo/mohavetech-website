@@ -104,7 +104,7 @@ const baseDates = {
   "hoofer-sync": "2026-11-14",
   "infinicanvan": "2026-11-14",
   "inkrunner": "2026-10-25",
-  "itchy-troll": "2026-11-29",
+  "itchy-troll": "2026-11-30",
   "j30p4rdy": "2026-11-01",
   "kat-chat": "2026-11-05",
   "kvs": "2026-10-10",
