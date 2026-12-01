@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T17:52:41.604Z",
+ "generated": "2026-12-01T06:04:58.742Z",
  "sites": [
   {
    "name": "access-terminal-admin",
@@ -260,7 +260,7 @@
    "domain": "qsr-tracker-backend-production.up.railway.app",
    "kind": "api",
    "code": 200,
-   "status": "SLEEPING",
+   "status": "SUCCESS",
    "lastDeploy": "2026-10-23",
    "repo": "sudosilo/qsr-tracker-backend",
    "sleeping": true
