@@ -1,5 +1,6 @@
 // Monthly reviews for mohave.wtf. Add one object per month to the top of the list.
 // Each month renders as a slide deck in monthlies.html and as a tab under Statistics.
+// Before writing a monthly review, read mohavetech-goals-v1.md and report only the goals that were hit.
 var MONTHLIES = [
   {
     id: "2026-11",
@@ -29,8 +30,8 @@ var MONTHLIES = [
         stats: [
           { value: "216", label: "real hours from 182 work sessions, up from 162 hours in October" },
           { value: "76,303", label: "lines of code in the repositories created in November" },
-          { value: "$177.91", label: "spent: $151 in subscriptions plus a $26.91 Railway bill" },
-          { value: "$0.82", label: "per real hour of coding, $2.33 per thousand new lines" }
+          { value: "$206.91", label: "spent: $151 in subscriptions, a $26.91 Railway bill and the $29 Etsy setup" },
+          { value: "$0.83", label: "net per real hour of coding after $27 earned from a Claude Team seat share and a donation" }
         ]
       },
       {
@@ -142,7 +143,7 @@ var MONTHLIES = [
         type: "title",
         kicker: "Outlook",
         heading: "From building to selling",
-        body: "Output rose again, about a third more hours and half again as many commits as October, for under $178. The work now is turning listings into sales."
+        body: "Output rose again, about a third more hours and half again as many commits as October, for $179.91 net. The work now is turning listings into sales."
       }
     ]
   },
