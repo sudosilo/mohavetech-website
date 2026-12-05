@@ -164,6 +164,7 @@ const baseDates = {
   "skwiggle": "2026-09-24",
   "skyflow-orange": "2026-11-30",
   "snapshot-engine": "2026-11-24",
+  "snug-wars": "2026-12-04",
   "spaceout": "2026-11-30",
   "spectral-engine": "2026-11-25",
   "spectrastrain": "2026-10-07",
