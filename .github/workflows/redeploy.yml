@@ -7,13 +7,16 @@ on:
   schedule:
     - cron: "41 15 * * *"
   workflow_dispatch:
-permissions:
-  contents: write
+permissions: {}
 jobs:
   redeploy:
+    permissions:
+      contents: write
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
       - uses: actions/setup-node@v4
         with:
           node-version: 20

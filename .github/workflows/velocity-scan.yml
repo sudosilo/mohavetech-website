@@ -8,14 +8,17 @@ on:
   push:
     branches: [master]
     paths: [velocity-scan-v1.js]
-permissions:
-  contents: write
+permissions: {}
 jobs:
   scan:
+    permissions:
+      contents: write
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
       - uses: actions/setup-node@v4
         with:
           node-version: 20

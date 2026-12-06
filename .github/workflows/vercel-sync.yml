@@ -8,13 +8,16 @@ on:
   push:
     branches: [master]
     paths: [.github/sync-now, .github/workflows/vercel-sync.yml]
-permissions:
-  contents: write
+permissions: {}
 jobs:
   sync:
+    permissions:
+      contents: write
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
       - uses: actions/setup-node@v4
         with:
           node-version: 20
