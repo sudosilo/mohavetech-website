@@ -1,0 +1,35 @@
+name: security-scan
+# Reads every Aikido security issue for the sudosilo repos and saves counts to security-v1.json for the Statistics tab.
+# Runs twice a day and on demand. Needs AIKIDO_CLIENT_ID and AIKIDO_CLIENT_SECRET secrets.
+on:
+  schedule:
+    - cron: "23 13,1 * * *"
+  workflow_dispatch:
+  push:
+    branches: [master]
+    paths: [security-scan-v1.js, .github/workflows/security-scan.yml]
+permissions:
+  contents: write
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Read Aikido issues
+        env:
+          AIKIDO_CLIENT_ID: ${{ secrets.AIKIDO_CLIENT_ID }}
+          AIKIDO_CLIENT_SECRET: ${{ secrets.AIKIDO_CLIENT_SECRET }}
+        run: node security-scan-v1.js
+      - name: Save
+        run: |
+          git config user.name "mohave-sync-bot"
+          git config user.email "mohave-sync-bot@users.noreply.github.com"
+          git add security-v1.json
+          git diff --cached --quiet && exit 0
+          git commit -m "refresh security counts"
+          git pull --rebase origin master
+          git push
