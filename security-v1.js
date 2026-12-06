@@ -89,7 +89,7 @@
 
   function json(u) { return fetch(u).then(function (r) { if (!r.ok) throw 0; return r.json(); }); }
   json(PW + "/log").then(function (log) {
-    data = build(log, null);
+    data = build(log, null); window.MOHAVE_SECURITY = data; try { window.dispatchEvent(new Event("mohave-security")); } catch (e) {}
     section(); lines();
     setInterval(function () { section(); lines(); }, 3000);
   }).catch(function () {});
