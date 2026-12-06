@@ -2,6 +2,12 @@
  "note": "Apps whose GitHub pushes never reached Vercel. The redeploy job links each to its repo and deploys it, a batch per day.",
  "pending": [
   {
+   "repo": "sudosilo/mohavetech-website"
+  },
+  {
+   "repo": "sudosilo/2026-10-30-orange-scores"
+  },
+  {
    "repo": "sudosilo/2026-10-30-orange-scores"
   },
   {
