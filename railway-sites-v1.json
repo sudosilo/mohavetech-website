@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T00:31:41.628Z",
+ "generated": "2026-12-06T03:38:01.450Z",
  "sites": [
   {
    "name": "2026-12-03-blue-printscout-backend",
@@ -293,8 +293,8 @@
    "domain": "qsr-tracker-backend-production.up.railway.app",
    "kind": "api",
    "code": 200,
-   "status": "SLEEPING",
-   "lastDeploy": "2026-10-23",
+   "status": "SUCCESS",
+   "lastDeploy": "2026-12-06",
    "repo": "sudosilo/qsr-tracker-backend",
    "sleeping": true
   },
@@ -348,7 +348,7 @@
    "domain": "rie-api-production.up.railway.app",
    "kind": "api",
    "code": 200,
-   "status": "SLEEPING",
+   "status": "SUCCESS",
    "lastDeploy": "2026-11-16",
    "repo": "sudosilo/rie-api",
    "sleeping": true
