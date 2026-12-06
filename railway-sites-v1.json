@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T03:38:01.450Z",
+ "generated": "2026-12-06T04:28:53.778Z",
  "sites": [
   {
    "name": "2026-12-03-blue-printscout-backend",
@@ -96,7 +96,7 @@
    "kind": "api",
    "code": 200,
    "status": "SUCCESS",
-   "lastDeploy": "2026-11-28",
+   "lastDeploy": "2026-12-06",
    "repo": "sudosilo/blue-agent",
    "sleeping": true
   },
@@ -261,7 +261,7 @@
    "kind": "error",
    "code": 404,
    "status": "SLEEPING",
-   "lastDeploy": "2026-11-01",
+   "lastDeploy": "2026-12-06",
    "repo": "sudosilo/mind-globe",
    "sleeping": true
   },
@@ -272,17 +272,6 @@
    "kind": "error",
    "code": 404,
    "status": "SUCCESS",
-   "lastDeploy": "2026-10-23",
-   "repo": null,
-   "sleeping": true
-  },
-  {
-   "name": "nota-city",
-   "project": "nota-city",
-   "domain": "nota-city-production.up.railway.app",
-   "kind": "error",
-   "code": 404,
-   "status": "FAILED",
    "lastDeploy": "2026-10-23",
    "repo": null,
    "sleeping": true
@@ -349,7 +338,7 @@
    "kind": "api",
    "code": 200,
    "status": "SUCCESS",
-   "lastDeploy": "2026-11-16",
+   "lastDeploy": "2026-12-06",
    "repo": "sudosilo/rie-api",
    "sleeping": true
   },
@@ -360,7 +349,7 @@
    "kind": "error",
    "code": 404,
    "status": "SUCCESS",
-   "lastDeploy": "2026-11-27",
+   "lastDeploy": "2026-12-06",
    "repo": "sudosilo/2026-11-25-green-starfighter",
    "sleeping": false
   },
@@ -403,7 +392,7 @@
    "domain": "stompbox-lab-api-production.up.railway.app",
    "kind": "api",
    "code": 200,
-   "status": "SLEEPING",
+   "status": "SUCCESS",
    "lastDeploy": "2026-11-08",
    "repo": null,
    "sleeping": true
