@@ -1,5 +1,5 @@
 /* Security section on the Statistics tab and a security line in each app's drop-down.
-   Reads the public fix log from patchwatch, the agent that watches Aikido, plus its /stats counts when it shares them. */
+   Reads the public fix log from patchwatch, the agent that watches Aikido. Shows fixes only; open issues are never shown. */
 (function () {
   var RED = "#cc3333", GREEN = "#2e9d4f", GRAY = "#888888";
   var SEV = [["critical", "#8b0000"], ["high", RED], ["medium", "#e07b1a"], ["low", "#d6b400"]];
@@ -89,10 +89,8 @@
 
   function json(u) { return fetch(u).then(function (r) { if (!r.ok) throw 0; return r.json(); }); }
   json(PW + "/log").then(function (log) {
-    return json(PW + "/stats").catch(function () { return null; }).then(function (st) {
-      data = build(log, st);
-      section(); lines();
-      setInterval(function () { section(); lines(); }, 3000);
-    });
+    data = build(log, null);
+    section(); lines();
+    setInterval(function () { section(); lines(); }, 3000);
   }).catch(function () {});
 })();
