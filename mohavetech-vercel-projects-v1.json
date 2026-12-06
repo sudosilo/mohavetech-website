@@ -27,7 +27,7 @@
  },
  {
   "name": "2026-10-23-orange-smash",
-  "date": "2026-11-27",
+  "date": "2026-12-05",
   "aliases": [
    "2026-10-23-orange-smash.vercel.app",
    "2026-10-23-orange-smash-sudosilo2-1771s-projects.vercel.app",
@@ -321,11 +321,20 @@
  },
  {
   "name": "2026-12-03-green-restarting",
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "aliases": [
    "2026-12-03-green-restarting.vercel.app",
    "2026-12-03-green-restarting-sudosilo2-1771s-projects.vercel.app",
    "2026-12-03-green-restarting-git-master-sudosilo2-1771s-projects.vercel.app"
+  ]
+ },
+ {
+  "name": "2026-12-05-blue-patchwatch",
+  "date": "2026-12-05",
+  "aliases": [
+   "2026-12-05-blue-patchwatch.vercel.app",
+   "2026-12-05-blue-patchwatch-sudosilo2-1771s-projects.vercel.app",
+   "2026-12-05-blue-patchwatch-git-main-sudosilo2-1771s-projects.vercel.app"
   ]
  },
  {
@@ -348,10 +357,11 @@
  },
  {
   "name": "a-canticle-for-pajamastan",
-  "date": "2026-11-28",
+  "date": "2026-12-05",
   "aliases": [
    "a-canticle-for-pajamastan.vercel.app",
-   "a-canticle-for-pajamastan-sudosilo2-1771s-projects.vercel.app"
+   "a-canticle-for-pajamastan-sudosilo2-1771s-projects.vercel.app",
+   "a-canticle-for-pajamastan-git-main-sudosilo2-1771s-projects.vercel.app"
   ]
  },
  {
@@ -616,6 +626,7 @@
   "name": "control-troll",
   "date": "2026-12-05",
   "aliases": [
+   "control-troll.vercel.app",
    "control-troll-sudosilo2-1771s-projects.vercel.app",
    "control-troll-git-main-sudosilo2-1771s-projects.vercel.app"
   ]
@@ -671,10 +682,11 @@
  },
  {
   "name": "delivery-twin",
-  "date": "2026-11-29",
+  "date": "2026-12-05",
   "aliases": [
    "delivery-twin.vercel.app",
-   "delivery-twin-sudosilo2-1771s-projects.vercel.app"
+   "delivery-twin-sudosilo2-1771s-projects.vercel.app",
+   "delivery-twin-git-master-sudosilo2-1771s-projects.vercel.app"
   ]
  },
  {
@@ -810,7 +822,7 @@
  },
  {
   "name": "field-twin-violet",
-  "date": "2026-11-25",
+  "date": "2026-12-05",
   "aliases": [
    "field-twin-violet.vercel.app",
    "field-twin-violet-sudosilo2-1771s-projects.vercel.app",
@@ -978,7 +990,7 @@
  },
  {
   "name": "kat-chat",
-  "date": "2026-11-30",
+  "date": "2026-12-05",
   "aliases": [
    "kat-chat-flame.vercel.app",
    "kat-chat-sudosilo2-1771s-projects.vercel.app",
@@ -1103,9 +1115,6 @@
   "name": "mohavetech-website",
   "date": "2026-12-05",
   "aliases": [
-   "mohave.wtf",
-   "mohavetech.wtf",
-   "mohavetech-website.vercel.app",
    "mohavetech-website-sudosilo2-1771s-projects.vercel.app",
    "mohavetech-website-git-master-sudosilo2-1771s-projects.vercel.app"
   ]
@@ -1191,7 +1200,7 @@
  },
  {
   "name": "pajamastan-warrants",
-  "date": "2026-11-30",
+  "date": "2026-12-05",
   "aliases": [
    "pajamastan-warrants.vercel.app",
    "pajamastan-warrants-sudosilo2-1771s-projects.vercel.app",
