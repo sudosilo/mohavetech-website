@@ -197,15 +197,6 @@
   ]
  },
  {
-  "name": "2026-11-25-ten-turn-machine",
-  "date": "2026-12-05",
-  "aliases": [
-   "2026-11-25-ten-turn-machine.vercel.app",
-   "2026-11-25-ten-turn-machine-sudosilo2-1771s-projects.vercel.app",
-   "2026-11-25-ten-turn-machine-git-main-sudosilo2-1771s-projects.vercel.app"
-  ]
- },
- {
   "name": "2026-11-26-orange-bingo",
   "date": "2026-11-27",
   "aliases": [
@@ -257,15 +248,6 @@
    "2026-11-27-orange-parallaxwire.vercel.app",
    "2026-11-27-orange-parallaxwire-sudosilo2-1771s-projects.vercel.app",
    "2026-11-27-orange-parallaxw-git-d02bbd-sudosilo2-1771s-projects.vercel.app"
-  ]
- },
- {
-  "name": "2026-11-27-orange-whatareyou",
-  "date": "2026-11-28",
-  "aliases": [
-   "2026-11-27-orange-whatareyou.vercel.app",
-   "2026-11-27-orange-whatareyou-sudosilo2-1771s-projects.vercel.app",
-   "2026-11-27-orange-whatareyou-git-main-sudosilo2-1771s-projects.vercel.app"
   ]
  },
  {
@@ -412,14 +394,6 @@
   ]
  },
  {
-  "name": "anthropic-percentage-pop-up-game",
-  "date": "2026-11-28",
-  "aliases": [
-   "anthropic-percentage-pop-up-game.vercel.app",
-   "anthropic-percentage-pop-up-game-sudosilo2-1771s-projects.vercel.app"
-  ]
- },
- {
   "name": "artifactium",
   "date": "2026-11-29",
   "aliases": [
@@ -451,14 +425,6 @@
   "aliases": [
    "beesim-green.vercel.app",
    "beesim-green-sudosilo2-1771s-projects.vercel.app"
-  ]
- },
- {
-  "name": "beewars",
-  "date": "2026-11-28",
-  "aliases": [
-   "beewars.vercel.app",
-   "beewars-sudosilo2-1771s-projects.vercel.app"
   ]
  },
  {
@@ -579,14 +545,6 @@
    "city-seek.vercel.app",
    "city-seek-sudosilo2-1771s-projects.vercel.app",
    "city-seek-git-main-sudosilo2-1771s-projects.vercel.app"
-  ]
- },
- {
-  "name": "cockpit-racer",
-  "date": "2026-11-29",
-  "aliases": [
-   "cockpit-racer.vercel.app",
-   "cockpit-racer-sudosilo2-1771s-projects.vercel.app"
   ]
  },
  {
