@@ -108,7 +108,7 @@
       }
     } catch (e) {}
     var pages = list(extra["pages-v1.json"]).length, rail = list(extra["railway-sites-v1.json"]).filter(function (x) { return x.kind === "site"; }).length, cf = list(extra["cloudflare-sites-v1.json"]).length;
-    var vercel = document.querySelectorAll("#alpha-view p > a").length;
+    var vercel = Array.prototype.filter.call(document.querySelectorAll("#alpha-view p > a"), function (x) { return /vercel\.app|mohave\.wtf/.test(x.href); }).length;
     h += donut("Where the apps live", [["Vercel", vercel, "#1d2330"], ["GitHub Pages", pages, "#2e9d4f"], ["Railway", rail, "#7a3cff"], ["Cloudflare", cf, "#f38020"]], [fmt(vercel + pages + rail + cf), "live sites"]);
     var stores = {}, products = {};
     list(extra["stores-v1.json"]).forEach(function (x) { stores[x.store] = (stores[x.store] || 0) + 1; products[String(x.name).toLowerCase().slice(0, 12)] = 1; });
