@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T18:19:12.695Z",
+ "generated": "2026-12-07T00:43:06.729Z",
  "sites": [
   {
    "name": "2026-11-25-ten-turn-machine",
@@ -185,8 +185,8 @@
    "name": "termbeat",
    "url": "sudosilo.github.io/termbeat/",
    "repo": "sudosilo/termbeat",
-   "pushed": "2026-11-25",
-   "built": "2026-11-29",
+   "pushed": "2026-12-06",
+   "built": "2026-12-06",
    "source": "main",
    "status": "built",
    "description": "Audio reactive terminal that reacts to music or the microphone, with themes and small games."
@@ -195,8 +195,8 @@
    "name": "welcome-to-the-madness",
    "url": "sudosilo.github.io/welcome-to-the-madness/",
    "repo": "sudosilo/welcome-to-the-madness",
-   "pushed": "2026-11-25",
-   "built": "2026-11-29",
+   "pushed": "2026-12-06",
+   "built": "2026-12-06",
    "source": "main",
    "status": "built",
    "description": "A kitchen rush game where you pull orders before they burn."
