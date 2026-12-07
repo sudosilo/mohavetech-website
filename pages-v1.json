@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T00:43:06.729Z",
+ "generated": "2026-12-07T09:04:35.076Z",
  "sites": [
   {
    "name": "2026-11-25-ten-turn-machine",
@@ -100,6 +100,16 @@
    "source": "actions",
    "status": "404",
    "description": "First proof firmware and web flasher for the ESP32-2432S028R Cheap Yellow Display board."
+  },
+  {
+   "name": "2026-12-06-orange-fairing",
+   "url": "sudosilo.github.io/2026-12-06-orange-fairing/",
+   "repo": "sudosilo/2026-12-06-orange-fairing",
+   "pushed": "2026-12-07",
+   "built": "",
+   "source": "actions",
+   "status": "404",
+   "description": ""
   },
   {
    "name": "anthropic-percentage-pop-up-game",
