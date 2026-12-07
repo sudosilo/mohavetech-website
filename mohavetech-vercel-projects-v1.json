@@ -1,7 +1,7 @@
 [
  {
   "name": "2026-10-18-orange-testbed",
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "aliases": [
    "2026-10-18-orange-testbed-sudosilo2-1771s-projects.vercel.app",
    "2026-10-18-orange-testbed-git-main-sudosilo2-1771s-projects.vercel.app"
@@ -170,9 +170,8 @@
  },
  {
   "name": "2026-11-25-blue-manualrebuild",
-  "date": "2026-12-05",
+  "date": "2026-12-07",
   "aliases": [
-   "2026-11-25-blue-manualrebuild.vercel.app",
    "2026-11-25-blue-manualrebuild-sudosilo2-1771s-projects.vercel.app",
    "2026-11-25-blue-manualrebuild-git-main-sudosilo2-1771s-projects.vercel.app"
   ]
@@ -737,7 +736,7 @@
  },
  {
   "name": "field-twin",
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "aliases": [
    "field-twin-teal.vercel.app",
    "field-twin-sudosilo2-1771s-projects.vercel.app",
@@ -852,7 +851,7 @@
  },
  {
   "name": "heckle-troll",
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "aliases": [
    "heckle-troll.vercel.app",
    "heckle-troll-sudosilo2-1771s-projects.vercel.app",
@@ -1047,7 +1046,7 @@
  },
  {
   "name": "mohavetech-website",
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "aliases": [
    "mohave.wtf",
    "mohavetech.wtf",
