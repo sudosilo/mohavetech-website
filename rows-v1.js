@@ -22,10 +22,43 @@
 
   function bg() { return document.documentElement.classList.contains("dark") ? "#05070c" : "#ffffff"; }
 
+
+  /* Names that start with a date drop the date once the app is more than a week old, so the list reads by what each app is.
+     The date stays in the page text (hidden), so search and the other hub scripts still match the full name. */
+  var dcss = document.createElement("style");
+  dcss.textContent = ".row-date{display:none}";
+  document.head.appendChild(dcss);
+  function trimDates() {
+    var week = Date.now() - 7 * 864e5;
+    Array.prototype.forEach.call(document.querySelectorAll("#category-view p > a:first-child, #alpha-view p > a:first-child"), function (a) {
+      if (a.getAttribute("data-dated")) return;
+      var t = a.textContent, m = t.match(/^(\d{4})-(\d{2})-(\d{2})-(.+)$/);
+      if (!m || a.children.length) return;
+      a.setAttribute("data-dated", "1");
+      if (new Date(m[1] + "-" + m[2] + "-" + m[3] + "T12:00:00").getTime() > week) return;
+      a.title = t;
+      a.innerHTML = '<span class="row-date">' + m[1] + "-" + m[2] + "-" + m[3] + "-</span>" + m[4].replace(/&/g, "&amp;").replace(/</g, "&lt;");
+    });
+  }
+
+  /* An empty Unsorted heading is hidden; the hub's own row moves up under Backends. */
+  function tidyUnsorted() {
+    var box = document.getElementById("category-view"); if (!box) return;
+    var hs = box.querySelectorAll("h2"), un = null, be = null;
+    Array.prototype.forEach.call(hs, function (h) { var t = h.textContent.trim(); if (t === "Unsorted") un = h; if (t === "Backends, not for visitors") be = h; });
+    if (!un) return;
+    var rows = [], n = un.nextElementSibling;
+    while (n && n.tagName !== "H2") { if (n.tagName === "P") rows.push(n); n = n.nextElementSibling; }
+    var linked = rows.some(function (r) { return r.querySelector("a"); });
+    un.style.display = linked ? "" : "none";
+    if (!linked && be) rows.forEach(function (r) { box.insertBefore(r, un); });
+  }
   var busy = false;
   function fit() {
     if (busy) return;
     busy = true;
+    trimDates();
+    tidyUnsorted();
     document.documentElement.style.setProperty("--rows-bg", bg());
     ["category-view", "alpha-view"].forEach(function (id) {
       var v = document.getElementById(id);
