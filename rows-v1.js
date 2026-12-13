@@ -53,6 +53,18 @@
     un.style.display = linked ? "" : "none";
     if (!linked && be) rows.forEach(function (r) { box.insertBefore(r, un); });
   }
+
+  /* The hover panel takes a dark or light background by how bright the row's name is, so yellow names sit on dark. */
+  function lum(c) { var m = String(c).match(/[\d.]+/g); if (!m) return 0; return (0.299 * m[0] + 0.587 * m[1] + 0.114 * m[2]) / 255; }
+  function paint(e) {
+    var p = e.target.closest && e.target.closest("#category-view p, #alpha-view p");
+    if (!p || p.getAttribute("data-bg")) return;
+    var a = p.querySelector("a") || p;
+    p.style.setProperty("--rows-bg", lum(getComputedStyle(a).color) > 0.55 ? "#0b0f18" : "#ffffff");
+    p.setAttribute("data-bg", "1");
+  }
+  document.addEventListener("mouseover", paint);
+  document.addEventListener("focusin", paint);
   var busy = false;
   function fit() {
     if (busy) return;
