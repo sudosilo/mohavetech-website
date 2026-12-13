@@ -375,22 +375,8 @@ function renderStats() {
   });
 }
 
-document.querySelectorAll('#alpha-view a').forEach(a => {
-  a.style.color = '#00ffff';
-});
+// Alphabetical View keeps the same age colors as Category View.
 
-function applyVisitedColors() {
-  document.querySelectorAll('#alpha-view a').forEach(a => {
-    const name = a.textContent.trim();
-    if (localStorage.getItem('visited:' + name)) {
-      a.style.color = '#006666';
-    } else {
-      a.style.color = '#00ffff';
-    }
-  });
-}
-applyVisitedColors();
-window.addEventListener('pageshow', applyVisitedColors);
 
 document.querySelectorAll('#alpha-view a').forEach(a => {
   const name = a.textContent.trim();
