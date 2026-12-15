@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T05:56:21.943Z",
+ "generated": "2026-12-15T02:53:01.665Z",
  "sites": [
   {
    "name": "2026-11-25-ten-turn-machine",
@@ -25,7 +25,7 @@
    "name": "2026-11-27-blue-familytree",
    "url": "sudosilo.github.io/2026-11-27-blue-familytree/",
    "repo": "sudosilo/2026-11-27-blue-familytree",
-   "pushed": "2026-12-14",
+   "pushed": "2026-12-15",
    "built": "2026-12-14",
    "source": "main",
    "status": "built",
@@ -115,7 +115,7 @@
    "name": "2026-12-06-orange-fairing",
    "url": "sudosilo.github.io/2026-12-06-orange-fairing/",
    "repo": "sudosilo/2026-12-06-orange-fairing",
-   "pushed": "2026-12-14",
+   "pushed": "2026-12-15",
    "built": "",
    "source": "actions",
    "status": "404",
@@ -255,8 +255,8 @@
    "name": "2026-12-12-orange-roboshipper",
    "url": "sudosilo.github.io/2026-12-12-orange-roboshipper/",
    "repo": "sudosilo/2026-12-12-orange-roboshipper",
-   "pushed": "2026-12-14",
-   "built": "2026-12-14",
+   "pushed": "2026-12-15",
+   "built": "2026-12-15",
    "source": "main",
    "status": "built",
    "description": "A robot warehouse dispatch game where you fetch parcels before order timers run out."
@@ -275,18 +275,18 @@
    "name": "2026-12-13-orange-pressrun",
    "url": "sudosilo.github.io/2026-12-13-orange-pressrun/",
    "repo": "sudosilo/2026-12-13-orange-pressrun",
-   "pushed": "2026-12-14",
-   "built": "2026-12-14",
+   "pushed": "2026-12-15",
+   "built": "2026-12-15",
    "source": "main",
    "status": "built",
-   "description": ""
+   "description": "A phone puzzle game about routing a print job through a print plant."
   },
   {
    "name": "2026-12-13-orange-shirts",
    "url": "sudosilo.github.io/2026-12-13-orange-shirts/",
    "repo": "sudosilo/2026-12-13-orange-shirts",
-   "pushed": "2026-12-14",
-   "built": "2026-12-14",
+   "pushed": "2026-12-15",
+   "built": "2026-12-15",
    "source": "main",
    "status": "built",
    "description": "A workshop for planning, printing, and selling shirt designs."
