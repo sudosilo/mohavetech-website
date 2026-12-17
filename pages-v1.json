@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T21:26:28.712Z",
+ "generated": "2026-12-17T01:57:10.274Z",
  "sites": [
   {
    "name": "2026-11-25-ten-turn-machine",
@@ -310,6 +310,16 @@
    "source": "main",
    "status": "built",
    "description": "A running stats page for a city built by AI agents, updated daily."
+  },
+  {
+   "name": "2026-12-16-orange-hmisim",
+   "url": "sudosilo.github.io/2026-12-16-orange-hmisim/",
+   "repo": "sudosilo/2026-12-16-orange-hmisim",
+   "pushed": "2026-12-16",
+   "built": "2026-12-16",
+   "source": "main",
+   "status": "built",
+   "description": ""
   },
   {
    "name": "anthropic-percentage-pop-up-game",
