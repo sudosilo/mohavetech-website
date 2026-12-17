@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T18:06:50.898Z",
+ "generated": "2026-12-17T22:35:42.288Z",
  "sites": [
   {
    "name": "2026-11-25-ten-turn-machine",
@@ -155,8 +155,8 @@
    "name": "2026-12-09-blue-fartman",
    "url": "sudosilo.github.io/2026-12-09-blue-fartman/",
    "repo": "sudosilo/2026-12-09-blue-fartman",
-   "pushed": "2026-12-10",
-   "built": "2026-12-10",
+   "pushed": "2026-12-17",
+   "built": "2026-12-17",
    "source": "main",
    "status": "built",
    "description": "A browser arcade game with joystick play, four player rooms, and global high scores."
@@ -340,6 +340,36 @@
    "source": "main",
    "status": "built",
    "description": "A phone friendly process control HMI simulator with alarms, trends, interlocks and fault injection."
+  },
+  {
+   "name": "2026-12-17-blue-broadside",
+   "url": "sudosilo.github.io/2026-12-17-blue-broadside/",
+   "repo": "sudosilo/2026-12-17-blue-broadside",
+   "pushed": "2026-12-17",
+   "built": "2026-12-17",
+   "source": "main",
+   "status": "built",
+   "description": ""
+  },
+  {
+   "name": "2026-12-17-orange-battleship",
+   "url": "sudosilo.github.io/2026-12-17-orange-battleship/",
+   "repo": "sudosilo/2026-12-17-orange-battleship",
+   "pushed": "2026-12-17",
+   "built": "2026-12-17",
+   "source": "main",
+   "status": "built",
+   "description": ""
+  },
+  {
+   "name": "2026-12-17-orange-warp-speed",
+   "url": "sudosilo.github.io/2026-12-17-orange-warp-speed/",
+   "repo": "sudosilo/2026-12-17-orange-warp-speed",
+   "pushed": "2026-12-17",
+   "built": "",
+   "source": "actions",
+   "status": "404",
+   "description": ""
   },
   {
    "name": "anthropic-percentage-pop-up-game",
