@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T10:38:18.165Z",
+ "generated": "2026-12-17T18:06:50.898Z",
  "sites": [
   {
    "name": "2026-11-25-ten-turn-machine",
@@ -319,7 +319,7 @@
    "built": "2026-12-17",
    "source": "main",
    "status": "built",
-   "description": ""
+   "description": "A top down restaurant game where a warehouse kitchen feeds an ever more ridiculous menu."
   },
   {
    "name": "2026-12-16-blue-voicelineage",
@@ -329,17 +329,17 @@
    "built": "2026-12-17",
    "source": "main",
    "status": "built",
-   "description": ""
+   "description": "An interactive timeline of how voice assistants grew from a paperclip to a server shell."
   },
   {
    "name": "2026-12-16-orange-hmisim",
    "url": "sudosilo.github.io/2026-12-16-orange-hmisim/",
    "repo": "sudosilo/2026-12-16-orange-hmisim",
-   "pushed": "2026-12-16",
-   "built": "2026-12-16",
+   "pushed": "2026-12-17",
+   "built": "2026-12-17",
    "source": "main",
    "status": "built",
-   "description": ""
+   "description": "A phone friendly process control HMI simulator with alarms, trends, interlocks and fault injection."
   },
   {
    "name": "anthropic-percentage-pop-up-game",
