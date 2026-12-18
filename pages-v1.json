@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T05:58:41.500Z",
+ "generated": "2026-12-18T13:28:33.011Z",
  "sites": [
   {
    "name": "2026-11-25-ten-turn-machine",
@@ -155,8 +155,8 @@
    "name": "2026-12-09-blue-fartman",
    "url": "sudosilo.github.io/2026-12-09-blue-fartman/",
    "repo": "sudosilo/2026-12-09-blue-fartman",
-   "pushed": "2026-12-17",
-   "built": "2026-12-17",
+   "pushed": "2026-12-18",
+   "built": "2026-12-18",
    "source": "main",
    "status": "built",
    "description": "A browser arcade game with joystick play, four player rooms, and global high scores."
@@ -239,7 +239,7 @@
    "built": "2026-12-18",
    "source": "main",
    "status": "built",
-   "description": "Rack Rot: untangle the cables before the manager finishes his coffee"
+   "description": "Untangle the cables before the manager finishes his coffee."
   },
   {
    "name": "2026-12-11-orange-retailtherapy",
@@ -259,7 +259,7 @@
    "built": "2026-12-18",
    "source": "main",
    "status": "built",
-   "description": ""
+   "description": "A new repo for Math Synth, not built yet."
   },
   {
    "name": "2026-12-12-orange-botwarehouse",
@@ -369,7 +369,7 @@
    "built": "2026-12-18",
    "source": "main",
    "status": "built",
-   "description": ""
+   "description": "A two board artillery duel with touch aim and a browser flasher."
   },
   {
    "name": "2026-12-17-green-fight-sound-beat-maker",
@@ -379,7 +379,7 @@
    "built": "2026-12-18",
    "source": "main",
    "status": "built",
-   "description": ""
+   "description": "A phone friendly fight sound board and drum and bass beat maker."
   },
   {
    "name": "2026-12-17-orange-battleship",
@@ -389,7 +389,7 @@
    "built": "2026-12-18",
    "source": "main",
    "status": "built",
-   "description": ""
+   "description": "A two to four player naval battle game played with typed commands."
   },
   {
    "name": "2026-12-17-orange-dickdeck",
@@ -399,17 +399,17 @@
    "built": "",
    "source": "actions",
    "status": "404",
-   "description": ""
+   "description": "A handheld ESP32 game deck with a web installer that sends games to it over USB."
   },
   {
    "name": "2026-12-17-orange-warp-speed",
    "url": "sudosilo.github.io/2026-12-17-orange-warp-speed/",
    "repo": "sudosilo/2026-12-17-orange-warp-speed",
-   "pushed": "2026-12-17",
+   "pushed": "2026-12-18",
    "built": "",
    "source": "actions",
    "status": "404",
-   "description": ""
+   "description": "A fast loom weaving game with streaks, upgrades and a free mode."
   },
   {
    "name": "anthropic-percentage-pop-up-game",
