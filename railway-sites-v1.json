@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T13:18:49.509Z",
+ "generated": "2026-12-18T20:02:16.661Z",
  "sites": [
   {
    "name": "2026-12-03-blue-printscout-backend",
@@ -403,7 +403,7 @@
    "domain": "stompbox-lab-api-production.up.railway.app",
    "kind": "api",
    "code": 200,
-   "status": "SLEEPING",
+   "status": "SUCCESS",
    "lastDeploy": "2026-11-08",
    "repo": null,
    "sleeping": true
