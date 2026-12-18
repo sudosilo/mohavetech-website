@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T22:35:42.288Z",
+ "generated": "2026-12-18T05:58:41.500Z",
  "sites": [
   {
    "name": "2026-11-25-ten-turn-machine",
@@ -232,6 +232,16 @@
    "description": "A one button cave hauler game where you tow cargo pods through caves and open sky."
   },
   {
+   "name": "2026-12-11-orange-rack-rot",
+   "url": "sudosilo.github.io/2026-12-11-orange-rack-rot/",
+   "repo": "sudosilo/2026-12-11-orange-rack-rot",
+   "pushed": "2026-12-18",
+   "built": "2026-12-18",
+   "source": "main",
+   "status": "built",
+   "description": "Rack Rot: untangle the cables before the manager finishes his coffee"
+  },
+  {
    "name": "2026-12-11-orange-retailtherapy",
    "url": "sudosilo.github.io/2026-12-11-orange-retailtherapy/",
    "repo": "sudosilo/2026-12-11-orange-retailtherapy",
@@ -240,6 +250,16 @@
    "source": "main",
    "status": "built",
    "description": "A first person shopping game in an aisle of machines with missions and a collection binder."
+  },
+  {
+   "name": "2026-12-12-green-mathsynth",
+   "url": "sudosilo.github.io/2026-12-12-green-mathsynth/",
+   "repo": "sudosilo/2026-12-12-green-mathsynth",
+   "pushed": "2026-12-18",
+   "built": "2026-12-18",
+   "source": "main",
+   "status": "built",
+   "description": ""
   },
   {
    "name": "2026-12-12-orange-botwarehouse",
@@ -265,7 +285,7 @@
    "name": "2026-12-13-blue-snowball",
    "url": "sudosilo.github.io/2026-12-13-blue-snowball/",
    "repo": "sudosilo/2026-12-13-blue-snowball",
-   "pushed": "2026-12-17",
+   "pushed": "2026-12-18",
    "built": "",
    "source": "actions",
    "status": "404",
@@ -305,8 +325,8 @@
    "name": "2026-12-15-orange-zionstats",
    "url": "sudosilo.github.io/2026-12-15-orange-zionstats/",
    "repo": "sudosilo/2026-12-15-orange-zionstats",
-   "pushed": "2026-12-17",
-   "built": "2026-12-17",
+   "pushed": "2026-12-18",
+   "built": "2026-12-18",
    "source": "main",
    "status": "built",
    "description": "A running stats page for a city built by AI agents, updated daily."
@@ -345,8 +365,18 @@
    "name": "2026-12-17-blue-broadside",
    "url": "sudosilo.github.io/2026-12-17-blue-broadside/",
    "repo": "sudosilo/2026-12-17-blue-broadside",
-   "pushed": "2026-12-17",
-   "built": "2026-12-17",
+   "pushed": "2026-12-18",
+   "built": "2026-12-18",
+   "source": "main",
+   "status": "built",
+   "description": ""
+  },
+  {
+   "name": "2026-12-17-green-fight-sound-beat-maker",
+   "url": "sudosilo.github.io/2026-12-17-green-fight-sound-beat-maker/",
+   "repo": "sudosilo/2026-12-17-green-fight-sound-beat-maker",
+   "pushed": "2026-12-18",
+   "built": "2026-12-18",
    "source": "main",
    "status": "built",
    "description": ""
@@ -355,10 +385,20 @@
    "name": "2026-12-17-orange-battleship",
    "url": "sudosilo.github.io/2026-12-17-orange-battleship/",
    "repo": "sudosilo/2026-12-17-orange-battleship",
-   "pushed": "2026-12-17",
-   "built": "2026-12-17",
+   "pushed": "2026-12-18",
+   "built": "2026-12-18",
    "source": "main",
    "status": "built",
+   "description": ""
+  },
+  {
+   "name": "2026-12-17-orange-dickdeck",
+   "url": "sudosilo.github.io/2026-12-17-orange-dickdeck/",
+   "repo": "sudosilo/2026-12-17-orange-dickdeck",
+   "pushed": "2026-12-18",
+   "built": "",
+   "source": "actions",
+   "status": "404",
    "description": ""
   },
   {
