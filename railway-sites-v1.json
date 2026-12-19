@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T00:53:47.841Z",
+ "generated": "2026-12-19T09:37:15.265Z",
  "sites": [
   {
    "name": "2026-12-03-blue-printscout-backend",
@@ -227,7 +227,7 @@
    "domain": "fieldtwin-api-production.up.railway.app",
    "kind": "api",
    "code": 200,
-   "status": "SUCCESS",
+   "status": "SLEEPING",
    "lastDeploy": "2026-11-16",
    "repo": null,
    "sleeping": true
