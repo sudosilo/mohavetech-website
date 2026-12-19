@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T00:56:01.873Z",
+ "generated": "2026-12-19T09:41:32.211Z",
  "sites": [
   {
    "name": "2026-11-25-ten-turn-machine",
@@ -212,6 +212,16 @@
    "description": "Little ESP32 screens that sense people moving through a room using only Wi-Fi."
   },
   {
+   "name": "2026-12-11-orange-highway",
+   "url": "sudosilo.github.io/2026-12-11-orange-highway/",
+   "repo": "sudosilo/2026-12-11-orange-highway",
+   "pushed": "2026-12-13",
+   "built": "2026-12-19",
+   "source": "main",
+   "status": "built",
+   "description": "A road builder game where you lay roads and signals to keep cars moving."
+  },
+  {
    "name": "2026-12-11-orange-junglepedal",
    "url": "sudosilo.github.io/2026-12-11-orange-junglepedal/",
    "repo": "sudosilo/2026-12-11-orange-junglepedal",
@@ -285,7 +295,7 @@
    "name": "2026-12-13-blue-snowball",
    "url": "sudosilo.github.io/2026-12-13-blue-snowball/",
    "repo": "sudosilo/2026-12-13-blue-snowball",
-   "pushed": "2026-12-18",
+   "pushed": "2026-12-19",
    "built": "",
    "source": "actions",
    "status": "404",
@@ -325,8 +335,8 @@
    "name": "2026-12-15-orange-zionstats",
    "url": "sudosilo.github.io/2026-12-15-orange-zionstats/",
    "repo": "sudosilo/2026-12-15-orange-zionstats",
-   "pushed": "2026-12-18",
-   "built": "2026-12-18",
+   "pushed": "2026-12-19",
+   "built": "2026-12-19",
    "source": "main",
    "status": "built",
    "description": "A running stats page for a city built by AI agents, updated daily."
@@ -450,6 +460,16 @@
    "source": "main",
    "status": "built",
    "description": ""
+  },
+  {
+   "name": "2026-12-18-orange-lifecells",
+   "url": "sudosilo.github.io/2026-12-18-orange-lifecells/",
+   "repo": "sudosilo/2026-12-18-orange-lifecells",
+   "pushed": "2026-12-19",
+   "built": "2026-12-19",
+   "source": "main",
+   "status": "built",
+   "description": "Life Cells evolution idle game"
   },
   {
    "name": "anthropic-percentage-pop-up-game",
