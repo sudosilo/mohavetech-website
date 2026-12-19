@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T09:41:32.211Z",
+ "generated": "2026-12-19T15:13:55.190Z",
  "sites": [
   {
    "name": "2026-11-25-ten-turn-machine",
@@ -65,7 +65,7 @@
    "name": "2026-11-28-blue-trebuchet",
    "url": "sudosilo.github.io/2026-11-28-blue-trebuchet/",
    "repo": "sudosilo/2026-11-28-blue-trebuchet",
-   "pushed": "2026-12-18",
+   "pushed": "2026-12-19",
    "built": "2026-12-18",
    "source": "main",
    "status": "built",
@@ -405,7 +405,7 @@
    "name": "2026-12-17-orange-dickdeck",
    "url": "sudosilo.github.io/2026-12-17-orange-dickdeck/",
    "repo": "sudosilo/2026-12-17-orange-dickdeck",
-   "pushed": "2026-12-18",
+   "pushed": "2026-12-19",
    "built": "",
    "source": "actions",
    "status": "404",
@@ -425,31 +425,31 @@
    "name": "2026-12-18-blue-bluebelt",
    "url": "sudosilo.github.io/2026-12-18-blue-bluebelt/",
    "repo": "sudosilo/2026-12-18-blue-bluebelt",
-   "pushed": "2026-12-18",
-   "built": "2026-12-18",
+   "pushed": "2026-12-19",
+   "built": "2026-12-19",
    "source": "main",
    "status": "built",
-   "description": ""
+   "description": "A touch platformer starring a clumsy ninja who trips a lot and never dies."
   },
   {
    "name": "2026-12-18-green-human-beatbox",
    "url": "sudosilo.github.io/2026-12-18-green-human-beatbox/",
    "repo": "sudosilo/2026-12-18-green-human-beatbox",
-   "pushed": "2026-12-18",
-   "built": "2026-12-18",
+   "pushed": "2026-12-19",
+   "built": "2026-12-19",
    "source": "main",
    "status": "built",
-   "description": ""
+   "description": "A one screen beatbox pedal with 50 mouth sounds, a beat player and tap pads."
   },
   {
    "name": "2026-12-18-orange-boarding",
    "url": "sudosilo.github.io/2026-12-18-orange-boarding/",
    "repo": "sudosilo/2026-12-18-orange-boarding",
-   "pushed": "2026-12-18",
-   "built": "2026-12-18",
+   "pushed": "2026-12-19",
+   "built": "2026-12-19",
    "source": "main",
    "status": "built",
-   "description": ""
+   "description": "A game about boarding airliners, from the line at the door to departure."
   },
   {
    "name": "2026-12-18-orange-hamstudy",
@@ -459,7 +459,7 @@
    "built": "2026-12-19",
    "source": "main",
    "status": "built",
-   "description": ""
+   "description": "A study desk for the Technician, General and Extra amateur radio exams."
   },
   {
    "name": "2026-12-18-orange-lifecells",
@@ -469,7 +469,7 @@
    "built": "2026-12-19",
    "source": "main",
    "status": "built",
-   "description": "Life Cells evolution idle game"
+   "description": "An evolution idle game where you grow cells and buy upgrades."
   },
   {
    "name": "anthropic-percentage-pop-up-game",
