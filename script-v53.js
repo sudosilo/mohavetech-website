@@ -1,5 +1,5 @@
 const baseDates = {
-  "2026-10-18-orange-testbed": "2026-12-18",
+  "2026-10-18-orange-testbed": "2026-12-19",
   "2026-10-20-orange-dialbeat": "2026-12-05",
   "2026-10-22-orange-agent": "2026-12-05",
   "2026-10-23-orange-smash": "2026-12-06",
@@ -99,7 +99,7 @@ const baseDates = {
   "green-ghostwing": "2026-12-06",
   "groundcore": "2026-10-30",
   "hackercons-roulette": "2026-12-07",
-  "heckle-troll": "2026-12-18",
+  "heckle-troll": "2026-12-19",
   "hexnote-3d": "2026-10-08",
   "hire-portal": "2026-12-06",
   "hoofer-sync": "2026-12-07",
