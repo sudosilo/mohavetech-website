@@ -166,7 +166,7 @@ const baseDates = {
   "spirits-atlas": "2026-09-11",
   "stackloom-meta": "2026-11-30",
   "starwake-game": "2026-12-06",
-  "stompbox-lab": "2026-12-06",
+  "stompbox-lab": "2026-12-18",
   "strudel-samples": "2026-12-10",
   "stumbler": "2026-12-06",
   "suno-forge": "2026-12-06",
