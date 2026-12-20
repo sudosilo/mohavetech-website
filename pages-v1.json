@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T00:10:33.666Z",
+ "generated": "2026-12-20T05:44:11.593Z",
  "sites": [
   {
    "name": "2026-11-25-ten-turn-machine",
@@ -335,8 +335,8 @@
    "name": "2026-12-15-orange-zionstats",
    "url": "sudosilo.github.io/2026-12-15-orange-zionstats/",
    "repo": "sudosilo/2026-12-15-orange-zionstats",
-   "pushed": "2026-12-19",
-   "built": "2026-12-19",
+   "pushed": "2026-12-20",
+   "built": "2026-12-20",
    "source": "main",
    "status": "built",
    "description": "A running stats page for a city built by AI agents, updated daily."
@@ -472,6 +472,16 @@
    "description": "An evolution idle game where you grow cells and buy upgrades."
   },
   {
+   "name": "2026-12-19-blue-dogvanish",
+   "url": "sudosilo.github.io/2026-12-19-blue-dogvanish/",
+   "repo": "sudosilo/2026-12-19-blue-dogvanish",
+   "pushed": "2026-12-19",
+   "built": "2026-12-20",
+   "source": "main",
+   "status": "built",
+   "description": ""
+  },
+  {
    "name": "2026-12-19-green-apartment-complex-simulator",
    "url": "sudosilo.github.io/2026-12-19-green-apartment-complex-simulator/",
    "repo": "sudosilo/2026-12-19-green-apartment-complex-simulator",
@@ -487,6 +497,16 @@
    "repo": "sudosilo/2026-12-19-orange-bandtees",
    "pushed": "2026-12-19",
    "built": "2026-12-19",
+   "source": "main",
+   "status": "built",
+   "description": ""
+  },
+  {
+   "name": "2026-12-19-orange-catmosaic",
+   "url": "sudosilo.github.io/2026-12-19-orange-catmosaic/",
+   "repo": "sudosilo/2026-12-19-orange-catmosaic",
+   "pushed": "2026-12-20",
+   "built": "2026-12-20",
    "source": "main",
    "status": "built",
    "description": ""
