@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T05:44:11.593Z",
+ "generated": "2026-12-20T12:55:56.683Z",
  "sites": [
   {
    "name": "2026-11-25-ten-turn-machine",
@@ -405,7 +405,7 @@
    "name": "2026-12-17-orange-dickdeck",
    "url": "sudosilo.github.io/2026-12-17-orange-dickdeck/",
    "repo": "sudosilo/2026-12-17-orange-dickdeck",
-   "pushed": "2026-12-19",
+   "pushed": "2026-12-20",
    "built": "",
    "source": "actions",
    "status": "404",
@@ -435,11 +435,11 @@
    "name": "2026-12-18-green-human-beatbox",
    "url": "sudosilo.github.io/2026-12-18-green-human-beatbox/",
    "repo": "sudosilo/2026-12-18-green-human-beatbox",
-   "pushed": "2026-12-19",
-   "built": "2026-12-19",
+   "pushed": "2026-12-20",
+   "built": "2026-12-20",
    "source": "main",
    "status": "built",
-   "description": "A one screen beatbox pedal with 50 mouth sounds, a beat player and tap pads."
+   "description": "A one screen beatbox pedal with 56 beats, 50 mouth sounds and tap pads."
   },
   {
    "name": "2026-12-18-orange-boarding",
@@ -475,31 +475,31 @@
    "name": "2026-12-19-blue-dogvanish",
    "url": "sudosilo.github.io/2026-12-19-blue-dogvanish/",
    "repo": "sudosilo/2026-12-19-blue-dogvanish",
-   "pushed": "2026-12-19",
+   "pushed": "2026-12-20",
    "built": "2026-12-20",
    "source": "main",
    "status": "built",
-   "description": ""
+   "description": "An optical illusion toy that hides a shape or word inside moving sticks."
   },
   {
    "name": "2026-12-19-green-apartment-complex-simulator",
    "url": "sudosilo.github.io/2026-12-19-green-apartment-complex-simulator/",
    "repo": "sudosilo/2026-12-19-green-apartment-complex-simulator",
-   "pushed": "2026-12-19",
-   "built": "2026-12-19",
+   "pushed": "2026-12-20",
+   "built": "2026-12-20",
    "source": "main",
    "status": "built",
-   "description": ""
+   "description": "A tycoon game about buying land, building apartments and setting rents."
   },
   {
    "name": "2026-12-19-orange-bandtees",
    "url": "sudosilo.github.io/2026-12-19-orange-bandtees/",
    "repo": "sudosilo/2026-12-19-orange-bandtees",
-   "pushed": "2026-12-19",
-   "built": "2026-12-19",
+   "pushed": "2026-12-20",
+   "built": "2026-12-20",
    "source": "main",
    "status": "built",
-   "description": ""
+   "description": "A merch table game where you print band shirts and sell them gig to gig."
   },
   {
    "name": "2026-12-19-orange-catmosaic",
@@ -509,17 +509,17 @@
    "built": "2026-12-20",
    "source": "main",
    "status": "built",
-   "description": ""
+   "description": "A grid of tiny pixel cats that walk and recolor to redraw a video."
   },
   {
    "name": "2026-12-19-orange-clutchcable",
    "url": "sudosilo.github.io/2026-12-19-orange-clutchcable/",
    "repo": "sudosilo/2026-12-19-orange-clutchcable",
-   "pushed": "2026-12-19",
-   "built": "2026-12-19",
+   "pushed": "2026-12-20",
+   "built": "2026-12-20",
    "source": "main",
    "status": "built",
-   "description": ""
+   "description": "A cable TV management game about programming channels and schedules."
   },
   {
    "name": "2026-12-19-orange-tvwall",
@@ -529,17 +529,17 @@
    "built": "2026-12-20",
    "source": "main",
    "status": "built",
-   "description": ""
+   "description": "A wall of old TVs that reacts to sound, photos, clips and GIFs, with a sphere view."
   },
   {
    "name": "2026-12-19-purple-notebrain",
    "url": "sudosilo.github.io/2026-12-19-purple-notebrain/",
    "repo": "sudosilo/2026-12-19-purple-notebrain",
-   "pushed": "2026-12-19",
-   "built": "2026-12-19",
+   "pushed": "2026-12-20",
+   "built": "2026-12-20",
    "source": "main",
    "status": "built",
-   "description": ""
+   "description": "An encrypted notes tool to search, ask about and browse your own notes."
   },
   {
    "name": "anthropic-percentage-pop-up-game",
