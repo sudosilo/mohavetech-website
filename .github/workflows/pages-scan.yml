@@ -5,6 +5,9 @@ on:
   schedule:
     - cron: "53 */3 * * *"
   workflow_dispatch:
+  push:
+    branches: [master]
+    paths: [pages-scan-v1.js, .github/workflows/pages-scan.yml]
 permissions: {}
 jobs:
   scan:
