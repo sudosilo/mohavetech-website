@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T16:20:39.711Z",
+ "generated": "2026-12-21T20:49:58.714Z",
  "sites": [
   {
    "name": "2026-11-25-ten-turn-machine",
@@ -355,8 +355,8 @@
    "name": "2026-12-16-blue-voicelineage",
    "url": "sudosilo.github.io/2026-12-16-blue-voicelineage/",
    "repo": "sudosilo/2026-12-16-blue-voicelineage",
-   "pushed": "2026-12-20",
-   "built": "2026-12-20",
+   "pushed": "2026-12-21",
+   "built": "2026-12-21",
    "source": "main",
    "status": "built",
    "description": "An interactive timeline of how voice assistants grew from a paperclip to a server shell."
@@ -385,8 +385,8 @@
    "name": "2026-12-17-green-fight-sound-beat-maker",
    "url": "sudosilo.github.io/2026-12-17-green-fight-sound-beat-maker/",
    "repo": "sudosilo/2026-12-17-green-fight-sound-beat-maker",
-   "pushed": "2026-12-20",
-   "built": "2026-12-20",
+   "pushed": "2026-12-21",
+   "built": "2026-12-21",
    "source": "main",
    "status": "built",
    "description": "A phone friendly fight sound board and drum and bass beat maker."
@@ -435,8 +435,8 @@
    "name": "2026-12-18-green-human-beatbox",
    "url": "sudosilo.github.io/2026-12-18-green-human-beatbox/",
    "repo": "sudosilo/2026-12-18-green-human-beatbox",
-   "pushed": "2026-12-20",
-   "built": "2026-12-20",
+   "pushed": "2026-12-21",
+   "built": "2026-12-21",
    "source": "main",
    "status": "built",
    "description": "A one screen beatbox pedal with 56 beats, 50 mouth sounds and tap pads."
@@ -645,8 +645,8 @@
    "name": "pipeline-builder",
    "url": "sudosilo.github.io/pipeline-builder/",
    "repo": "sudosilo/pipeline-builder",
-   "pushed": "2026-12-06",
-   "built": "2026-12-06",
+   "pushed": "2026-12-21",
+   "built": "2026-12-21",
    "source": "master",
    "status": "built",
    "description": "A stack planning tool with a builder, randomizer, diagram, and templates."
