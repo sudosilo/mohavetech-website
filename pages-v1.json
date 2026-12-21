@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T20:49:58.714Z",
+ "generated": "2026-12-21T20:52:25.536Z",
  "sites": [
   {
    "name": "2026-11-25-ten-turn-machine",
@@ -23,7 +23,7 @@
   },
   {
    "name": "2026-11-27-blue-familytree",
-   "url": "sudosilo.github.io/2026-11-27-blue-familytree/",
+   "url": "sudosilo.github.io/2026-11-27-blue-familytree/2026-11-27-blue-familytree-v4.html",
    "repo": "sudosilo/2026-11-27-blue-familytree",
    "pushed": "2026-12-20",
    "built": "2026-12-20",
@@ -53,7 +53,7 @@
   },
   {
    "name": "2026-11-28-blue-supplydrop",
-   "url": "sudosilo.github.io/2026-11-28-blue-supplydrop/",
+   "url": "sudosilo.github.io/2026-11-28-blue-supplydrop/2026-11-28-blue-supplydrop-v1.html",
    "repo": "sudosilo/2026-11-28-blue-supplydrop",
    "pushed": "2026-11-29",
    "built": "2026-11-29",
@@ -63,7 +63,7 @@
   },
   {
    "name": "2026-11-28-blue-trebuchet",
-   "url": "sudosilo.github.io/2026-11-28-blue-trebuchet/",
+   "url": "sudosilo.github.io/2026-11-28-blue-trebuchet/2026-11-28-blue-trebuchet-v1.html",
    "repo": "sudosilo/2026-11-28-blue-trebuchet",
    "pushed": "2026-12-20",
    "built": "2026-12-20",
@@ -73,7 +73,7 @@
   },
   {
    "name": "2026-11-28-green-buffet-tycoon",
-   "url": "sudosilo.github.io/2026-11-28-green-buffet-tycoon/",
+   "url": "sudosilo.github.io/2026-11-28-green-buffet-tycoon/2026-11-28-green-buffet-v3.html",
    "repo": "sudosilo/2026-11-28-green-buffet-tycoon",
    "pushed": "2026-12-05",
    "built": "2026-12-04",
@@ -95,7 +95,7 @@
    "name": "2026-12-04-blue-cydgame",
    "url": "sudosilo.github.io/2026-12-04-blue-cydgame/",
    "repo": "sudosilo/2026-12-04-blue-cydgame",
-   "pushed": "2026-12-06",
+   "pushed": "2026-12-21",
    "built": "",
    "source": "actions",
    "status": "404",
@@ -103,7 +103,7 @@
   },
   {
    "name": "2026-12-06-blue-trailscope",
-   "url": "sudosilo.github.io/2026-12-06-blue-trailscope/",
+   "url": "sudosilo.github.io/2026-12-06-blue-trailscope/2026-12-06-blue-trailscope-v1.html",
    "repo": "sudosilo/2026-12-06-blue-trailscope",
    "pushed": "2026-12-20",
    "built": "2026-12-20",
@@ -123,7 +123,7 @@
   },
   {
    "name": "2026-12-07-blue-bayduel",
-   "url": "sudosilo.github.io/2026-12-07-blue-bayduel/",
+   "url": "sudosilo.github.io/2026-12-07-blue-bayduel/2026-12-07-blue-bayduel-v1.html",
    "repo": "sudosilo/2026-12-07-blue-bayduel",
    "pushed": "2026-12-20",
    "built": "2026-12-20",
@@ -145,7 +145,7 @@
    "name": "2026-12-08-blue-phonemirror",
    "url": "sudosilo.github.io/2026-12-08-blue-phonemirror/",
    "repo": "sudosilo/2026-12-08-blue-phonemirror",
-   "pushed": "2026-12-13",
+   "pushed": "2026-12-21",
    "built": "",
    "source": "actions",
    "status": "404",
@@ -183,7 +183,7 @@
   },
   {
    "name": "2026-12-11-blue-glittermixer",
-   "url": "sudosilo.github.io/2026-12-11-blue-glittermixer/",
+   "url": "sudosilo.github.io/2026-12-11-blue-glittermixer/glittermixer-v2.html",
    "repo": "sudosilo/2026-12-11-blue-glittermixer",
    "pushed": "2026-12-20",
    "built": "2026-12-20",
@@ -293,7 +293,7 @@
   },
   {
    "name": "2026-12-13-blue-snowball",
-   "url": "sudosilo.github.io/2026-12-13-blue-snowball/",
+   "url": "sudosilo.github.io/2026-12-13-blue-snowball/snowball-v1.html",
    "repo": "sudosilo/2026-12-13-blue-snowball",
    "pushed": "2026-12-20",
    "built": "",
@@ -373,7 +373,7 @@
   },
   {
    "name": "2026-12-17-blue-broadside",
-   "url": "sudosilo.github.io/2026-12-17-blue-broadside/",
+   "url": "sudosilo.github.io/2026-12-17-blue-broadside/broadside-v1.html",
    "repo": "sudosilo/2026-12-17-blue-broadside",
    "pushed": "2026-12-20",
    "built": "2026-12-20",
@@ -383,7 +383,7 @@
   },
   {
    "name": "2026-12-17-green-fight-sound-beat-maker",
-   "url": "sudosilo.github.io/2026-12-17-green-fight-sound-beat-maker/",
+   "url": "sudosilo.github.io/2026-12-17-green-fight-sound-beat-maker/2026-12-17-green-fight-sound-beat-maker.html",
    "repo": "sudosilo/2026-12-17-green-fight-sound-beat-maker",
    "pushed": "2026-12-21",
    "built": "2026-12-21",
@@ -433,7 +433,7 @@
   },
   {
    "name": "2026-12-18-green-human-beatbox",
-   "url": "sudosilo.github.io/2026-12-18-green-human-beatbox/",
+   "url": "sudosilo.github.io/2026-12-18-green-human-beatbox/2026-12-18-green-human-beatbox.html",
    "repo": "sudosilo/2026-12-18-green-human-beatbox",
    "pushed": "2026-12-21",
    "built": "2026-12-21",
@@ -473,7 +473,7 @@
   },
   {
    "name": "2026-12-19-blue-dogvanish",
-   "url": "sudosilo.github.io/2026-12-19-blue-dogvanish/",
+   "url": "sudosilo.github.io/2026-12-19-blue-dogvanish/2026-12-19-blue-dogvanish-v1.html",
    "repo": "sudosilo/2026-12-19-blue-dogvanish",
    "pushed": "2026-12-21",
    "built": "2026-12-21",
@@ -483,7 +483,7 @@
   },
   {
    "name": "2026-12-19-green-apartment-complex-simulator",
-   "url": "sudosilo.github.io/2026-12-19-green-apartment-complex-simulator/",
+   "url": "sudosilo.github.io/2026-12-19-green-apartment-complex-simulator/2026-12-19-green-apartment-complex-simulator.html",
    "repo": "sudosilo/2026-12-19-green-apartment-complex-simulator",
    "pushed": "2026-12-20",
    "built": "2026-12-20",
@@ -543,7 +543,7 @@
   },
   {
    "name": "2026-12-20-blue-crowdprotest",
-   "url": "sudosilo.github.io/2026-12-20-blue-crowdprotest/",
+   "url": "sudosilo.github.io/2026-12-20-blue-crowdprotest/2026-12-20-blue-crowdprotest-v1.html",
    "repo": "sudosilo/2026-12-20-blue-crowdprotest",
    "pushed": "2026-12-21",
    "built": "2026-12-21",
@@ -553,7 +553,7 @@
   },
   {
    "name": "2026-12-20-blue-keyloop",
-   "url": "sudosilo.github.io/2026-12-20-blue-keyloop/",
+   "url": "sudosilo.github.io/2026-12-20-blue-keyloop/2026-12-20-blue-keyloop-v1.html",
    "repo": "sudosilo/2026-12-20-blue-keyloop",
    "pushed": "2026-12-21",
    "built": "2026-12-21",
@@ -563,7 +563,7 @@
   },
   {
    "name": "2026-12-20-blue-roadsketch",
-   "url": "sudosilo.github.io/2026-12-20-blue-roadsketch/",
+   "url": "sudosilo.github.io/2026-12-20-blue-roadsketch/roadsketch-v1.html",
    "repo": "sudosilo/2026-12-20-blue-roadsketch",
    "pushed": "2026-12-21",
    "built": "2026-12-21",
@@ -573,7 +573,7 @@
   },
   {
    "name": "2026-12-21-green-elisha-gray",
-   "url": "sudosilo.github.io/2026-12-21-green-elisha-gray/",
+   "url": "sudosilo.github.io/2026-12-21-green-elisha-gray/2026-12-21-green-elisha-gray.html",
    "repo": "sudosilo/2026-12-21-green-elisha-gray",
    "pushed": "2026-12-21",
    "built": "2026-12-21",
