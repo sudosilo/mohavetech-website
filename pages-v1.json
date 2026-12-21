@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T06:30:05.923Z",
+ "generated": "2026-12-21T16:20:39.711Z",
  "sites": [
   {
    "name": "2026-11-25-ten-turn-machine",
@@ -405,7 +405,7 @@
    "name": "2026-12-17-orange-dickdeck",
    "url": "sudosilo.github.io/2026-12-17-orange-dickdeck/",
    "repo": "sudosilo/2026-12-17-orange-dickdeck",
-   "pushed": "2026-12-20",
+   "pushed": "2026-12-21",
    "built": "",
    "source": "actions",
    "status": "404",
@@ -545,21 +545,21 @@
    "name": "2026-12-20-blue-crowdprotest",
    "url": "sudosilo.github.io/2026-12-20-blue-crowdprotest/",
    "repo": "sudosilo/2026-12-20-blue-crowdprotest",
-   "pushed": "2026-12-20",
-   "built": "2026-12-20",
+   "pushed": "2026-12-21",
+   "built": "2026-12-21",
    "source": "main",
    "status": "built",
-   "description": ""
+   "description": "A crowd generator where you write the signs, banners, and shirt prints."
   },
   {
    "name": "2026-12-20-blue-keyloop",
    "url": "sudosilo.github.io/2026-12-20-blue-keyloop/",
    "repo": "sudosilo/2026-12-20-blue-keyloop",
-   "pushed": "2026-12-20",
-   "built": "2026-12-20",
+   "pushed": "2026-12-21",
+   "built": "2026-12-21",
    "source": "main",
    "status": "built",
-   "description": ""
+   "description": "A phone call themed looper that stacks sound loops under a metronome."
   },
   {
    "name": "2026-12-20-blue-roadsketch",
@@ -569,7 +569,17 @@
    "built": "2026-12-21",
    "source": "main",
    "status": "built",
-   "description": ""
+   "description": "A sketchpad for drawing roads, overpasses, tunnels, and ramps on a grid."
+  },
+  {
+   "name": "2026-12-21-green-elisha-gray",
+   "url": "sudosilo.github.io/2026-12-21-green-elisha-gray/",
+   "repo": "sudosilo/2026-12-21-green-elisha-gray",
+   "pushed": "2026-12-21",
+   "built": "2026-12-21",
+   "source": "main",
+   "status": "built",
+   "description": "A beat and sound toy with a power pedal, loops, and tap tempo."
   },
   {
    "name": "anthropic-percentage-pop-up-game",
