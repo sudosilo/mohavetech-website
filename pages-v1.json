@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T01:03:37.583Z",
+ "generated": "2026-12-22T02:18:20.852Z",
  "sites": [
   {
    "name": "2026-11-25-ten-turn-machine",
@@ -592,6 +592,26 @@
    "description": "Pajamastan Avionics wind tunnel: real fluid sim, airfoils, lift and drag, RC stall speed check"
   },
   {
+   "name": "2026-12-21-blue-lawnmower",
+   "url": "sudosilo.github.io/2026-12-21-blue-lawnmower/",
+   "repo": "sudosilo/2026-12-21-blue-lawnmower",
+   "pushed": "2026-12-22",
+   "built": "2026-12-22",
+   "source": "main",
+   "status": "built",
+   "description": ""
+  },
+  {
+   "name": "2026-12-21-blue-pressurewasher",
+   "url": "sudosilo.github.io/2026-12-21-blue-pressurewasher/",
+   "repo": "sudosilo/2026-12-21-blue-pressurewasher",
+   "pushed": "2026-12-22",
+   "built": "2026-12-22",
+   "source": "main",
+   "status": "built",
+   "description": ""
+  },
+  {
    "name": "2026-12-21-green-elisha-gray",
    "url": "sudosilo.github.io/2026-12-21-green-elisha-gray/",
    "repo": "sudosilo/2026-12-21-green-elisha-gray",
@@ -605,6 +625,16 @@
    "name": "2026-12-21-orange-prismwall",
    "url": "sudosilo.github.io/2026-12-21-orange-prismwall/",
    "repo": "sudosilo/2026-12-21-orange-prismwall",
+   "pushed": "2026-12-22",
+   "built": "2026-12-22",
+   "source": "main",
+   "status": "built",
+   "description": ""
+  },
+  {
+   "name": "2026-12-21-purple-dt-flagging",
+   "url": "sudosilo.github.io/2026-12-21-purple-dt-flagging/",
+   "repo": "sudosilo/2026-12-21-purple-dt-flagging",
    "pushed": "2026-12-22",
    "built": "2026-12-22",
    "source": "main",
