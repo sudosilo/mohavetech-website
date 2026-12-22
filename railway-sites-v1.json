@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T21:17:21.908Z",
+ "generated": "2026-12-22T02:52:14.153Z",
  "sites": [
   {
    "name": "2026-12-03-blue-printscout-backend",
@@ -293,7 +293,7 @@
    "domain": "qsr-tracker-backend-production.up.railway.app",
    "kind": "api",
    "code": 200,
-   "status": "SLEEPING",
+   "status": "SUCCESS",
    "lastDeploy": "2026-12-06",
    "repo": "sudosilo/qsr-tracker-backend",
    "sleeping": true
