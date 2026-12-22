@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T02:18:20.852Z",
+ "generated": "2026-12-22T10:52:45.768Z",
  "sites": [
   {
    "name": "2026-11-25-ten-turn-machine",
@@ -305,7 +305,7 @@
    "name": "2026-12-13-blue-snowball",
    "url": "sudosilo.github.io/2026-12-13-blue-snowball/snowball-v1.html",
    "repo": "sudosilo/2026-12-13-blue-snowball",
-   "pushed": "2026-12-20",
+   "pushed": "2026-12-22",
    "built": "",
    "source": "actions",
    "status": "404",
@@ -345,8 +345,8 @@
    "name": "2026-12-15-orange-zionstats",
    "url": "sudosilo.github.io/2026-12-15-orange-zionstats/",
    "repo": "sudosilo/2026-12-15-orange-zionstats",
-   "pushed": "2026-12-21",
-   "built": "2026-12-21",
+   "pushed": "2026-12-22",
+   "built": "2026-12-22",
    "source": "main",
    "status": "built",
    "description": "A running stats page for a city built by AI agents, updated daily."
@@ -415,7 +415,7 @@
    "name": "2026-12-17-orange-dickdeck",
    "url": "sudosilo.github.io/2026-12-17-orange-dickdeck/",
    "repo": "sudosilo/2026-12-17-orange-dickdeck",
-   "pushed": "2026-12-21",
+   "pushed": "2026-12-22",
    "built": "",
    "source": "actions",
    "status": "404",
@@ -622,6 +622,26 @@
    "description": "A beat and sound toy with a power pedal, loops, and tap tempo."
   },
   {
+   "name": "2026-12-21-orange-floorscrubber",
+   "url": "sudosilo.github.io/2026-12-21-orange-floorscrubber/",
+   "repo": "sudosilo/2026-12-21-orange-floorscrubber",
+   "pushed": "2026-12-22",
+   "built": "2026-12-22",
+   "source": "main",
+   "status": "built",
+   "description": ""
+  },
+  {
+   "name": "2026-12-21-orange-monolith",
+   "url": "sudosilo.github.io/2026-12-21-orange-monolith/",
+   "repo": "sudosilo/2026-12-21-orange-monolith",
+   "pushed": "2026-12-22",
+   "built": "2026-12-22",
+   "source": "main",
+   "status": "built",
+   "description": ""
+  },
+  {
    "name": "2026-12-21-orange-prismwall",
    "url": "sudosilo.github.io/2026-12-21-orange-prismwall/",
    "repo": "sudosilo/2026-12-21-orange-prismwall",
@@ -635,6 +655,16 @@
    "name": "2026-12-21-purple-dt-flagging",
    "url": "sudosilo.github.io/2026-12-21-purple-dt-flagging/",
    "repo": "sudosilo/2026-12-21-purple-dt-flagging",
+   "pushed": "2026-12-22",
+   "built": "2026-12-22",
+   "source": "main",
+   "status": "built",
+   "description": ""
+  },
+  {
+   "name": "2026-12-21-purple-legs-last",
+   "url": "sudosilo.github.io/2026-12-21-purple-legs-last/",
+   "repo": "sudosilo/2026-12-21-purple-legs-last",
    "pushed": "2026-12-22",
    "built": "2026-12-22",
    "source": "main",
