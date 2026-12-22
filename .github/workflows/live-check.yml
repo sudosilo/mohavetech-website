@@ -1,0 +1,12 @@
+name: live-check
+# One time: compares the live site with the repo and shows the latest Vercel deploys.
+on: { push: { branches: [master], paths: [.github/workflows/live-check.yml] } }
+permissions: {}
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - env: { VERCEL_TOKEN: "${{ secrets.VERCEL_TOKEN }}" }
+        run: |
+          curl -s https://mohave.wtf/pages-v1.json | python3 -c "import json,sys;d=json.load(sys.stdin);print('LIVE',d.get('generated'),[s['name'] for s in d['sites'] if s['name'].startswith('2026-12-21')])"
+          curl -s -H "Authorization: Bearer $VERCEL_TOKEN" "https://api.vercel.com/v6/deployments?app=mohavetech-website&limit=5&slug=sudosilo2-1771s-projects" | python3 -c "import json,sys,datetime;[print('DEP',datetime.datetime.utcfromtimestamp(x['created']/1000),x['state'],x.get('target'),(x.get('meta') or {}).get('githubCommitMessage','')[:50]) for x in json.load(sys.stdin).get('deployments',[])]"
