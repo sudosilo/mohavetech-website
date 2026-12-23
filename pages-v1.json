@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T19:41:56.335Z",
+ "generated": "2026-12-23T01:49:58.625Z",
  "sites": [
   {
    "name": "2026-11-25-ten-turn-machine",
@@ -680,6 +680,26 @@
    "source": "main",
    "status": "built",
    "description": "A factory game where you dig scrap, press parts and weld robots that walk out on their own legs."
+  },
+  {
+   "name": "2026-12-22-green-orange-sports-ball",
+   "url": "sudosilo.github.io/2026-12-22-green-orange-sports-ball/",
+   "repo": "sudosilo/2026-12-22-green-orange-sports-ball",
+   "pushed": "2026-12-22",
+   "built": "2026-12-22",
+   "source": "main",
+   "status": "built",
+   "description": ""
+  },
+  {
+   "name": "2026-12-22-purple-simon-says",
+   "url": "sudosilo.github.io/2026-12-22-purple-simon-says/",
+   "repo": "sudosilo/2026-12-22-purple-simon-says",
+   "pushed": "2026-12-22",
+   "built": "2026-12-22",
+   "source": "main",
+   "status": "built",
+   "description": ""
   },
   {
    "name": "anthropic-percentage-pop-up-game",
