@@ -592,7 +592,7 @@
  },
  {
   "name": "control-troll",
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "aliases": [
    "control-troll-sudosilo2-1771s-projects.vercel.app",
    "control-troll-git-main-sudosilo2-1771s-projects.vercel.app"
@@ -986,15 +986,6 @@
   ]
  },
  {
-  "name": "looper",
-  "date": "2026-12-22",
-  "aliases": [
-   "looper-sooty.vercel.app",
-   "looper-sudosilo2-1771s-projects.vercel.app",
-   "looper-git-master-sudosilo2-1771s-projects.vercel.app"
-  ]
- },
- {
   "name": "lv-liquor-map",
   "date": "2026-11-30",
   "aliases": [
@@ -1067,7 +1058,7 @@
  },
  {
   "name": "mohave-wtf",
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "aliases": [
    "mohave-wtf.vercel.app",
    "mohave-wtf-sudosilo2-1771s-projects.vercel.app",
