@@ -1,6 +1,16 @@
 {
- "generated": "2026-12-23T01:49:58.625Z",
+ "generated": "2026-12-23T11:00:34.105Z",
  "sites": [
+  {
+   "name": "2026-04-20-blue-dustdevil",
+   "url": "sudosilo.github.io/2026-04-20-blue-dustdevil/",
+   "repo": "sudosilo/2026-04-20-blue-dustdevil",
+   "pushed": "2026-12-23",
+   "built": "2026-12-23",
+   "source": "master",
+   "status": "built",
+   "description": "A pad based loop recorder with band sync and ready made grooves."
+  },
   {
    "name": "2026-11-25-ten-turn-machine",
    "url": "sudosilo.github.io/2026-11-25-ten-turn-machine/",
@@ -305,7 +315,7 @@
    "name": "2026-12-13-blue-snowball",
    "url": "sudosilo.github.io/2026-12-13-blue-snowball/snowball-v1.html",
    "repo": "sudosilo/2026-12-13-blue-snowball",
-   "pushed": "2026-12-22",
+   "pushed": "2026-12-23",
    "built": "",
    "source": "actions",
    "status": "404",
@@ -325,8 +335,8 @@
    "name": "2026-12-13-orange-shirts",
    "url": "sudosilo.github.io/2026-12-13-orange-shirts/",
    "repo": "sudosilo/2026-12-13-orange-shirts",
-   "pushed": "2026-12-21",
-   "built": "2026-12-21",
+   "pushed": "2026-12-23",
+   "built": "2026-12-23",
    "source": "main",
    "status": "built",
    "description": "A workshop for planning, printing, and selling shirt designs."
@@ -345,8 +355,8 @@
    "name": "2026-12-15-orange-zionstats",
    "url": "sudosilo.github.io/2026-12-15-orange-zionstats/",
    "repo": "sudosilo/2026-12-15-orange-zionstats",
-   "pushed": "2026-12-22",
-   "built": "2026-12-22",
+   "pushed": "2026-12-23",
+   "built": "2026-12-23",
    "source": "main",
    "status": "built",
    "description": "A running stats page for a city built by AI agents, updated daily."
@@ -790,6 +800,16 @@
    "source": "main",
    "status": "built",
    "description": "Audio reactive terminal that reacts to music or the microphone, with themes and small games."
+  },
+  {
+   "name": "welcome-2-Mohavetech",
+   "url": "sudosilo.github.io/welcome-2-Mohavetech/",
+   "repo": "sudosilo/welcome-2-Mohavetech",
+   "pushed": "2026-12-23",
+   "built": "2026-12-23",
+   "source": "main",
+   "status": "built",
+   "description": ""
   },
   {
    "name": "welcome-to-the-madness",
