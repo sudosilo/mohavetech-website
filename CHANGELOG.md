@@ -1,5 +1,7 @@
 App Index changelog
 
+2026-12-24, v2026.12.24. Added an Adsterra banner in a fixed slot above the page title.
+
 2026-12-22, v2026.12.22. Every app row has a YouTube square: gray until the app has a video, red and tappable once its link is in youtube-v1.json.
 
 2026-12-21, v2026.12.21. GitHub Pages apps now link to their actual page instead of the bare repo address, which was a 404 for every app without an index page. The Pages scan also runs whenever its own code changes.
