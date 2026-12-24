@@ -1,4 +1,8 @@
 {
+  "rewrites": [
+    { "source": "/launch", "destination": "/mohavetech-launch-v1.html" },
+    { "source": "/launch/:game", "destination": "/mohavetech-launch-page-v1.html" }
+  ],
   "headers": [
     {
       "source": "/(.*)",
