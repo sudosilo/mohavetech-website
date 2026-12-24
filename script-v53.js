@@ -66,7 +66,7 @@ const baseDates = {
   "city-seek": "2026-11-27",
   "coffee-autosim": "2026-11-29",
   "coffeekit1": "2026-11-29",
-  "control-troll": "2026-12-23",
+  "control-troll": "2026-12-24",
   "conveyor-sim": "2026-12-23",
   "cross-venue-equivalence-engine": "2026-12-23",
   "daily-outline": "2026-11-29",
