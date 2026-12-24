@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T19:23:14.545Z",
+ "generated": "2026-12-24T02:00:15.133Z",
  "sites": [
   {
    "name": "2026-04-20-blue-dustdevil",
@@ -335,8 +335,8 @@
    "name": "2026-12-13-orange-shirts",
    "url": "sudosilo.github.io/2026-12-13-orange-shirts/",
    "repo": "sudosilo/2026-12-13-orange-shirts",
-   "pushed": "2026-12-23",
-   "built": "2026-12-23",
+   "pushed": "2026-12-24",
+   "built": "2026-12-24",
    "source": "main",
    "status": "built",
    "description": "A workshop for planning, printing, and selling shirt designs."
@@ -719,6 +719,16 @@
    "built": "",
    "source": "actions",
    "status": "404",
+   "description": ""
+  },
+  {
+   "name": "2026-12-23-purple-pajamastanradio",
+   "url": "sudosilo.github.io/2026-12-23-purple-pajamastanradio/",
+   "repo": "sudosilo/2026-12-23-purple-pajamastanradio",
+   "pushed": "2026-12-23",
+   "built": "2026-12-23",
+   "source": "main",
+   "status": "built",
    "description": ""
   },
   {
