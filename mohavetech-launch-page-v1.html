@@ -7,6 +7,7 @@ main{max-width:980px;margin:0 auto;padding:18px 18px 180px}
 #art{width:100%;aspect-ratio:16/9;object-fit:cover;border:4px solid #1d2433;border-radius:18px;background:#bfd2ee;display:block}
 h1{font-size:clamp(34px,7vw,60px);line-height:1.05;margin:22px 0 8px;color:#1b5fbf}#line{font-size:clamp(19px,3.4vw,25px);font-weight:700;max-width:30ch}
 #when{margin:20px 0;font-weight:700}#when b{color:#1b5fbf}
+#play{display:block;max-width:420px;margin:22px 0 0;padding:18px 24px;background:#1b5fbf;color:#fff;border:4px solid #1d2433;border-radius:16px;font-size:26px;font-weight:900;text-align:center;text-decoration:none}#play:hover{background:#164f9f}#play:focus-visible{outline:4px solid #e8b923;outline-offset:2px}
 #stores{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:18px 0 30px}
 #stores a,#stores span{display:flex;align-items:center;justify-content:center;min-height:60px;border:4px solid #1d2433;border-radius:14px;font-weight:800;text-decoration:none;text-align:center}
 #stores a{background:#1b5fbf;color:#fff}#stores a:hover{background:#164f9f}#stores a:focus-visible{outline:4px solid #e8b923;outline-offset:2px}#stores span{background:#fff;color:#51607a;border-color:#a9b8d0}
@@ -15,7 +16,7 @@ h1{font-size:clamp(34px,7vw,60px);line-height:1.05;margin:22px 0 8px;color:#1b5f
 #video{width:100%;aspect-ratio:16/9;border:4px solid #1d2433;border-radius:18px;margin-top:26px}
 #ad{width:320px;height:50px;margin:34px auto 0;overflow:hidden}[hidden]{display:none!important}
 </style></head><body><main id="m" hidden>
-<img id="art" alt=""><h1 id="name"></h1><p id="line"></p><p id="when"></p><div id="stores"></div><div id="about"></div>
+<img id="art" alt=""><h1 id="name"></h1><p id="line"></p><a id="play" hidden>Play it free now</a><p id="when"></p><div id="stores"></div><div id="about"></div>
 <iframe id="video" title="Trailer" allowfullscreen hidden></iframe><div id="shots"></div><div id="ad" hidden></div></main>
 <script>
 (async()=>{
@@ -29,6 +30,7 @@ const hit=k=>{if(/^(localhost|127\.)/.test(location.hostname)){(window.__hits=wi
 try{fetch('https://2026-10-30-orange-scores.vercel.app/api/hit?site='+encodeURIComponent('launch.'+id+'/'+k),{mode:'cors',keepalive:true}).catch(()=>{})}catch(e){}};
 hit('v.'+from);
 document.title=g.name;$('name').textContent=g.name;$('line').textContent=g.line;$('art').src=g.art;$('art').alt=g.name;
+if(g.play){$('play').href=g.play;$('play').hidden=false;$('play').addEventListener('click',()=>hit('c.'+from+'.play'))}
 const out=Date.now()>=Date.parse(g.release),days=Math.ceil((Date.parse(g.release)-Date.now())/864e5);
 $('when').innerHTML=out?'<b>Out now</b>':'<b></b>';if(!out)$('when').firstChild.textContent='Coming '+g.releaseText+(days>1?', '+days+' days to go':', tomorrow');
 g.stores.forEach(s=>{let e;if(s.url){e=document.createElement('a');const u=new URL(s.url);u.searchParams.set('utm_source',from);u.searchParams.set('utm_campaign',id);u.searchParams.set('utm_medium','launch');e.href=u.href;e.rel='noopener';e.target='_blank';e.addEventListener('click',()=>hit('c.'+from+'.'+s.id))}else e=document.createElement('span');e.textContent=s.url?s.name:s.name+' soon';$('stores').appendChild(e)});

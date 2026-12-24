@@ -6,19 +6,19 @@
    "line": "A clumsy ninja in the wrong shoes. He falls over a lot. He never dies.",
    "about": [
     "He wanted to be a ninja. What he got was a blue belt and a pair of shoes two sizes too big.",
-    "Run, wall jump and slide through the dojo, the rooftops, the laundry and the castle. Hide in the curtains when the guard lights swing over. When he starts to tip, catch him with a quick jump, or let him go and enjoy it.",
+    "Run, wall jump and slide through thirty two levels in the dojo, the rooftops, the laundry and the castle. Hide in the curtains when the guard lights swing over. Run when the giant vacuum shows up. When he starts to tip, catch him with a quick jump, or let him go and enjoy it.",
     "If a shoe flies off, go and get it. The door will not let him leave without it."
    ],
    "release": "2027-03-09T10:00:00-08:00",
    "releaseText": "March 9, 2027",
-   "play": "",
+   "play": "https://sudosilo.github.io/2026-12-18-blue-bluebelt/",
    "video": "",
    "ads": false,
    "art": "https://sudosilo.github.io/2026-12-18-blue-bluebelt/store/bluebelt-v2-cover-landscape-1920x1080.png",
    "shots": [
-    "https://sudosilo.github.io/2026-12-18-blue-bluebelt/store/bluebelt-v2-screenshot-2.png",
-    "https://sudosilo.github.io/2026-12-18-blue-bluebelt/store/bluebelt-v2-screenshot-5.png",
-    "https://sudosilo.github.io/2026-12-18-blue-bluebelt/store/bluebelt-v2-screenshot-6.png"
+    "https://sudosilo.github.io/2026-12-18-blue-bluebelt/store/bluebelt-v3-screenshot-1.png",
+    "https://sudosilo.github.io/2026-12-18-blue-bluebelt/store/bluebelt-v3-screenshot-4.png",
+    "https://sudosilo.github.io/2026-12-18-blue-bluebelt/store/bluebelt-v3-screenshot-6.png"
    ],
    "stores": [
     {
@@ -124,6 +124,13 @@
      "spend": 0,
      "sales": 0,
      "income": 0
+    },
+    {
+     "id": "radio",
+     "name": "Pajamastan Radio, mohave.wtf/ninja",
+     "spend": 0,
+     "sales": 0,
+     "income": 0
     }
    ],
    "dates": [
@@ -142,6 +149,14 @@
     [
      "2027-02-02",
      "Announcement"
+    ],
+    [
+     "2027-02-02",
+     "YouTube ads start"
+    ],
+    [
+     "2027-02-09",
+     "First YouTube ad readout"
     ],
     [
      "2027-02-16",
@@ -224,17 +239,17 @@
       {
        "t": "Deeper backgrounds and a bigger hero",
        "who": "Claude",
-       "done": false
+       "done": true
       },
       {
        "t": "A new trick in every world",
        "who": "Claude",
-       "done": false
+       "done": true
       },
       {
        "t": "Longer play time and a stronger ending",
        "who": "Claude",
-       "done": false
+       "done": true
       },
       {
        "t": "Music and sound pass",
@@ -281,7 +296,7 @@
       {
        "t": "Six screenshots with action in all of them",
        "who": "Claude",
-       "done": false
+       "done": true
       },
       {
        "t": "Store description, long and short",
@@ -341,8 +356,13 @@
        "done": false
       },
       {
-       "t": "Finish Google ads account verification",
+       "t": "Finish Google ads account verification, since the YouTube ads need it by February 2",
        "who": "Blue",
+       "done": false
+      },
+      {
+       "t": "Load both YouTube ads into Google ads, paused, each with its own tracked link",
+       "who": "Both",
        "done": false
       },
       {
@@ -388,6 +408,16 @@
        "done": false
       },
       {
+       "t": "Two YouTube ads, each one wide and tall",
+       "who": "Claude",
+       "done": true
+      },
+      {
+       "t": "Two radio spots for Pajamastan Radio, long and short",
+       "who": "Claude",
+       "done": true
+      },
+      {
        "t": "Titles and thumbnails",
        "who": "Claude",
        "done": false
@@ -427,6 +457,21 @@
       {
        "t": "Reply to every comment for the first day after each video",
        "who": "Blue",
+       "done": false
+      },
+      {
+       "t": "Turn on both YouTube ads the day the first video drops",
+       "who": "Blue",
+       "done": false
+      },
+      {
+       "t": "Put the radio spots on Pajamastan Radio",
+       "who": "Both",
+       "done": false
+      },
+      {
+       "t": "Read the YouTube ads after one week, turn off the loser, keep the winner running to launch day",
+       "who": "Both",
        "done": false
       },
       {
@@ -487,7 +532,7 @@
        "done": false
       },
       {
-       "t": "Turn on the paid ads",
+       "t": "Raise the YouTube ad money and point it at the trailer, then turn on the Reddit ads",
        "who": "Blue",
        "done": false
       },
