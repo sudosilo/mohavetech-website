@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T02:00:15.133Z",
+ "generated": "2026-12-24T10:59:48.703Z",
  "sites": [
   {
    "name": "2026-04-20-blue-dustdevil",
@@ -235,8 +235,8 @@
    "name": "2026-12-11-orange-highway",
    "url": "sudosilo.github.io/2026-12-11-orange-highway/",
    "repo": "sudosilo/2026-12-11-orange-highway",
-   "pushed": "2026-12-20",
-   "built": "2026-12-20",
+   "pushed": "2026-12-24",
+   "built": "2026-12-24",
    "source": "main",
    "status": "built",
    "description": "A road builder game where you lay roads and signals to keep cars moving."
@@ -315,7 +315,7 @@
    "name": "2026-12-13-blue-snowball",
    "url": "sudosilo.github.io/2026-12-13-blue-snowball/snowball-v1.html",
    "repo": "sudosilo/2026-12-13-blue-snowball",
-   "pushed": "2026-12-23",
+   "pushed": "2026-12-24",
    "built": "",
    "source": "actions",
    "status": "404",
@@ -355,8 +355,8 @@
    "name": "2026-12-15-orange-zionstats",
    "url": "sudosilo.github.io/2026-12-15-orange-zionstats/",
    "repo": "sudosilo/2026-12-15-orange-zionstats",
-   "pushed": "2026-12-23",
-   "built": "2026-12-23",
+   "pushed": "2026-12-24",
+   "built": "2026-12-24",
    "source": "main",
    "status": "built",
    "description": "A running stats page for a city built by AI agents, updated daily."
@@ -525,8 +525,8 @@
    "name": "2026-12-19-orange-catmosaic",
    "url": "sudosilo.github.io/2026-12-19-orange-catmosaic/",
    "repo": "sudosilo/2026-12-19-orange-catmosaic",
-   "pushed": "2026-12-20",
-   "built": "2026-12-20",
+   "pushed": "2026-12-24",
+   "built": "2026-12-24",
    "source": "main",
    "status": "built",
    "description": "A grid of tiny pixel cats that walk and recolor to redraw a video."
