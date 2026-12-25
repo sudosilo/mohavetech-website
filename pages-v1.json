@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T01:56:51.324Z",
+ "generated": "2026-12-25T11:11:41.602Z",
  "sites": [
   {
    "name": "2026-04-20-blue-dustdevil",
@@ -33,10 +33,10 @@
   },
   {
    "name": "2026-11-27-blue-familytree",
-   "url": "sudosilo.github.io/2026-11-27-blue-familytree/2026-11-27-blue-familytree-v4.html",
+   "url": "sudosilo.github.io/2026-11-27-blue-familytree/2026-11-27-blue-familytree-v5.html",
    "repo": "sudosilo/2026-11-27-blue-familytree",
-   "pushed": "2026-12-20",
-   "built": "2026-12-20",
+   "pushed": "2026-12-25",
+   "built": "2026-12-25",
    "source": "main",
    "status": "built",
    "description": "A year by year family and career simulation"
@@ -315,7 +315,7 @@
    "name": "2026-12-13-blue-snowball",
    "url": "sudosilo.github.io/2026-12-13-blue-snowball/snowball-v1.html",
    "repo": "sudosilo/2026-12-13-blue-snowball",
-   "pushed": "2026-12-24",
+   "pushed": "2026-12-25",
    "built": "",
    "source": "actions",
    "status": "404",
@@ -335,8 +335,8 @@
    "name": "2026-12-13-orange-shirts",
    "url": "sudosilo.github.io/2026-12-13-orange-shirts/",
    "repo": "sudosilo/2026-12-13-orange-shirts",
-   "pushed": "2026-12-24",
-   "built": "2026-12-24",
+   "pushed": "2026-12-25",
+   "built": "2026-12-25",
    "source": "main",
    "status": "built",
    "description": "A workshop for taking shirt designs from idea to print files and sellable packs."
@@ -355,8 +355,8 @@
    "name": "2026-12-15-orange-zionstats",
    "url": "sudosilo.github.io/2026-12-15-orange-zionstats/",
    "repo": "sudosilo/2026-12-15-orange-zionstats",
-   "pushed": "2026-12-24",
-   "built": "2026-12-24",
+   "pushed": "2026-12-25",
+   "built": "2026-12-25",
    "source": "main",
    "status": "built",
    "description": "A running stats page for a city built by AI agents, updated daily."
@@ -425,7 +425,7 @@
    "name": "2026-12-17-orange-dickdeck",
    "url": "sudosilo.github.io/2026-12-17-orange-dickdeck/",
    "repo": "sudosilo/2026-12-17-orange-dickdeck",
-   "pushed": "2026-12-24",
+   "pushed": "2026-12-25",
    "built": "",
    "source": "actions",
    "status": "404",
@@ -445,8 +445,8 @@
    "name": "2026-12-18-blue-bluebelt",
    "url": "sudosilo.github.io/2026-12-18-blue-bluebelt/",
    "repo": "sudosilo/2026-12-18-blue-bluebelt",
-   "pushed": "2026-12-24",
-   "built": "2026-12-24",
+   "pushed": "2026-12-25",
+   "built": "2026-12-25",
    "source": "main",
    "status": "built",
    "description": "A touch platformer starring a clumsy ninja who never dies."
@@ -752,6 +752,16 @@
    "description": ""
   },
   {
+   "name": "2026-12-24-orange-irrigation",
+   "url": "sudosilo.github.io/2026-12-24-orange-irrigation/",
+   "repo": "sudosilo/2026-12-24-orange-irrigation",
+   "pushed": "2026-12-25",
+   "built": "2026-12-25",
+   "source": "main",
+   "status": "built",
+   "description": ""
+  },
+  {
    "name": "anthropic-percentage-pop-up-game",
    "url": "sudosilo.github.io/anthropic-percentage-pop-up-game/",
    "repo": "sudosilo/anthropic-percentage-pop-up-game",
@@ -835,8 +845,8 @@
    "name": "termbeat",
    "url": "sudosilo.github.io/termbeat/",
    "repo": "sudosilo/termbeat",
-   "pushed": "2026-12-20",
-   "built": "2026-12-20",
+   "pushed": "2026-12-25",
+   "built": "2026-12-25",
    "source": "main",
    "status": "built",
    "description": "Audio reactive terminal that reacts to music or the microphone, with themes and small games."
