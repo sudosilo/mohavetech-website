@@ -1,76 +1,6 @@
 {
- "generated": "2026-12-25T02:10:45.573Z",
+ "generated": "2026-12-25T11:20:13.482Z",
  "sites": [
-  {
-   "name": "Floor Scrubber Simulator",
-   "domain": "sudosilo.itch.io/floor-scrubber",
-   "kind": "site",
-   "store": "itch.io",
-   "lastDeploy": null
-  },
-  {
-   "name": "FAIRING",
-   "domain": "sudosilo.itch.io/fairing",
-   "kind": "site",
-   "store": "itch.io",
-   "lastDeploy": null
-  },
-  {
-   "name": "Ascend",
-   "domain": "sudosilo.itch.io/ascend",
-   "kind": "site",
-   "store": "itch.io",
-   "lastDeploy": null
-  },
-  {
-   "name": "Tile-topia",
-   "domain": "sudosilo.itch.io/tile-topia",
-   "kind": "site",
-   "store": "itch.io",
-   "lastDeploy": null
-  },
-  {
-   "name": "Packet Baron",
-   "domain": "sudosilo.itch.io/packet-baron",
-   "kind": "site",
-   "store": "itch.io",
-   "lastDeploy": null
-  },
-  {
-   "name": "MobbyHill",
-   "domain": "sudosilo.itch.io/mobbyhill",
-   "kind": "site",
-   "store": "itch.io",
-   "lastDeploy": null
-  },
-  {
-   "name": "Sky Flow",
-   "domain": "sudosilo.itch.io/skyflow-orange",
-   "kind": "site",
-   "store": "itch.io",
-   "lastDeploy": null
-  },
-  {
-   "name": "Mill-ionaire",
-   "domain": "sudosilo.itch.io/mill-ionaire",
-   "kind": "site",
-   "store": "itch.io",
-   "lastDeploy": null
-  },
-  {
-   "name": "Gladhand Dockyard",
-   "domain": "sudosilo.itch.io/gladhand-dockyard",
-   "kind": "site",
-   "store": "itch.io",
-   "lastDeploy": null
-  },
-  {
-   "name": "EDMIA",
-   "domain": "sudosilo.itch.io/edmia",
-   "kind": "site",
-   "store": "itch.io",
-   "lastDeploy": null
-  },
   {
    "name": "South Mountain, Phoenix, Arizona",
    "domain": "ia1hub-9v.myshopify.com/products/south-mountain-phoenix-arizona",
@@ -181,6 +111,76 @@
    "domain": "silosurge.gumroad.com/l/xjwdxh",
    "kind": "site",
    "store": "Gumroad",
+   "lastDeploy": null
+  },
+  {
+   "name": "Floor Scrubber Simulator",
+   "domain": "sudosilo.itch.io/floor-scrubber",
+   "kind": "site",
+   "store": "itch.io",
+   "lastDeploy": null
+  },
+  {
+   "name": "FAIRING",
+   "domain": "sudosilo.itch.io/fairing",
+   "kind": "site",
+   "store": "itch.io",
+   "lastDeploy": null
+  },
+  {
+   "name": "Ascend",
+   "domain": "sudosilo.itch.io/ascend",
+   "kind": "site",
+   "store": "itch.io",
+   "lastDeploy": null
+  },
+  {
+   "name": "Tile-topia",
+   "domain": "sudosilo.itch.io/tile-topia",
+   "kind": "site",
+   "store": "itch.io",
+   "lastDeploy": null
+  },
+  {
+   "name": "Packet Baron",
+   "domain": "sudosilo.itch.io/packet-baron",
+   "kind": "site",
+   "store": "itch.io",
+   "lastDeploy": null
+  },
+  {
+   "name": "MobbyHill",
+   "domain": "sudosilo.itch.io/mobbyhill",
+   "kind": "site",
+   "store": "itch.io",
+   "lastDeploy": null
+  },
+  {
+   "name": "Sky Flow",
+   "domain": "sudosilo.itch.io/skyflow-orange",
+   "kind": "site",
+   "store": "itch.io",
+   "lastDeploy": null
+  },
+  {
+   "name": "Mill-ionaire",
+   "domain": "sudosilo.itch.io/mill-ionaire",
+   "kind": "site",
+   "store": "itch.io",
+   "lastDeploy": null
+  },
+  {
+   "name": "Gladhand Dockyard",
+   "domain": "sudosilo.itch.io/gladhand-dockyard",
+   "kind": "site",
+   "store": "itch.io",
+   "lastDeploy": null
+  },
+  {
+   "name": "EDMIA",
+   "domain": "sudosilo.itch.io/edmia",
+   "kind": "site",
+   "store": "itch.io",
    "lastDeploy": null
   },
   {
