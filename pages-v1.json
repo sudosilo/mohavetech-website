@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T22:00:23.830Z",
+ "generated": "2026-12-26T22:29:58.468Z",
  "sites": [
   {
    "name": "2026-04-20-blue-dustdevil",
@@ -890,6 +890,16 @@
    "source": "main",
    "status": "built",
    "description": "The account GitHub Pages home page that redirects to the main site"
+  },
+  {
+   "name": "tanks-and-zombies",
+   "url": "sudosilo.github.io/tanks-and-zombies/",
+   "repo": "sudosilo/tanks-and-zombies",
+   "pushed": "2026-12-26",
+   "built": "2026-12-26",
+   "source": "master",
+   "status": "built",
+   "description": "Tank versus zombie horde wave shooter with unlockable skins."
   },
   {
    "name": "termbeat",
