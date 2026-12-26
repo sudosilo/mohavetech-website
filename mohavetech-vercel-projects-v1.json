@@ -1,7 +1,7 @@
 [
  {
   "name": "2026-10-18-orange-testbed",
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "aliases": [
    "2026-10-18-orange-testbed-sudosilo2-1771s-projects.vercel.app",
    "2026-10-18-orange-testbed-git-main-sudosilo2-1771s-projects.vercel.app"
@@ -36,7 +36,7 @@
  },
  {
   "name": "2026-10-30-orange-scores",
-  "date": "2026-12-24",
+  "date": "2026-12-26",
   "aliases": [
    "2026-10-30-orange-scores.vercel.app",
    "2026-10-30-orange-scores-sudosilo2-1771s-projects.vercel.app",
@@ -117,7 +117,7 @@
  },
  {
   "name": "2026-11-19-blue-just-five-more",
-  "date": "2026-11-27",
+  "date": "2026-12-26",
   "aliases": [
    "2026-11-19-blue-just-five-more.vercel.app",
    "2026-11-19-blue-just-five-more-sudosilo2-1771s-projects.vercel.app",
@@ -144,7 +144,7 @@
  },
  {
   "name": "2026-11-22-orange-hubview",
-  "date": "2026-11-26",
+  "date": "2026-12-26",
   "aliases": [
    "2026-11-22-orange-hubview.vercel.app",
    "2026-11-22-orange-hubview-sudosilo2-1771s-projects.vercel.app",
@@ -162,7 +162,7 @@
  },
  {
   "name": "2026-11-24-blue-estate-dossier",
-  "date": "2026-11-27",
+  "date": "2026-12-26",
   "aliases": [
    "2026-11-24-blue-estate-dossier.vercel.app",
    "2026-11-24-blue-estate-dossier-sudosilo2-1771s-projects.vercel.app",
@@ -460,10 +460,11 @@
  },
  {
   "name": "bloxx",
-  "date": "2026-11-28",
+  "date": "2026-12-26",
   "aliases": [
    "bloxx-three.vercel.app",
-   "bloxx-sudosilo2-1771s-projects.vercel.app"
+   "bloxx-sudosilo2-1771s-projects.vercel.app",
+   "bloxx-git-main-sudosilo2-1771s-projects.vercel.app"
   ]
  },
  {
@@ -565,7 +566,7 @@
  },
  {
   "name": "city-seek",
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "aliases": [
    "city-seek.vercel.app",
    "city-seek-sudosilo2-1771s-projects.vercel.app",
@@ -594,6 +595,7 @@
   "name": "control-troll",
   "date": "2026-12-26",
   "aliases": [
+   "control-troll.vercel.app",
    "control-troll-sudosilo2-1771s-projects.vercel.app",
    "control-troll-git-main-sudosilo2-1771s-projects.vercel.app"
   ]
@@ -946,7 +948,7 @@
  },
  {
   "name": "itchy-troll",
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "aliases": [
    "itchy-troll.vercel.app",
    "itchy-troll-sudosilo2-1771s-projects.vercel.app",
@@ -955,7 +957,7 @@
  },
  {
   "name": "j30p4rdy",
-  "date": "2026-11-30",
+  "date": "2026-12-26",
   "aliases": [
    "j30p4rdy.vercel.app",
    "j30p4rdy-sudosilo2-1771s-projects.vercel.app",
@@ -981,7 +983,7 @@
  },
  {
   "name": "lartte",
-  "date": "2026-11-30",
+  "date": "2026-12-26",
   "aliases": [
    "lartte.vercel.app",
    "lartte-sudosilo2-1771s-projects.vercel.app",
@@ -990,7 +992,7 @@
  },
  {
   "name": "lv-liquor-map",
-  "date": "2026-11-30",
+  "date": "2026-12-26",
   "aliases": [
    "lv-liquor-map.vercel.app",
    "lv-liquor-map-sudosilo2-1771s-projects.vercel.app",
@@ -1061,7 +1063,7 @@
  },
  {
   "name": "mohave-wtf",
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "aliases": [
    "mohave-wtf.vercel.app",
    "mohave-wtf-sudosilo2-1771s-projects.vercel.app",
@@ -1070,7 +1072,7 @@
  },
  {
   "name": "mohavetech-contracts",
-  "date": "2026-11-30",
+  "date": "2026-12-26",
   "aliases": [
    "mohavetech-contracts.vercel.app",
    "mohavetech-contracts-sudosilo2-1771s-projects.vercel.app",
@@ -1079,7 +1081,7 @@
  },
  {
   "name": "mohavetech-website",
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "aliases": [
    "mohave.wtf",
    "mohavetech.wtf",
@@ -1090,7 +1092,7 @@
  },
  {
   "name": "nanoverse",
-  "date": "2026-11-30",
+  "date": "2026-12-26",
   "aliases": [
    "nanoverse-psi.vercel.app",
    "nanoverse-sudosilo2-1771s-projects.vercel.app",
@@ -1108,10 +1110,11 @@
  },
  {
   "name": "offset-listener",
-  "date": "2026-11-11",
+  "date": "2026-12-26",
   "aliases": [
    "offset-listener.vercel.app",
-   "offset-listener-sudosilo2-1771s-projects.vercel.app"
+   "offset-listener-sudosilo2-1771s-projects.vercel.app",
+   "offset-listener-git-main-sudosilo2-1771s-projects.vercel.app"
   ]
  },
  {
@@ -1205,7 +1208,7 @@
  },
  {
   "name": "pdf-yourself",
-  "date": "2026-11-30",
+  "date": "2026-12-26",
   "aliases": [
    "pdf-yourself.vercel.app",
    "pdf-yourself-sudosilo2-1771s-projects.vercel.app",
@@ -1292,7 +1295,7 @@
  },
  {
   "name": "repo-cloner",
-  "date": "2026-11-30",
+  "date": "2026-12-26",
   "aliases": [
    "repo-cloner-khaki.vercel.app",
    "repo-cloner-sudosilo2-1771s-projects.vercel.app",
@@ -1354,7 +1357,7 @@
  },
  {
   "name": "scorpion-supper",
-  "date": "2026-11-30",
+  "date": "2026-12-26",
   "aliases": [
    "scorpion-supper.vercel.app",
    "scorpion-supper-sudosilo2-1771s-projects.vercel.app",
@@ -1405,7 +1408,7 @@
  },
  {
   "name": "skyflow-orange",
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "aliases": [
    "skyflow-orange.vercel.app",
    "skyflow-orange-sudosilo2-1771s-projects.vercel.app",
@@ -1464,7 +1467,7 @@
  },
  {
   "name": "stackloom-meta",
-  "date": "2026-11-30",
+  "date": "2026-12-26",
   "aliases": [
    "stackloom-meta.vercel.app",
    "stackloom-meta-sudosilo2-1771s-projects.vercel.app",
@@ -1518,7 +1521,7 @@
  },
  {
   "name": "tanksandzombies",
-  "date": "2026-10-13",
+  "date": "2026-12-26",
   "aliases": [
    "tanksandzombies.vercel.app",
    "tanksandzombies-sudosilo2-1771s-projects.vercel.app",
@@ -1536,7 +1539,7 @@
  },
  {
   "name": "text-based-game",
-  "date": "2026-12-02",
+  "date": "2026-12-26",
   "aliases": [
    "text-based-game-nine.vercel.app",
    "text-based-game-sudosilo2-1771s-projects.vercel.app",
@@ -1545,7 +1548,7 @@
  },
  {
   "name": "thanks-for-watching",
-  "date": "2026-12-02",
+  "date": "2026-12-26",
   "aliases": [
    "thanks-for-watching.vercel.app",
    "thanks-for-watching-sudosilo2-1771s-projects.vercel.app",
@@ -1599,7 +1602,7 @@
  },
  {
   "name": "tomatomo",
-  "date": "2026-12-02",
+  "date": "2026-12-26",
   "aliases": [
    "tomatomo.vercel.app",
    "tomatomo-sudosilo2-1771s-projects.vercel.app",
