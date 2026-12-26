@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T10:34:25.498Z",
+ "generated": "2026-12-26T17:50:41.803Z",
  "sites": [
   {
    "name": "2026-12-03-blue-printscout-backend",
@@ -52,7 +52,7 @@
    "kind": "api",
    "code": 200,
    "status": "SUCCESS",
-   "lastDeploy": "2026-12-25",
+   "lastDeploy": "2026-12-26",
    "repo": "sudosilo/2026-12-01-orange-adserver",
    "sleeping": false
   },
@@ -227,7 +227,7 @@
    "domain": "fieldtwin-api-production.up.railway.app",
    "kind": "api",
    "code": 200,
-   "status": "SLEEPING",
+   "status": "SUCCESS",
    "lastDeploy": "2026-11-16",
    "repo": null,
    "sleeping": true
@@ -360,7 +360,7 @@
    "kind": "error",
    "code": 404,
    "status": "SUCCESS",
-   "lastDeploy": "2026-12-25",
+   "lastDeploy": "2026-12-26",
    "repo": "sudosilo/2026-11-25-green-starfighter",
    "sleeping": false
   },
