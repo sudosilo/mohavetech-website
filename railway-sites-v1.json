@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T22:00:20.277Z",
+ "generated": "2026-12-26T22:23:00.223Z",
  "sites": [
   {
    "name": "2026-12-03-blue-printscout-backend",
@@ -293,7 +293,7 @@
    "domain": "qsr-tracker-backend-production.up.railway.app",
    "kind": "api",
    "code": 200,
-   "status": "SLEEPING",
+   "status": "SUCCESS",
    "lastDeploy": "2026-12-22",
    "repo": "sudosilo/qsr-tracker-backend",
    "sleeping": true
@@ -403,7 +403,7 @@
    "domain": "stompbox-lab-api-production.up.railway.app",
    "kind": "api",
    "code": 200,
-   "status": "SLEEPING",
+   "status": "SUCCESS",
    "lastDeploy": "2026-11-08",
    "repo": null,
    "sleeping": true
