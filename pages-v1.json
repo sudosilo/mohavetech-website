@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T17:53:18.912Z",
+ "generated": "2026-12-26T22:00:23.830Z",
  "sites": [
   {
    "name": "2026-04-20-blue-dustdevil",
@@ -10,6 +10,16 @@
    "source": "master",
    "status": "built",
    "description": "A loop recorder with eight loops at once, microphone pads, songs and band sync."
+  },
+  {
+   "name": "2026-11-25-green-starfighter",
+   "url": "sudosilo.github.io/2026-11-25-green-starfighter/",
+   "repo": "sudosilo/2026-11-25-green-starfighter",
+   "pushed": "2026-12-26",
+   "built": "2026-12-26",
+   "source": "main",
+   "status": "built",
+   "description": "Wireframe space dogfighting game with story missions, race and territory modes, and online scores."
   },
   {
    "name": "2026-11-25-ten-turn-machine",
@@ -25,8 +35,8 @@
    "name": "2026-11-26-green-ghostwing",
    "url": "sudosilo.github.io/2026-11-26-green-ghostwing/",
    "repo": "sudosilo/2026-11-26-green-ghostwing",
-   "pushed": "2026-12-24",
-   "built": "2026-12-24",
+   "pushed": "2026-12-26",
+   "built": "2026-12-26",
    "source": "master",
    "status": "built",
    "description": "Aircraft game with a hangar, five aircraft, loadouts, and drone defense missions."
@@ -85,8 +95,8 @@
    "name": "2026-11-28-green-buffet-tycoon",
    "url": "sudosilo.github.io/2026-11-28-green-buffet-tycoon/",
    "repo": "sudosilo/2026-11-28-green-buffet-tycoon",
-   "pushed": "2026-12-22",
-   "built": "2026-12-22",
+   "pushed": "2026-12-26",
+   "built": "2026-12-26",
    "source": "main",
    "status": "built",
    "description": "A restaurant game where you run a buffet with a host stand, bussers, and staff."
@@ -275,8 +285,8 @@
    "name": "2026-12-11-orange-retailtherapy",
    "url": "sudosilo.github.io/2026-12-11-orange-retailtherapy/",
    "repo": "sudosilo/2026-12-11-orange-retailtherapy",
-   "pushed": "2026-12-20",
-   "built": "2026-12-20",
+   "pushed": "2026-12-26",
+   "built": "2026-12-26",
    "source": "main",
    "status": "built",
    "description": "A first person shopping game in an aisle of machines with missions and a collection binder."
@@ -615,8 +625,8 @@
    "name": "2026-12-21-blue-pressurewasher",
    "url": "sudosilo.github.io/2026-12-21-blue-pressurewasher/",
    "repo": "sudosilo/2026-12-21-blue-pressurewasher",
-   "pushed": "2026-12-24",
-   "built": "2026-12-24",
+   "pushed": "2026-12-26",
+   "built": "2026-12-26",
    "source": "main",
    "status": "built",
    "description": "A cleaning game where your finger is the nozzle and hitting too hard scars the surface."
@@ -762,6 +772,26 @@
    "description": "A driving and building game where you lay out sprinklers to save a neighbor's lawn."
   },
   {
+   "name": "2026-12-26-orange-rivertown",
+   "url": "sudosilo.github.io/2026-12-26-orange-rivertown/",
+   "repo": "sudosilo/2026-12-26-orange-rivertown",
+   "pushed": "2026-12-26",
+   "built": "2026-12-26",
+   "source": "main",
+   "status": "built",
+   "description": ""
+  },
+  {
+   "name": "2026-12-26-purple-solenoid-symmetry",
+   "url": "sudosilo.github.io/2026-12-26-purple-solenoid-symmetry/",
+   "repo": "sudosilo/2026-12-26-purple-solenoid-symmetry",
+   "pushed": "2026-12-26",
+   "built": "2026-12-26",
+   "source": "main",
+   "status": "built",
+   "description": ""
+  },
+  {
    "name": "anthropic-percentage-pop-up-game",
    "url": "sudosilo.github.io/anthropic-percentage-pop-up-game/",
    "repo": "sudosilo/anthropic-percentage-pop-up-game",
@@ -802,6 +832,16 @@
    "description": "Hold a phone near a speaker and read the tempo of the music in beats per minute"
   },
   {
+   "name": "chromahum-zq",
+   "url": "sudosilo.github.io/chromahum-zq/",
+   "repo": "sudosilo/chromahum-zq",
+   "pushed": "2026-12-26",
+   "built": "2026-12-26",
+   "source": "main",
+   "status": "built",
+   "description": "An instrument that turns camera colors into sound, with tiles, patterns, and an infinite canvas."
+  },
+  {
    "name": "cockpit-racer",
    "url": "sudosilo.github.io/cockpit-racer/",
    "repo": "sudosilo/cockpit-racer",
@@ -839,7 +879,7 @@
    "built": "2026-12-26",
    "source": "main",
    "status": "built",
-   "description": ""
+   "description": "A studio game with orders, terminals, agents, developers, and offices."
   },
   {
    "name": "sudosilo.github.io",
