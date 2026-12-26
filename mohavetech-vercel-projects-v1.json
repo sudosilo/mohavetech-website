@@ -180,7 +180,7 @@
  },
  {
   "name": "2026-11-25-green-hopper",
-  "date": "2026-12-24",
+  "date": "2026-12-26",
   "aliases": [
    "2026-11-25-green-hopper.vercel.app",
    "2026-11-25-green-hopper-sudosilo2-1771s-projects.vercel.app",
@@ -189,7 +189,7 @@
  },
  {
   "name": "2026-11-25-purple-lobhill",
-  "date": "2026-12-20",
+  "date": "2026-12-26",
   "aliases": [
    "2026-11-25-purple-lobhill.vercel.app",
    "2026-11-25-purple-lobhill-sudosilo2-1771s-projects.vercel.app",
@@ -530,15 +530,6 @@
   ]
  },
  {
-  "name": "chromahum-zq",
-  "date": "2026-12-23",
-  "aliases": [
-   "chromahum-zq.vercel.app",
-   "chromahum-zq-sudosilo2-1771s-projects.vercel.app",
-   "chromahum-zq-git-main-sudosilo2-1771s-projects.vercel.app"
-  ]
- },
- {
   "name": "chromatogram",
   "date": "2026-08-16",
   "aliases": [
@@ -595,7 +586,6 @@
   "name": "control-troll",
   "date": "2026-12-26",
   "aliases": [
-   "control-troll.vercel.app",
    "control-troll-sudosilo2-1771s-projects.vercel.app",
    "control-troll-git-main-sudosilo2-1771s-projects.vercel.app"
   ]
@@ -856,23 +846,6 @@
    "gladhand-dockyard.vercel.app",
    "gladhand-dockyard-sudosilo2-1771s-projects.vercel.app",
    "gladhand-dockyard-git-main-sudosilo2-1771s-projects.vercel.app"
-  ]
- },
- {
-  "name": "gr33n-5t4rf1ght3r",
-  "date": "2026-11-26",
-  "aliases": [
-   "gr33n-5t4rf1ght3r.vercel.app",
-   "gr33n-5t4rf1ght3r-sudosilo2-1771s-projects.vercel.app"
-  ]
- },
- {
-  "name": "green-ghostwing",
-  "date": "2026-12-24",
-  "aliases": [
-   "green-ghostwing.vercel.app",
-   "green-ghostwing-sudosilo2-1771s-projects.vercel.app",
-   "green-ghostwing-git-master-sudosilo2-1771s-projects.vercel.app"
   ]
  },
  {
@@ -1463,15 +1436,6 @@
   "aliases": [
    "spirits-atlas.vercel.app",
    "spirits-atlas-sudosilo2-1771s-projects.vercel.app"
-  ]
- },
- {
-  "name": "stackloom-meta",
-  "date": "2026-12-26",
-  "aliases": [
-   "stackloom-meta.vercel.app",
-   "stackloom-meta-sudosilo2-1771s-projects.vercel.app",
-   "stackloom-meta-git-main-sudosilo2-1771s-projects.vercel.app"
   ]
  },
  {
