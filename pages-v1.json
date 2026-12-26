@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T01:52:25.646Z",
+ "generated": "2026-12-26T10:41:18.099Z",
  "sites": [
   {
    "name": "2026-04-20-blue-dustdevil",
@@ -315,7 +315,7 @@
    "name": "2026-12-13-blue-snowball",
    "url": "sudosilo.github.io/2026-12-13-blue-snowball/snowball-v1.html",
    "repo": "sudosilo/2026-12-13-blue-snowball",
-   "pushed": "2026-12-25",
+   "pushed": "2026-12-26",
    "built": "",
    "source": "actions",
    "status": "404",
@@ -355,8 +355,8 @@
    "name": "2026-12-15-orange-zionstats",
    "url": "sudosilo.github.io/2026-12-15-orange-zionstats/",
    "repo": "sudosilo/2026-12-15-orange-zionstats",
-   "pushed": "2026-12-25",
-   "built": "2026-12-25",
+   "pushed": "2026-12-26",
+   "built": "2026-12-26",
    "source": "main",
    "status": "built",
    "description": "A running stats page for a city built by AI agents, updated daily."
