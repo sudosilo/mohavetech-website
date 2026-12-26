@@ -163,7 +163,6 @@ const baseDates = {
   "spectral-engine": "2026-11-25",
   "spectrastrain": "2026-10-07",
   "spirits-atlas": "2026-09-11",
-  "stackloom-meta": "2026-12-26",
   "starwake-game": "2026-12-20",
   "stompbox-lab": "2026-12-20",
   "strudel-samples": "2026-12-20",

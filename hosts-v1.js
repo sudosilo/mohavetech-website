@@ -137,6 +137,7 @@
     "bpm-finder": "Music and Visualizers",
     "cockpit-racer": "Games",
     "dronecamp": "Business and Equipment",
+    "stackloom-meta": "Games", // BLUE PHONE EDIT
     "South Mountain, Phoenix, Arizona": "Business and Equipment",
     "2026-11-28-green-buffet-tycoon": "Games", "welcome-to-the-madness": "Games", "skwiglemint": "Games",
     "termbeat": "Music and Visualizers", "bitfield-synth": "Music and Visualizers",

@@ -832,6 +832,16 @@
    "description": "A stack planning tool with a builder, randomizer, diagram, and templates."
   },
   {
+   "name": "stackloom-meta",
+   "url": "sudosilo.github.io/stackloom-meta/",
+   "repo": "sudosilo/stackloom-meta",
+   "pushed": "2026-12-26",
+   "built": "2026-12-26",
+   "source": "main",
+   "status": "built",
+   "description": ""
+  },
+  {
    "name": "sudosilo.github.io",
    "url": "sudosilo.github.io/",
    "repo": "sudosilo/sudosilo.github.io",
