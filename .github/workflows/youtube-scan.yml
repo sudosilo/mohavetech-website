@@ -1,0 +1,36 @@
+name: youtube-scan
+# Lists every video on the @Mohavetech channel and saves youtube-v1.json for the hub. Runs every six hours and on demand.
+on:
+  schedule:
+    - cron: "23 */6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [master]
+    paths: [youtube-scan-v1.js, .github/workflows/youtube-scan.yml]
+permissions: {}
+jobs:
+  scan:
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: List videos
+        env:
+          YT_KEY: ${{ secrets.YT_KEY }}
+        run: node youtube-scan-v1.js
+      - name: Save
+        run: |
+          git config user.name "mohave-sync-bot"
+          git config user.email "mohave-sync-bot@users.noreply.github.com"
+          git add youtube-v1.json
+          git diff --cached --quiet && exit 0
+          git commit -m "refresh youtube video list"
+          git pull --rebase origin master
+          git push
