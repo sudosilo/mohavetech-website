@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T22:37:06.482Z",
+ "generated": "2026-12-27T06:05:21.057Z",
  "channel": {
   "id": "UCbWw1OoOUf2i_p4p-YbD-pQ",
   "title": "Mohave Technology Group ",
@@ -7,13 +7,39 @@
  },
  "videos": [
   {
+   "id": "Zk17IoFm8pI",
+   "title": "Leg day was yesterday. Finger Lifting Champion",
+   "published": "2026-12-27T03:00:20Z",
+   "scheduled": null,
+   "privacy": "public",
+   "seconds": 20,
+   "views": 117,
+   "links": [
+    "sudosilo.github.io/2026-12-11-orange-fingerlift",
+    "mohave.wtf"
+   ]
+  },
+  {
+   "id": "lBRZxd5ww3U",
+   "title": "Your tower crane license came in. Sky Flow",
+   "published": "2026-12-27T00:00:23Z",
+   "scheduled": null,
+   "privacy": "public",
+   "seconds": 20,
+   "views": 67,
+   "links": [
+    "skyflow-orange.vercel.app",
+    "mohave.wtf"
+   ]
+  },
+  {
    "id": "p0B9odxxQRk",
    "title": "Fifty bikes, one road, zero brakes. Fairing",
    "published": "2026-12-26T03:00:12Z",
    "scheduled": null,
    "privacy": "public",
    "seconds": 20,
-   "views": 158,
+   "views": 159,
    "links": [
     "sudosilo.github.io/2026-12-06-orange-fairing",
     "mohave.wtf"
@@ -26,7 +52,7 @@
    "scheduled": null,
    "privacy": "public",
    "seconds": 20,
-   "views": 82,
+   "views": 83,
    "links": [
     "sudosilo.github.io/2026-12-21-blue-lawnmower",
     "mohave.wtf"
@@ -65,7 +91,7 @@
    "scheduled": null,
    "privacy": "public",
    "seconds": 20,
-   "views": 1278,
+   "views": 1276,
    "links": [
     "mobbyhill.vercel.app",
     "mohave.wtf"
