@@ -1233,7 +1233,7 @@
  },
  {
   "name": "rainbow-run",
-  "date": "2026-12-21",
+  "date": "2026-12-26",
   "aliases": [
    "rainbow-run-ochre.vercel.app",
    "rainbow-run-sudosilo2-1771s-projects.vercel.app",
@@ -1481,14 +1481,6 @@
    "suno-forge-kappa.vercel.app",
    "suno-forge-sudosilo2-1771s-projects.vercel.app",
    "suno-forge-git-main-sudosilo2-1771s-projects.vercel.app"
-  ]
- },
- {
-  "name": "tanksandzombies",
-  "date": "2026-12-26",
-  "aliases": [
-   "tanksandzombies-sudosilo2-1771s-projects.vercel.app",
-   "tanksandzombies-git-master-sudosilo2-1771s-projects.vercel.app"
   ]
  },
  {
