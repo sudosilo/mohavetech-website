@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T06:41:50.080Z",
+ "generated": "2026-12-27T14:04:21.136Z",
  "sites": [
   {
    "name": "2026-04-20-blue-dustdevil",
@@ -35,8 +35,8 @@
    "name": "2026-11-26-green-ghostwing",
    "url": "sudosilo.github.io/2026-11-26-green-ghostwing/",
    "repo": "sudosilo/2026-11-26-green-ghostwing",
-   "pushed": "2026-12-26",
-   "built": "2026-12-26",
+   "pushed": "2026-12-27",
+   "built": "2026-12-27",
    "source": "master",
    "status": "built",
    "description": "Aircraft game with a hangar, five aircraft, loadouts, and drone defense missions."
@@ -665,8 +665,8 @@
    "name": "2026-12-21-orange-floorscrubber",
    "url": "sudosilo.github.io/2026-12-21-orange-floorscrubber/",
    "repo": "sudosilo/2026-12-21-orange-floorscrubber",
-   "pushed": "2026-12-25",
-   "built": "2026-12-25",
+   "pushed": "2026-12-27",
+   "built": "2026-12-27",
    "source": "main",
    "status": "built",
    "description": "A ride along floor scrubber game set in five messy places at night."
@@ -845,8 +845,8 @@
    "name": "2026-12-26-orange-rivertown",
    "url": "sudosilo.github.io/2026-12-26-orange-rivertown/",
    "repo": "sudosilo/2026-12-26-orange-rivertown",
-   "pushed": "2026-12-26",
-   "built": "2026-12-26",
+   "pushed": "2026-12-27",
+   "built": "2026-12-27",
    "source": "main",
    "status": "built",
    "description": ""
@@ -855,8 +855,8 @@
    "name": "2026-12-26-purple-solenoid-symmetry",
    "url": "sudosilo.github.io/2026-12-26-purple-solenoid-symmetry/",
    "repo": "sudosilo/2026-12-26-purple-solenoid-symmetry",
-   "pushed": "2026-12-26",
-   "built": "2026-12-26",
+   "pushed": "2026-12-27",
+   "built": "2026-12-27",
    "source": "main",
    "status": "built",
    "description": ""
