@@ -1,0 +1,33 @@
+name: auto-sort
+# Sorts new apps into hub categories by reading each app's page. Runs every three hours and on demand.
+on:
+  schedule:
+    - cron: "41 */3 * * *"
+  workflow_dispatch:
+  push:
+    branches: [master]
+    paths: [auto-sort-v1.js, .github/workflows/auto-sort.yml]
+permissions: {}
+jobs:
+  run:
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node auto-sort-v1.js
+      - name: Save
+        run: |
+          git config user.name "mohave-sync-bot"
+          git config user.email "mohave-sync-bot@users.noreply.github.com"
+          git add cats-auto-v1.json
+          git diff --cached --quiet && exit 0
+          git commit -m "auto-sort new apps"
+          git pull --rebase origin master
+          git push

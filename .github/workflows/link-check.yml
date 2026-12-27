@@ -1,0 +1,33 @@
+name: link-check
+# Checks every app address on the hub once a week and saves the ones that do not load.
+on:
+  schedule:
+    - cron: "7 15 * * 1"
+  workflow_dispatch:
+  push:
+    branches: [master]
+    paths: [link-check-v1.js, .github/workflows/link-check.yml]
+permissions: {}
+jobs:
+  run:
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node link-check-v1.js
+      - name: Save
+        run: |
+          git config user.name "mohave-sync-bot"
+          git config user.email "mohave-sync-bot@users.noreply.github.com"
+          git add broken-v1.json
+          git diff --cached --quiet && exit 0
+          git commit -m "weekly address check"
+          git pull --rebase origin master
+          git push
