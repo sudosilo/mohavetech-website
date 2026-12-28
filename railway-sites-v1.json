@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T22:06:17.406Z",
+ "generated": "2026-12-28T22:56:52.244Z",
  "sites": [
   {
    "name": "2026-12-03-blue-printscout-backend",
@@ -227,7 +227,7 @@
    "domain": "fieldtwin-api-production.up.railway.app",
    "kind": "api",
    "code": 200,
-   "status": "SLEEPING",
+   "status": "SUCCESS",
    "lastDeploy": "2026-11-16",
    "repo": null,
    "sleeping": true
@@ -348,7 +348,7 @@
    "domain": "rie-api-production.up.railway.app",
    "kind": "api",
    "code": 200,
-   "status": "SLEEPING",
+   "status": "SUCCESS",
    "lastDeploy": "2026-12-06",
    "repo": "sudosilo/rie-api",
    "sleeping": true
@@ -403,7 +403,7 @@
    "domain": "stompbox-lab-api-production.up.railway.app",
    "kind": "api",
    "code": 200,
-   "status": "SLEEPING",
+   "status": "SUCCESS",
    "lastDeploy": "2026-11-08",
    "repo": null,
    "sleeping": true
