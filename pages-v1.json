@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T23:05:22.071Z",
+ "generated": "2026-12-29T07:45:59.696Z",
  "sites": [
   {
    "name": "2026-04-20-blue-dustdevil",
@@ -95,8 +95,8 @@
    "name": "2026-11-28-green-buffet-tycoon",
    "url": "sudosilo.github.io/2026-11-28-green-buffet-tycoon/",
    "repo": "sudosilo/2026-11-28-green-buffet-tycoon",
-   "pushed": "2026-12-26",
-   "built": "2026-12-26",
+   "pushed": "2026-12-29",
+   "built": "2026-12-29",
    "source": "main",
    "status": "built",
    "description": "A restaurant game where you run a buffet with a host stand, bussers, and staff."
@@ -105,8 +105,8 @@
    "name": "2026-11-28-orange-balloondrop",
    "url": "sudosilo.github.io/2026-11-28-orange-balloondrop/",
    "repo": "sudosilo/2026-11-28-orange-balloondrop",
-   "pushed": "2026-12-24",
-   "built": "2026-11-29",
+   "pushed": "2026-12-29",
+   "built": "2026-12-29",
    "source": "gh-pages",
    "status": "built",
    "description": "Arcade game where you steer a reticle and drop balloons on targets from the air."
@@ -325,7 +325,7 @@
    "name": "2026-12-13-blue-snowball",
    "url": "sudosilo.github.io/2026-12-13-blue-snowball/snowball-v1.html",
    "repo": "sudosilo/2026-12-13-blue-snowball",
-   "pushed": "2026-12-28",
+   "pushed": "2026-12-29",
    "built": "",
    "source": "actions",
    "status": "404",
@@ -365,8 +365,8 @@
    "name": "2026-12-15-orange-zionstats",
    "url": "sudosilo.github.io/2026-12-15-orange-zionstats/",
    "repo": "sudosilo/2026-12-15-orange-zionstats",
-   "pushed": "2026-12-28",
-   "built": "2026-12-28",
+   "pushed": "2026-12-29",
+   "built": "2026-12-29",
    "source": "main",
    "status": "built",
    "description": "A running stats page for a city built by AI agents, updated daily."
@@ -892,11 +892,41 @@
    "description": "A store page where you design a tiny game console with your name on it."
   },
   {
+   "name": "2026-12-28-orange-spinoff",
+   "url": "sudosilo.github.io/2026-12-28-orange-spinoff/",
+   "repo": "sudosilo/2026-12-28-orange-spinoff",
+   "pushed": "2026-12-29",
+   "built": "2026-12-29",
+   "source": "main",
+   "status": "built",
+   "description": ""
+  },
+  {
+   "name": "67-press-proccessor",
+   "url": "sudosilo.github.io/67-press-proccessor/",
+   "repo": "sudosilo/67-press-proccessor",
+   "pushed": "2026-12-28",
+   "built": "2026-12-28",
+   "source": "gh-pages",
+   "status": "built",
+   "description": "Box dieline designer and press roll layout tool."
+  },
+  {
+   "name": "aliens-win",
+   "url": "sudosilo.github.io/aliens-win/",
+   "repo": "sudosilo/aliens-win",
+   "pushed": "2026-12-29",
+   "built": "2026-12-29",
+   "source": "main",
+   "status": "built",
+   "description": "An arcade shooter where you fly a UFO against waves."
+  },
+  {
    "name": "anthropic-percentage-pop-up-game",
    "url": "sudosilo.github.io/anthropic-percentage-pop-up-game/",
    "repo": "sudosilo/anthropic-percentage-pop-up-game",
-   "pushed": "2026-12-24",
-   "built": "2026-12-24",
+   "pushed": "2026-12-28",
+   "built": "2026-12-28",
    "source": "main",
    "status": "built",
    "description": "A typing game where pop-ups keep covering the screen."
@@ -905,18 +935,28 @@
    "name": "beewars",
    "url": "sudosilo.github.io/beewars/",
    "repo": "sudosilo/beewars",
-   "pushed": "2026-12-24",
-   "built": "2026-12-24",
+   "pushed": "2026-12-29",
+   "built": "2026-12-29",
    "source": "main",
    "status": "built",
    "description": "A territory control game where two bee colonies compete for pollen and land."
   },
   {
+   "name": "birdix",
+   "url": "sudosilo.github.io/birdix/",
+   "repo": "sudosilo/birdix",
+   "pushed": "2026-12-28",
+   "built": "2026-12-29",
+   "source": "master",
+   "status": "built",
+   "description": "Bird territory game with free paint and stained glass modes"
+  },
+  {
    "name": "bitfield-synth",
    "url": "sudosilo.github.io/bitfield-synth/",
    "repo": "sudosilo/bitfield-synth",
-   "pushed": "2026-12-24",
-   "built": "2026-12-24",
+   "pushed": "2026-12-29",
+   "built": "2026-12-29",
    "source": "master",
    "status": "built",
    "description": "Pixel field visualizer driven by math expressions, audio, and images."
@@ -925,8 +965,8 @@
    "name": "bpm-finder",
    "url": "sudosilo.github.io/bpm-finder/",
    "repo": "sudosilo/bpm-finder",
-   "pushed": "2026-12-24",
-   "built": "2026-12-24",
+   "pushed": "2026-12-29",
+   "built": "2026-12-29",
    "source": "main",
    "status": "built",
    "description": "Hold a phone near a speaker and read the tempo of the music in beats per minute"
@@ -1015,8 +1055,8 @@
    "name": "welcome-2-Mohavetech",
    "url": "sudosilo.github.io/welcome-2-Mohavetech/",
    "repo": "sudosilo/welcome-2-Mohavetech",
-   "pushed": "2026-12-24",
-   "built": "2026-12-24",
+   "pushed": "2026-12-29",
+   "built": "2026-12-29",
    "source": "main",
    "status": "built",
    "description": "A landing page for a small software company, plus extension privacy pages."
