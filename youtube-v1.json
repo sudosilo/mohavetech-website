@@ -1,11 +1,37 @@
 {
- "generated": "2026-12-29T20:12:37.679Z",
+ "generated": "2026-12-30T06:54:07.235Z",
  "channel": {
   "id": "UCbWw1OoOUf2i_p4p-YbD-pQ",
   "title": "Mohave Technology Group ",
   "subscribers": 15
  },
  "videos": [
+  {
+   "id": "ioSWHlOmRDQ",
+   "title": "The block game that turns your moves into a song. EDMIA",
+   "published": "2026-12-30T03:00:33Z",
+   "scheduled": null,
+   "privacy": "public",
+   "seconds": 20,
+   "views": 0,
+   "links": [
+    "edmia.vercel.app",
+    "mohave.wtf"
+   ]
+  },
+  {
+   "id": "Uv2Vs4F3Ckw",
+   "title": "Stare at this for ten seconds. Prism Wall",
+   "published": "2026-12-30T00:00:26Z",
+   "scheduled": null,
+   "privacy": "public",
+   "seconds": 20,
+   "views": 6,
+   "links": [
+    "sudosilo.github.io/2026-12-21-orange-prismwall",
+    "mohave.wtf"
+   ]
+  },
   {
    "id": "rkiubCwezaU",
    "title": "Locked in with the vending machines. Retail Therapy",
@@ -39,7 +65,7 @@
    "scheduled": null,
    "privacy": "public",
    "seconds": 20,
-   "views": 38,
+   "views": 40,
    "links": [
     "sudosilo.github.io/2026-12-11-orange-orehauler",
     "mohave.wtf"
@@ -78,7 +104,7 @@
    "scheduled": null,
    "privacy": "public",
    "seconds": 20,
-   "views": 56,
+   "views": 57,
    "links": [
     "skyflow-orange.vercel.app",
     "mohave.wtf"
