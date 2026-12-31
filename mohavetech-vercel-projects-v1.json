@@ -495,7 +495,7 @@
  },
  {
   "name": "carchive",
-  "date": "2026-12-23",
+  "date": "2026-12-31",
   "aliases": [
    "carchive-nine.vercel.app",
    "carchive-sudosilo2-1771s-projects.vercel.app",
@@ -592,7 +592,7 @@
  },
  {
   "name": "cross-venue-equivalence-engine",
-  "date": "2026-12-23",
+  "date": "2026-12-31",
   "aliases": [
    "cross-venue-equivalence-engine.vercel.app",
    "cross-venue-equivalence-engine-sudosilo2-1771s-projects.vercel.app",
@@ -761,7 +761,7 @@
  },
  {
   "name": "field-twin",
-  "date": "2026-12-28",
+  "date": "2026-12-31",
   "aliases": [
    "field-twin-teal.vercel.app",
    "field-twin-sudosilo2-1771s-projects.vercel.app",
@@ -912,7 +912,7 @@
  },
  {
   "name": "itchy-troll",
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "aliases": [
    "itchy-troll.vercel.app",
    "itchy-troll-sudosilo2-1771s-projects.vercel.app",
@@ -1050,6 +1050,7 @@
    "mohave.wtf",
    "mohavetech.wtf",
    "mohavetech-website.vercel.app",
+   "mojave.wtf",
    "mohavetech-website-sudosilo2-1771s-projects.vercel.app",
    "mohavetech-website-git-master-sudosilo2-1771s-projects.vercel.app"
   ]
