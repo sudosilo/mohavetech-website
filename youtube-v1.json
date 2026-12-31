@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T06:55:57.135Z",
+ "generated": "2026-12-31T20:00:13.592Z",
  "channel": {
   "id": "UCbWw1OoOUf2i_p4p-YbD-pQ",
   "title": "Mohave Technology Group ",
@@ -7,13 +7,25 @@
  },
  "videos": [
   {
+   "id": "dLckqajzenE",
+   "title": "Build Stories: a headset with two orbs made of circuit boards",
+   "published": "2026-12-31T17:00:33Z",
+   "scheduled": null,
+   "privacy": "public",
+   "seconds": 57,
+   "views": 0,
+   "links": [
+    "mohave.wtf"
+   ]
+  },
+  {
    "id": "qITeGi1ZdJU",
    "title": "This website is a drum machine. Yes there is an air horn. Jungle Pedal",
    "published": "2026-12-31T03:00:14Z",
    "scheduled": null,
    "privacy": "public",
    "seconds": 20,
-   "views": 48,
+   "views": 45,
    "links": [
     "sudosilo.github.io/2026-12-11-orange-junglepedal",
     "mohave.wtf"
@@ -26,7 +38,7 @@
    "scheduled": null,
    "privacy": "public",
    "seconds": 20,
-   "views": 508,
+   "views": 746,
    "links": [
     "2026-11-22-orange-hubview.vercel.app",
     "mohave.wtf"
@@ -130,7 +142,7 @@
    "scheduled": null,
    "privacy": "public",
    "seconds": 20,
-   "views": 57,
+   "views": 58,
    "links": [
     "skyflow-orange.vercel.app",
     "mohave.wtf"
