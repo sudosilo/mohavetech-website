@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T07:29:50.541Z",
+ "generated": "2026-12-31T17:34:34.567Z",
  "sites": [
   {
    "name": "2026-04-20-blue-dustdevil",
@@ -95,8 +95,8 @@
    "name": "2026-11-28-green-buffet-tycoon",
    "url": "sudosilo.github.io/2026-11-28-green-buffet-tycoon/",
    "repo": "sudosilo/2026-11-28-green-buffet-tycoon",
-   "pushed": "2026-12-29",
-   "built": "2026-12-29",
+   "pushed": "2026-12-31",
+   "built": "2026-12-31",
    "source": "main",
    "status": "built",
    "description": "A restaurant game where you run a buffet with a host stand, bussers, and staff."
@@ -145,7 +145,7 @@
    "name": "2026-12-06-orange-fairing",
    "url": "sudosilo.github.io/2026-12-06-orange-fairing/",
    "repo": "sudosilo/2026-12-06-orange-fairing",
-   "pushed": "2026-12-30",
+   "pushed": "2026-12-31",
    "built": "",
    "source": "actions",
    "status": "404",
@@ -345,8 +345,8 @@
    "name": "2026-12-13-orange-shirts",
    "url": "sudosilo.github.io/2026-12-13-orange-shirts/",
    "repo": "sudosilo/2026-12-13-orange-shirts",
-   "pushed": "2026-12-30",
-   "built": "2026-12-30",
+   "pushed": "2026-12-31",
+   "built": "2026-12-31",
    "source": "main",
    "status": "built",
    "description": "A workshop for taking shirt designs from idea to print files and sellable packs."
@@ -665,8 +665,8 @@
    "name": "2026-12-21-orange-floorscrubber",
    "url": "sudosilo.github.io/2026-12-21-orange-floorscrubber/",
    "repo": "sudosilo/2026-12-21-orange-floorscrubber",
-   "pushed": "2026-12-30",
-   "built": "2026-12-30",
+   "pushed": "2026-12-31",
+   "built": "2026-12-31",
    "source": "main",
    "status": "built",
    "description": "A ride along floor scrubber game set in five messy places at night."
@@ -909,27 +909,27 @@
    "built": "",
    "source": "actions",
    "status": "404",
-   "description": ""
+   "description": "An Android app that prints business cards on a Kodak Mini 2 Retro photo printer."
   },
   {
    "name": "2026-12-30-purple-dry-cleaner",
    "url": "sudosilo.github.io/2026-12-30-purple-dry-cleaner/",
    "repo": "sudosilo/2026-12-30-purple-dry-cleaner",
-   "pushed": "2026-12-30",
-   "built": "2026-12-30",
+   "pushed": "2026-12-31",
+   "built": "2026-12-31",
    "source": "main",
    "status": "built",
-   "description": ""
+   "description": "A phone game about running the counter at a dry cleaning shop."
   },
   {
    "name": "2026-12-30-purple-pawn-shop",
    "url": "sudosilo.github.io/2026-12-30-purple-pawn-shop/",
    "repo": "sudosilo/2026-12-30-purple-pawn-shop",
-   "pushed": "2026-12-30",
-   "built": "2026-12-30",
+   "pushed": "2026-12-31",
+   "built": "2026-12-31",
    "source": "main",
    "status": "built",
-   "description": ""
+   "description": "A 3D browser game about running a pawn shop with 25 printable models and a workbench."
   },
   {
    "name": "2026-12-30-purple-pullup",
@@ -939,14 +939,24 @@
    "built": "2026-12-31",
    "source": "main",
    "status": "built",
-   "description": ""
+   "description": "A low poly glider game with a slingshot launch, mountain and mall maps, and tilt flying."
   },
   {
    "name": "2026-12-30-purple-roomcheck",
    "url": "sudosilo.github.io/2026-12-30-purple-roomcheck/",
    "repo": "sudosilo/2026-12-30-purple-roomcheck",
-   "pushed": "2026-12-30",
-   "built": "2026-12-30",
+   "pushed": "2026-12-31",
+   "built": "2026-12-31",
+   "source": "main",
+   "status": "built",
+   "description": "A rental scam check for Clark County that helps renters confirm who owns a place before paying."
+  },
+  {
+   "name": "2026-12-31-orange-specialtech",
+   "url": "sudosilo.github.io/2026-12-31-orange-specialtech/",
+   "repo": "sudosilo/2026-12-31-orange-specialtech",
+   "pushed": "2026-12-31",
+   "built": "2026-12-31",
    "source": "main",
    "status": "built",
    "description": ""
