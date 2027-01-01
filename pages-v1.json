@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T07:44:00.471Z",
+ "generated": "2027-01-01T17:48:42.309Z",
  "sites": [
   {
    "name": "2026-04-20-blue-dustdevil",
@@ -215,8 +215,8 @@
    "name": "2026-12-11-blue-glittermixer",
    "url": "sudosilo.github.io/2026-12-11-blue-glittermixer/",
    "repo": "sudosilo/2026-12-11-blue-glittermixer",
-   "pushed": "2026-12-28",
-   "built": "2026-12-28",
+   "pushed": "2027-01-01",
+   "built": "2027-01-01",
    "source": "main",
    "status": "built",
    "description": "A factory game about mixing glitter, glue and ink and shipping drums to trucks."
@@ -805,11 +805,11 @@
    "name": "2026-12-26-green-binder",
    "url": "sudosilo.github.io/2026-12-26-green-binder/",
    "repo": "sudosilo/2026-12-26-green-binder",
-   "pushed": "2026-12-28",
-   "built": "2026-12-28",
+   "pushed": "2027-01-01",
+   "built": "2027-01-01",
    "source": "main",
    "status": "built",
-   "description": ""
+   "description": "A verse writing tool that turns words into painted blocks, with rhyme tools and rap battles."
   },
   {
    "name": "2026-12-26-green-boaty-mcboat",
@@ -899,7 +899,7 @@
    "built": "2027-01-01",
    "source": "main",
    "status": "built",
-   "description": ""
+   "description": "Record on several phones at once, then mix them into one clean track."
   },
   {
    "name": "2026-12-28-orange-spinoff",
@@ -945,8 +945,8 @@
    "name": "2026-12-30-purple-pullup",
    "url": "sudosilo.github.io/2026-12-30-purple-pullup/",
    "repo": "sudosilo/2026-12-30-purple-pullup",
-   "pushed": "2026-12-31",
-   "built": "2026-12-31",
+   "pushed": "2027-01-01",
+   "built": "2027-01-01",
    "source": "main",
    "status": "built",
    "description": "A low poly glider game with a slingshot launch, mountain and mall maps, and tilt flying."
@@ -969,7 +969,7 @@
    "built": "2027-01-01",
    "source": "main",
    "status": "built",
-   "description": ""
+   "description": "A drawing tool with measuring, blueprint views, diagrams, and PDF output."
   },
   {
    "name": "2026-12-31-blue-phonepower",
@@ -979,32 +979,52 @@
    "built": "2027-01-01",
    "source": "gh-pages",
    "status": "built",
-   "description": ""
+   "description": "A prototype that turns old phones into a fleet and shows their combined speed on a live meter."
   },
   {
    "name": "2026-12-31-orange-autodirector",
    "url": "sudosilo.github.io/2026-12-31-orange-autodirector/",
    "repo": "sudosilo/2026-12-31-orange-autodirector",
-   "pushed": "2026-12-31",
-   "built": "2026-12-31",
+   "pushed": "2027-01-01",
+   "built": "2027-01-01",
    "source": "main",
    "status": "built",
-   "description": ""
+   "description": "Phones join a room as cameras and the app picks the best view for streaming."
   },
   {
    "name": "2026-12-31-orange-specialtech",
    "url": "sudosilo.github.io/2026-12-31-orange-specialtech/",
    "repo": "sudosilo/2026-12-31-orange-specialtech",
-   "pushed": "2026-12-31",
-   "built": "2026-12-31",
+   "pushed": "2027-01-01",
+   "built": "2027-01-01",
    "source": "main",
    "status": "built",
-   "description": ""
+   "description": "A private member portal with person pages, a tool shelf, requests, QR cards, and a map."
   },
   {
    "name": "2026-12-31-purple-phaistos-disc",
    "url": "sudosilo.github.io/2026-12-31-purple-phaistos-disc/",
    "repo": "sudosilo/2026-12-31-purple-phaistos-disc",
+   "pushed": "2027-01-01",
+   "built": "2027-01-01",
+   "source": "main",
+   "status": "built",
+   "description": "A workbench for exploring the Phaistos Disc, with photo views, theories, and a video."
+  },
+  {
+   "name": "2027-01-01-blue-teleprompter",
+   "url": "sudosilo.github.io/2027-01-01-blue-teleprompter/",
+   "repo": "sudosilo/2027-01-01-blue-teleprompter",
+   "pushed": "2027-01-01",
+   "built": "2027-01-01",
+   "source": "main",
+   "status": "built",
+   "description": ""
+  },
+  {
+   "name": "2027-01-01-orange-gamefactory",
+   "url": "sudosilo.github.io/2027-01-01-orange-gamefactory/",
+   "repo": "sudosilo/2027-01-01-orange-gamefactory",
    "pushed": "2027-01-01",
    "built": "2027-01-01",
    "source": "main",
@@ -1075,8 +1095,8 @@
    "name": "bpm-finder",
    "url": "sudosilo.github.io/bpm-finder/",
    "repo": "sudosilo/bpm-finder",
-   "pushed": "2026-12-29",
-   "built": "2026-12-29",
+   "pushed": "2027-01-01",
+   "built": "2027-01-01",
    "source": "main",
    "status": "built",
    "description": "Hold a phone near a speaker and read the tempo of the music in beats per minute"
