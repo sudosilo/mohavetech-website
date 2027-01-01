@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T05:51:34.202Z",
+ "generated": "2027-01-01T07:44:00.471Z",
  "sites": [
   {
    "name": "2026-04-20-blue-dustdevil",
@@ -890,6 +890,16 @@
    "source": "actions",
    "status": "404",
    "description": "A store page where you design a tiny game console with your name on it."
+  },
+  {
+   "name": "2026-12-27-orange-micarray",
+   "url": "sudosilo.github.io/2026-12-27-orange-micarray/",
+   "repo": "sudosilo/2026-12-27-orange-micarray",
+   "pushed": "2027-01-01",
+   "built": "2027-01-01",
+   "source": "main",
+   "status": "built",
+   "description": ""
   },
   {
    "name": "2026-12-28-orange-spinoff",
