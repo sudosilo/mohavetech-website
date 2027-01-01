@@ -1,11 +1,11 @@
 {
- "generated": "2027-01-01T05:54:01.622Z",
+ "generated": "2027-01-01T20:32:07.044Z",
  "start": "2026-04-05",
  "linesPerHour": 15,
  "hoursPerPersonMonth": 152,
  "sessionGapMinutes": 45,
- "realHours": 620.8,
- "sessions": 636,
+ "realHours": 625,
+ "sessions": 639,
  "repos": [
   {
    "name": "2026-12-17-blue-broadside",
@@ -23,13 +23,13 @@
    "name": "2026-12-13-orange-shirts",
    "created": "2026-12-13",
    "pushed": "2027-01-01",
-   "files": 74,
-   "lines": 10174,
-   "hours": 678,
-   "cocomo": 4168,
-   "commits": 85,
-   "sessions": 28,
-   "realHours": 16.3
+   "files": 76,
+   "lines": 10253,
+   "hours": 684,
+   "cocomo": 4202,
+   "commits": 87,
+   "sessions": 30,
+   "realHours": 16.8
   },
   {
    "name": "2026-12-17-orange-dickdeck",
@@ -51,21 +51,21 @@
    "lines": 9128,
    "hours": 609,
    "cocomo": 3719,
-   "commits": 176,
-   "sessions": 35,
-   "realHours": 16.7
+   "commits": 182,
+   "sessions": 37,
+   "realHours": 17.3
   },
   {
    "name": "mohavetech-website",
    "created": "2026-09-05",
    "pushed": "2027-01-01",
    "files": 111,
-   "lines": 6793,
-   "hours": 453,
-   "cocomo": 2727,
-   "commits": 289,
-   "sessions": 91,
-   "realHours": 44.8
+   "lines": 6866,
+   "hours": 458,
+   "cocomo": 2758,
+   "commits": 291,
+   "sessions": 93,
+   "realHours": 45.3
   },
   {
    "name": "artifactium",
@@ -118,7 +118,7 @@
   {
    "name": "rainbow-run",
    "created": "2026-11-05",
-   "pushed": "2026-12-26",
+   "pushed": "2027-01-01",
    "files": 45,
    "lines": 4490,
    "hours": 299,
@@ -150,6 +150,18 @@
    "commits": 108,
    "sessions": 44,
    "realHours": 26
+  },
+  {
+   "name": "2027-01-01-orange-gamefactory",
+   "created": "2027-01-01",
+   "pushed": "2027-01-01",
+   "files": 1,
+   "lines": 3942,
+   "hours": 263,
+   "cocomo": 1540,
+   "commits": 3,
+   "sessions": 1,
+   "realHours": 0.7
   },
   {
    "name": "2026-11-24-green-filecensus",
@@ -308,6 +320,18 @@
    "realHours": 4.5
   },
   {
+   "name": "2026-12-11-blue-glittermixer",
+   "created": "2026-12-11",
+   "pushed": "2027-01-01",
+   "files": 8,
+   "lines": 2447,
+   "hours": 163,
+   "cocomo": 934,
+   "commits": 6,
+   "sessions": 4,
+   "realHours": 2.1
+  },
+  {
    "name": "tanks-and-zombies",
    "created": "2026-07-04",
    "pushed": "2026-12-27",
@@ -346,7 +370,7 @@
   {
    "name": "field-twin",
    "created": "2026-10-06",
-   "pushed": "2026-12-31",
+   "pushed": "2027-01-01",
    "files": 24,
    "lines": 2354,
    "hours": 157,
@@ -354,6 +378,18 @@
    "commits": 151,
    "sessions": 68,
    "realHours": 33
+  },
+  {
+   "name": "2026-12-20-orange-pajamastan-avionics",
+   "created": "2026-12-21",
+   "pushed": "2027-01-01",
+   "files": 9,
+   "lines": 2287,
+   "hours": 152,
+   "cocomo": 870,
+   "commits": 17,
+   "sessions": 4,
+   "realHours": 1.5
   },
   {
    "name": "raineurysm",
@@ -368,18 +404,6 @@
    "realHours": 4.1
   },
   {
-   "name": "2026-12-20-orange-pajamastan-avionics",
-   "created": "2026-12-21",
-   "pushed": "2027-01-01",
-   "files": 9,
-   "lines": 2249,
-   "hours": 150,
-   "cocomo": 854,
-   "commits": 16,
-   "sessions": 3,
-   "realHours": 1.3
-  },
-  {
    "name": "2026-12-08-blue-phonemirror",
    "created": "2026-12-08",
    "pushed": "2026-12-21",
@@ -390,18 +414,6 @@
    "commits": 23,
    "sessions": 5,
    "realHours": 7.2
-  },
-  {
-   "name": "2026-12-11-blue-glittermixer",
-   "created": "2026-12-11",
-   "pushed": "2026-12-28",
-   "files": 7,
-   "lines": 2194,
-   "hours": 146,
-   "cocomo": 832,
-   "commits": 5,
-   "sessions": 3,
-   "realHours": 1.8
   },
   {
    "name": "2026-12-18-blue-bluebelt",
@@ -500,6 +512,18 @@
    "realHours": 2.6
   },
   {
+   "name": "mohave-wtf",
+   "created": "2026-10-17",
+   "pushed": "2027-01-01",
+   "files": 2,
+   "lines": 2003,
+   "hours": 134,
+   "cocomo": 757,
+   "commits": 9,
+   "sessions": 5,
+   "realHours": 2.7
+  },
+  {
    "name": "pajamastan-space-administration",
    "created": "2026-11-08",
    "pushed": "2026-12-29",
@@ -534,18 +558,6 @@
    "commits": 47,
    "sessions": 12,
    "realHours": 9
-  },
-  {
-   "name": "mohave-wtf",
-   "created": "2026-10-17",
-   "pushed": "2026-12-31",
-   "files": 2,
-   "lines": 1912,
-   "hours": 127,
-   "cocomo": 720,
-   "commits": 9,
-   "sessions": 5,
-   "realHours": 2.7
   },
   {
    "name": "2026-11-26-orange-rocketbench",
@@ -622,14 +634,14 @@
   {
    "name": "2026-10-18-orange-testbed",
    "created": "2026-10-19",
-   "pushed": "2026-12-31",
+   "pushed": "2027-01-01",
    "files": 21,
    "lines": 1828,
    "hours": 122,
    "cocomo": 687,
-   "commits": 293,
-   "sessions": 206,
-   "realHours": 66.2
+   "commits": 296,
+   "sessions": 209,
+   "realHours": 67
   },
   {
    "name": "2026-12-26-green-win98-scavenger",
@@ -1148,9 +1160,21 @@
    "realHours": 1.1
   },
   {
+   "name": "2026-12-31-blue-phonepower",
+   "created": "2027-01-01",
+   "pushed": "2027-01-01",
+   "files": 12,
+   "lines": 1024,
+   "hours": 68,
+   "cocomo": 374,
+   "commits": 6,
+   "sessions": 2,
+   "realHours": 0.8
+  },
+  {
    "name": "2026-12-26-green-binder",
    "created": "2026-12-27",
-   "pushed": "2026-12-28",
+   "pushed": "2027-01-01",
    "files": 1,
    "lines": 1003,
    "hours": 67,
@@ -1366,7 +1390,7 @@
   {
    "name": "control-troll",
    "created": "2026-10-12",
-   "pushed": "2026-12-31",
+   "pushed": "2027-01-01",
    "files": 9,
    "lines": 878,
    "hours": 59,
@@ -1378,7 +1402,7 @@
   {
    "name": "2026-12-31-orange-specialtech",
    "created": "2026-12-31",
-   "pushed": "2026-12-31",
+   "pushed": "2027-01-01",
    "files": 1,
    "lines": 871,
    "hours": 58,
@@ -1712,6 +1736,18 @@
    "realHours": 0.5
   },
   {
+   "name": "2027-01-01-blue-teleprompter",
+   "created": "2027-01-01",
+   "pushed": "2027-01-01",
+   "files": 6,
+   "lines": 731,
+   "hours": 49,
+   "cocomo": 263,
+   "commits": 3,
+   "sessions": 2,
+   "realHours": 0.6
+  },
+  {
    "name": "2026-12-21-blue-lawnmower",
    "created": "2026-12-22",
    "pushed": "2026-12-30",
@@ -1942,14 +1978,14 @@
   {
    "name": "steward-repo",
    "created": "2026-10-19",
-   "pushed": "2026-12-31",
+   "pushed": "2027-01-01",
    "files": 4,
    "lines": 644,
    "hours": 43,
    "cocomo": 230,
-   "commits": 33,
-   "sessions": 26,
-   "realHours": 7.8
+   "commits": 34,
+   "sessions": 27,
+   "realHours": 8
   },
   {
    "name": "mission-operator",
@@ -2396,6 +2432,18 @@
    "realHours": 0.5
   },
   {
+   "name": "2026-12-30-purple-pullup",
+   "created": "2026-12-31",
+   "pushed": "2027-01-01",
+   "files": 1,
+   "lines": 487,
+   "hours": 32,
+   "cocomo": 171,
+   "commits": 3,
+   "sessions": 2,
+   "realHours": 0.7
+  },
+  {
    "name": "2026-11-15-orange-keydecode",
    "created": "2026-11-16",
    "pushed": "2026-12-28",
@@ -2442,18 +2490,6 @@
    "commits": 3,
    "sessions": 3,
    "realHours": 0.8
-  },
-  {
-   "name": "2026-12-30-purple-pullup",
-   "created": "2026-12-31",
-   "pushed": "2026-12-31",
-   "files": 1,
-   "lines": 476,
-   "hours": 32,
-   "cocomo": 167,
-   "commits": 2,
-   "sessions": 1,
-   "realHours": 0.5
   },
   {
    "name": "2026-11-25-purple-turret-sight",
@@ -2554,7 +2590,7 @@
   {
    "name": "2026-12-31-orange-autodirector",
    "created": "2026-12-31",
-   "pushed": "2026-12-31",
+   "pushed": "2027-01-01",
    "files": 1,
    "lines": 440,
    "hours": 29,
@@ -2634,18 +2670,6 @@
    "commits": 3,
    "sessions": 3,
    "realHours": 0.8
-  },
-  {
-   "name": "2026-12-31-blue-phonepower",
-   "created": "2027-01-01",
-   "pushed": "2027-01-01",
-   "files": 4,
-   "lines": 419,
-   "hours": 28,
-   "cocomo": 146,
-   "commits": 5,
-   "sessions": 1,
-   "realHours": 0.6
   },
   {
    "name": "2026-12-26-green-downhill-skiing",
@@ -2756,22 +2780,22 @@
    "realHours": 0.6
   },
   {
-   "name": "gridmark",
-   "created": "2026-04-14",
-   "pushed": "2026-12-23",
-   "files": 1,
-   "lines": 392,
+   "name": "2026-12-27-orange-micarray",
+   "created": "2027-01-01",
+   "pushed": "2027-01-01",
+   "files": 3,
+   "lines": 393,
    "hours": 26,
-   "cocomo": 136,
+   "cocomo": 137,
    "commits": 1,
    "sessions": 1,
    "realHours": 0.3
   },
   {
-   "name": "2026-12-27-orange-micarray",
-   "created": "2027-01-01",
-   "pushed": "2027-01-01",
-   "files": 3,
+   "name": "gridmark",
+   "created": "2026-04-14",
+   "pushed": "2026-12-23",
+   "files": 1,
    "lines": 392,
    "hours": 26,
    "cocomo": 136,
@@ -2868,9 +2892,9 @@
    "created": "2026-12-15",
    "pushed": "2026-12-28",
    "files": 1,
-   "lines": 365,
+   "lines": 364,
    "hours": 24,
-   "cocomo": 127,
+   "cocomo": 126,
    "commits": 2,
    "sessions": 2,
    "realHours": 0.5
@@ -3022,7 +3046,7 @@
   {
    "name": "bpm-finder",
    "created": "2026-10-28",
-   "pushed": "2026-12-29",
+   "pushed": "2027-01-01",
    "files": 1,
    "lines": 325,
    "hours": 22,
@@ -3886,17 +3910,17 @@
  ],
  "months": {
   "2026-12": {
-   "commits": 1214,
-   "sessions": 179,
-   "realHours": 174.2,
+   "commits": 1219,
+   "sessions": 180,
+   "realHours": 175.2,
    "created": [
     "2026-12-17-blue-broadside",
     "2026-12-13-orange-shirts",
     "2026-12-17-orange-dickdeck",
     "2026-12-23-purple-pajamastanradio",
+    "2026-12-11-blue-glittermixer",
     "2026-12-20-orange-pajamastan-avionics",
     "2026-12-08-blue-phonemirror",
-    "2026-12-11-blue-glittermixer",
     "2026-12-18-blue-bluebelt",
     "2026-12-09-green-skyfreight",
     "2026-12-26-green-win98-scavenger",
@@ -3946,8 +3970,8 @@
     "2026-12-19-green-apartment-complex-simulator",
     "2026-12-30-purple-dry-cleaner",
     "2026-12-17-orange-battleship",
-    "2026-12-13-blue-snowball",
     "2026-12-30-purple-pullup",
+    "2026-12-13-blue-snowball",
     "2026-12-21-purple-legs-last",
     "2026-12-05-blue-patchwatch",
     "2026-12-09-blue-phonewall",
@@ -4006,16 +4030,16 @@
     "kat-chat",
     "2026-12-23-purple-pajamastanradio",
     "city-seek",
+    "2026-12-11-blue-glittermixer",
     "tanks-and-zombies",
     "field-twin",
-    "raineurysm",
     "2026-12-20-orange-pajamastan-avionics",
+    "raineurysm",
     "2026-12-08-blue-phonemirror",
-    "2026-12-11-blue-glittermixer",
     "2026-12-18-blue-bluebelt",
     "2026-12-09-green-skyfreight",
-    "pajamastan-space-administration",
     "mohave-wtf",
+    "pajamastan-space-administration",
     "2026-11-28-blue-trebuchet",
     "stompbox-lab",
     "2026-10-18-orange-testbed",
@@ -4046,6 +4070,7 @@
     "2026-12-06-blue-trailscope",
     "2026-12-11-orange-ghost-wall",
     "cross-venue-equivalence-engine",
+    "2026-12-31-blue-phonepower",
     "2026-12-26-green-binder",
     "2026-12-24-blue-coldsoup",
     "2026-12-10-green-muster",
@@ -4099,9 +4124,9 @@
     "2026-12-19-green-apartment-complex-simulator",
     "2026-12-30-purple-dry-cleaner",
     "2026-12-17-orange-battleship",
+    "2026-12-30-purple-pullup",
     "tickle-boxie",
     "2026-12-13-blue-snowball",
-    "2026-12-30-purple-pullup",
     "2026-12-21-purple-legs-last",
     "2026-12-05-blue-patchwatch",
     "2026-12-09-blue-phonewall",
@@ -4111,7 +4136,6 @@
     "2026-12-31-orange-autodirector",
     "2026-12-15-orange-zionstats",
     "2026-12-21-orange-monolith",
-    "2026-12-31-blue-phonepower",
     "2026-12-26-green-downhill-skiing",
     "67-press-proccessor",
     "2026-12-21-green-noodles",
@@ -4159,7 +4183,33 @@
     "topdown-pixeltown",
     "2026-12-18-green-human-beatbox"
    ],
-   "newLines": 102936
+   "newLines": 103316
+  },
+  "2027-01": {
+   "commits": 19,
+   "sessions": 3,
+   "realHours": 3.1,
+   "created": [
+    "2027-01-01-orange-gamefactory",
+    "2026-12-31-blue-blueplot",
+    "2026-12-31-blue-phonepower",
+    "2027-01-01-blue-teleprompter",
+    "2026-12-27-orange-micarray",
+    "2026-12-31-purple-phaistos-disc"
+   ],
+   "touched": [
+    "2026-12-13-orange-shirts",
+    "2026-11-25-blue-cliprig",
+    "2027-01-01-orange-gamefactory",
+    "2026-12-11-blue-glittermixer",
+    "2026-12-20-orange-pajamastan-avionics",
+    "2026-10-18-orange-testbed",
+    "2026-12-31-blue-phonepower",
+    "2027-01-01-blue-teleprompter",
+    "steward-repo",
+    "2026-12-30-purple-pullup"
+   ],
+   "newLines": 7646
   },
   "2026-11": {
    "commits": 1347,
@@ -4277,9 +4327,9 @@
     "downfree-foundry",
     "tilespinneratlas",
     "pajamastan-badge-tool",
+    "mohave-wtf",
     "pajamastan-space-administration",
     "smash-bender",
-    "mohave-wtf",
     "2026-11-26-orange-rocketbench",
     "2026-11-28-blue-trebuchet",
     "datacenter-osint",
@@ -4410,9 +4460,9 @@
     "coffee-autosim",
     "field-twin",
     "ordersim",
+    "mohave-wtf",
     "2026-10-22-orange-agent",
     "smash-bender",
-    "mohave-wtf",
     "datacenter-osint",
     "stompbox-lab",
     "hoofer-sync",
@@ -4500,9 +4550,9 @@
     "coffee-autosim",
     "field-twin",
     "ordersim",
+    "mohave-wtf",
     "2026-10-22-orange-agent",
     "smash-bender",
-    "mohave-wtf",
     "datacenter-osint",
     "stompbox-lab",
     "hoofer-sync",
@@ -4585,7 +4635,7 @@
     "pajamastan",
     "welcome-to-the-madness"
    ],
-   "newLines": 92184
+   "newLines": 92275
   },
   "2026-09": {
    "commits": 152,
@@ -4651,7 +4701,7 @@
     "mohave-browser",
     "stumbler"
    ],
-   "newLines": 29161
+   "newLines": 29234
   },
   "2026-04": {
    "commits": 29,
@@ -4755,19 +4805,6 @@
    ],
    "newLines": 3454
   },
-  "2027-01": {
-   "commits": 0,
-   "sessions": 0,
-   "realHours": 0,
-   "created": [
-    "2026-12-31-blue-blueplot",
-    "2026-12-31-blue-phonepower",
-    "2026-12-27-orange-micarray",
-    "2026-12-31-purple-phaistos-disc"
-   ],
-   "touched": [],
-   "newLines": 2367
-  },
   "2026-03": {
    "commits": 2,
    "sessions": 1,
@@ -4785,23 +4822,23 @@
  "fieldTwin": {
   "tickets": 3,
   "from": "2026-11-15",
-  "sessions": 408,
+  "sessions": 415,
   "onTicketHours": 13.6,
-  "offTicketHours": 259,
+  "offTicketHours": 262.5,
   "byHour": [
-   2.2,
-   3.5,
+   2.6,
+   4.1,
    4.1,
    2.2,
    1,
    0.4,
-   10,
+   10.3,
    4.9,
    10.2,
-   22.8,
-   18.8,
-   16.5,
-   18.5,
+   23.1,
+   19.8,
+   17.3,
+   18.6,
    19.6,
    19.2,
    16.1,
@@ -4811,8 +4848,8 @@
    18.4,
    16.3,
    11.7,
-   10.6,
-   6.9
+   10.7,
+   7.2
   ],
   "perRepo": {
    "RTSS": 1.3,
