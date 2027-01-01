@@ -1,11 +1,37 @@
 {
- "generated": "2027-01-01T07:19:01.986Z",
+ "generated": "2027-01-01T20:08:36.516Z",
  "channel": {
   "id": "UCbWw1OoOUf2i_p4p-YbD-pQ",
   "title": "Mohave Technology Group ",
-  "subscribers": 15
+  "subscribers": 16
  },
  "videos": [
+  {
+   "id": "MieMmrDBDGw",
+   "title": "I fired my radio station's drummer and hired a mouth",
+   "published": "2027-01-01T20:00:09Z",
+   "scheduled": null,
+   "privacy": "public",
+   "seconds": 68,
+   "views": 0,
+   "links": [
+    "mohave.wtf",
+    "stompbox-lab.vercel.app",
+    "sudosilo.github.io/2026-04-20-blue-dustdevil"
+   ]
+  },
+  {
+   "id": "N-KtapBbV1U",
+   "title": "Build Stories: a tiny handheld that rides on a game controller",
+   "published": "2027-01-01T17:00:28Z",
+   "scheduled": null,
+   "privacy": "public",
+   "seconds": 57,
+   "views": 3,
+   "links": [
+    "mohave.wtf"
+   ]
+  },
   {
    "id": "HPD0SiY2wzo",
    "title": "270 days of making apps, in numbers",
@@ -13,7 +39,7 @@
    "scheduled": null,
    "privacy": "public",
    "seconds": 186,
-   "views": 1,
+   "views": 5,
    "links": [
     "mohave.wtf"
    ]
@@ -25,7 +51,7 @@
    "scheduled": null,
    "privacy": "public",
    "seconds": 20,
-   "views": 64,
+   "views": 46,
    "links": [
     "sudosilo.github.io/2026-12-22-green-orange-sports-ball",
     "mohave.wtf"
@@ -38,7 +64,7 @@
    "scheduled": null,
    "privacy": "public",
    "seconds": 20,
-   "views": 17,
+   "views": 12,
    "links": [
     "rosetta-pone.vercel.app",
     "mohave.wtf"
@@ -51,7 +77,7 @@
    "scheduled": null,
    "privacy": "public",
    "seconds": 68,
-   "views": 2,
+   "views": 7,
    "links": [
     "stompbox-lab.vercel.app",
     "sudosilo.github.io/2026-04-20-blue-dustdevil",
@@ -65,7 +91,7 @@
    "scheduled": null,
    "privacy": "public",
    "seconds": 57,
-   "views": 38,
+   "views": 42,
    "links": [
     "mohave.wtf"
    ]
@@ -77,7 +103,7 @@
    "scheduled": null,
    "privacy": "public",
    "seconds": 20,
-   "views": 45,
+   "views": 46,
    "links": [
     "sudosilo.github.io/2026-12-11-orange-junglepedal",
     "mohave.wtf"
@@ -90,7 +116,7 @@
    "scheduled": null,
    "privacy": "public",
    "seconds": 20,
-   "views": 789,
+   "views": 808,
    "links": [
     "2026-11-22-orange-hubview.vercel.app",
     "mohave.wtf"
@@ -168,7 +194,7 @@
    "scheduled": null,
    "privacy": "public",
    "seconds": 20,
-   "views": 22,
+   "views": 24,
    "links": [
     "tile-topia.vercel.app",
     "mohave.wtf"
@@ -366,7 +392,7 @@
    "scheduled": null,
    "privacy": "public",
    "seconds": 148,
-   "views": 29,
+   "views": 30,
    "links": [
     "shitty-ass-trading.vercel.app"
    ]
@@ -504,7 +530,7 @@
    "scheduled": null,
    "privacy": "public",
    "seconds": 32,
-   "views": 415,
+   "views": 416,
    "links": []
   },
   {
