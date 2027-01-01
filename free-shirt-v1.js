@@ -6,9 +6,10 @@
   var SITE = "https://sudosilo.github.io/2026-12-13-orange-shirts/";
   var css = document.createElement("style");
   css.id = "free-shirt-v1";
-  css.textContent = ".free-shirt { margin-left: 8px; font-size: 12px; white-space: nowrap; }"
-    + ".free-shirt a { color: #ff66cc; border: 1px solid #ff66cc; border-radius: 4px; padding: 1px 6px; }"
-    + ".free-shirt a:hover, .free-shirt a:focus-visible { background: #ff66cc; color: black; outline: none; }";
+  /* ORANGE PHONE EDIT: shrunk to a tiny triangle like the host marks */
+  css.textContent = ".free-shirt { margin-left: 6px; font-size: .72em; white-space: nowrap; vertical-align: .12em; }"
+    + ".free-shirt a { color: #ff66cc; -webkit-text-fill-color: #ff66cc; text-decoration: none; opacity: .75; }"
+    + ".free-shirt a:hover, .free-shirt a:focus-visible { opacity: 1; outline: none; }";
   document.head.appendChild(css);
   function key(s) { return String(s || "").toLowerCase().replace(/[^a-z0-9]/g, ""); }
   var BY = null;
@@ -27,7 +28,7 @@
         l.href = SITE + "#" + encodeURIComponent(e.shirt);
         l.target = "_blank";
         l.rel = "noopener";
-        l.textContent = "free shirt";
+        l.textContent = String.fromCharCode(0x25b2);
         l.title = "Free shirt design that comes with " + e.game;
         l.setAttribute("aria-label", "Free shirt design that comes with " + e.game);
         s.appendChild(l);
