@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T20:00:13.592Z",
+ "generated": "2027-01-01T05:50:13.342Z",
  "channel": {
   "id": "UCbWw1OoOUf2i_p4p-YbD-pQ",
   "title": "Mohave Technology Group ",
@@ -7,13 +7,53 @@
  },
  "videos": [
   {
+   "id": "mJT9AZ2i038",
+   "title": "The lunch lady can dunk. Orange Sports Ball",
+   "published": "2027-01-01T03:00:20Z",
+   "scheduled": null,
+   "privacy": "public",
+   "seconds": 20,
+   "views": 60,
+   "links": [
+    "sudosilo.github.io/2026-12-22-green-orange-sports-ball",
+    "mohave.wtf"
+   ]
+  },
+  {
+   "id": "z0BfTvA5TRQ",
+   "title": "Text your boss in Sumerian. Rosetta Pone",
+   "published": "2027-01-01T00:00:10Z",
+   "scheduled": null,
+   "privacy": "public",
+   "seconds": 20,
+   "views": 17,
+   "links": [
+    "rosetta-pone.vercel.app",
+    "mohave.wtf"
+   ]
+  },
+  {
+   "id": "KrfZ_wJasZ0",
+   "title": "I made my radio station the band",
+   "published": "2026-12-31T20:00:29Z",
+   "scheduled": null,
+   "privacy": "public",
+   "seconds": 68,
+   "views": 2,
+   "links": [
+    "stompbox-lab.vercel.app",
+    "sudosilo.github.io/2026-04-20-blue-dustdevil",
+    "mohave.wtf"
+   ]
+  },
+  {
    "id": "dLckqajzenE",
    "title": "Build Stories: a headset with two orbs made of circuit boards",
    "published": "2026-12-31T17:00:33Z",
    "scheduled": null,
    "privacy": "public",
    "seconds": 57,
-   "views": 0,
+   "views": 38,
    "links": [
     "mohave.wtf"
    ]
@@ -38,7 +78,7 @@
    "scheduled": null,
    "privacy": "public",
    "seconds": 20,
-   "views": 746,
+   "views": 782,
    "links": [
     "2026-11-22-orange-hubview.vercel.app",
     "mohave.wtf"
@@ -220,7 +260,7 @@
    "scheduled": null,
    "privacy": "public",
    "seconds": 20,
-   "views": 105,
+   "views": 106,
    "links": [
     "sudosilo.github.io/2026-12-21-orange-floorscrubber",
     "mohave.wtf"
