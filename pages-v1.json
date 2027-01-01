@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T23:57:03.927Z",
+ "generated": "2027-01-01T05:51:34.202Z",
  "sites": [
   {
    "name": "2026-04-20-blue-dustdevil",
@@ -325,7 +325,7 @@
    "name": "2026-12-13-blue-snowball",
    "url": "sudosilo.github.io/2026-12-13-blue-snowball/snowball-v1.html",
    "repo": "sudosilo/2026-12-13-blue-snowball",
-   "pushed": "2026-12-31",
+   "pushed": "2027-01-01",
    "built": "",
    "source": "actions",
    "status": "404",
@@ -345,8 +345,8 @@
    "name": "2026-12-13-orange-shirts",
    "url": "sudosilo.github.io/2026-12-13-orange-shirts/",
    "repo": "sudosilo/2026-12-13-orange-shirts",
-   "pushed": "2026-12-31",
-   "built": "2026-12-31",
+   "pushed": "2027-01-01",
+   "built": "2027-01-01",
    "source": "main",
    "status": "built",
    "description": "A workshop for taking shirt designs from idea to print files and sellable packs."
@@ -365,8 +365,8 @@
    "name": "2026-12-15-orange-zionstats",
    "url": "sudosilo.github.io/2026-12-15-orange-zionstats/",
    "repo": "sudosilo/2026-12-15-orange-zionstats",
-   "pushed": "2026-12-31",
-   "built": "2026-12-31",
+   "pushed": "2027-01-01",
+   "built": "2027-01-01",
    "source": "main",
    "status": "built",
    "description": "A running stats page for a city built by AI agents, updated daily."
@@ -435,7 +435,7 @@
    "name": "2026-12-17-orange-dickdeck",
    "url": "sudosilo.github.io/2026-12-17-orange-dickdeck/",
    "repo": "sudosilo/2026-12-17-orange-dickdeck",
-   "pushed": "2026-12-31",
+   "pushed": "2027-01-01",
    "built": "",
    "source": "actions",
    "status": "404",
@@ -615,8 +615,8 @@
    "name": "2026-12-20-orange-pajamastan-avionics",
    "url": "sudosilo.github.io/2026-12-20-orange-pajamastan-avionics/",
    "repo": "sudosilo/2026-12-20-orange-pajamastan-avionics",
-   "pushed": "2026-12-22",
-   "built": "2026-12-22",
+   "pushed": "2027-01-01",
+   "built": "2027-01-01",
    "source": "main",
    "status": "built",
    "description": "A wind tunnel and flight simulator for model airplanes, with smoke, lift, drag and a desert airfield."
@@ -915,8 +915,8 @@
    "name": "2026-12-30-purple-dry-cleaner",
    "url": "sudosilo.github.io/2026-12-30-purple-dry-cleaner/",
    "repo": "sudosilo/2026-12-30-purple-dry-cleaner",
-   "pushed": "2026-12-31",
-   "built": "2026-12-31",
+   "pushed": "2027-01-01",
+   "built": "2027-01-01",
    "source": "main",
    "status": "built",
    "description": "A phone game about running the counter at a dry cleaning shop."
@@ -952,6 +952,26 @@
    "description": "A rental scam check for Clark County that helps renters confirm who owns a place before paying."
   },
   {
+   "name": "2026-12-31-blue-blueplot",
+   "url": "sudosilo.github.io/2026-12-31-blue-blueplot/",
+   "repo": "sudosilo/2026-12-31-blue-blueplot",
+   "pushed": "2027-01-01",
+   "built": "2027-01-01",
+   "source": "main",
+   "status": "built",
+   "description": ""
+  },
+  {
+   "name": "2026-12-31-blue-phonepower",
+   "url": "sudosilo.github.io/2026-12-31-blue-phonepower/",
+   "repo": "sudosilo/2026-12-31-blue-phonepower",
+   "pushed": "2027-01-01",
+   "built": "2027-01-01",
+   "source": "gh-pages",
+   "status": "built",
+   "description": ""
+  },
+  {
    "name": "2026-12-31-orange-autodirector",
    "url": "sudosilo.github.io/2026-12-31-orange-autodirector/",
    "repo": "sudosilo/2026-12-31-orange-autodirector",
@@ -967,6 +987,16 @@
    "repo": "sudosilo/2026-12-31-orange-specialtech",
    "pushed": "2026-12-31",
    "built": "2026-12-31",
+   "source": "main",
+   "status": "built",
+   "description": ""
+  },
+  {
+   "name": "2026-12-31-purple-phaistos-disc",
+   "url": "sudosilo.github.io/2026-12-31-purple-phaistos-disc/",
+   "repo": "sudosilo/2026-12-31-purple-phaistos-disc",
+   "pushed": "2027-01-01",
+   "built": "2027-01-01",
    "source": "main",
    "status": "built",
    "description": ""
