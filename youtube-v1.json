@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T06:50:13.385Z",
+ "generated": "2027-01-02T18:37:14.419Z",
  "channel": {
   "id": "UCbWw1OoOUf2i_p4p-YbD-pQ",
   "title": "Mohave Technology Group ",
@@ -7,13 +7,26 @@
  },
  "videos": [
   {
+   "id": "vq4KBoQu3ZA",
+   "title": "Build Stories: a concert stage that comes in blocks",
+   "published": "2027-01-02T17:00:07Z",
+   "scheduled": null,
+   "privacy": "public",
+   "seconds": 59,
+   "views": 2,
+   "links": [
+    "bloxx-three.vercel.app",
+    "mohave.wtf"
+   ]
+  },
+  {
    "id": "61qHQ2_z86c",
    "title": "One line of math did this. Bitfield Synth",
    "published": "2027-01-02T03:00:25Z",
    "scheduled": null,
    "privacy": "public",
    "seconds": 20,
-   "views": 32,
+   "views": 34,
    "links": [
     "sudosilo.github.io/bitfield-synth",
     "mohave.wtf"
@@ -26,7 +39,7 @@
    "scheduled": null,
    "privacy": "public",
    "seconds": 20,
-   "views": 4,
+   "views": 5,
    "links": [
     "sudosilo.github.io/2026-12-15-orange-plc3d",
     "mohave.wtf"
@@ -39,7 +52,7 @@
    "scheduled": null,
    "privacy": "public",
    "seconds": 68,
-   "views": 9,
+   "views": 27,
    "links": [
     "mohave.wtf",
     "stompbox-lab.vercel.app",
@@ -53,7 +66,7 @@
    "scheduled": null,
    "privacy": "public",
    "seconds": 57,
-   "views": 49,
+   "views": 80,
    "links": [
     "mohave.wtf"
    ]
@@ -90,7 +103,7 @@
    "scheduled": null,
    "privacy": "public",
    "seconds": 20,
-   "views": 12,
+   "views": 15,
    "links": [
     "rosetta-pone.vercel.app",
     "mohave.wtf"
@@ -155,7 +168,7 @@
    "scheduled": null,
    "privacy": "public",
    "seconds": 20,
-   "views": 1,
+   "views": 2,
    "links": [
     "edmia.vercel.app",
     "mohave.wtf"
