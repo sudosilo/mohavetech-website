@@ -1,97 +1,6 @@
 {
- "generated": "2027-01-02T07:30:30.405Z",
+ "generated": "2027-01-02T16:45:52.524Z",
  "sites": [
-  {
-   "name": "Boaty McBoat Game",
-   "domain": "sudosilo.itch.io/boaty-mcboat",
-   "kind": "site",
-   "store": "itch.io",
-   "lastDeploy": null
-  },
-  {
-   "name": "Full Meta Packet",
-   "domain": "sudosilo.itch.io/full-meta-packet",
-   "kind": "site",
-   "store": "itch.io",
-   "lastDeploy": null
-  },
-  {
-   "name": "Raineurysm",
-   "domain": "sudosilo.itch.io/raineurysm",
-   "kind": "site",
-   "store": "itch.io",
-   "lastDeploy": null
-  },
-  {
-   "name": "Floor Scrubber Simulator",
-   "domain": "sudosilo.itch.io/floor-scrubber",
-   "kind": "site",
-   "store": "itch.io",
-   "lastDeploy": null
-  },
-  {
-   "name": "FAIRING",
-   "domain": "sudosilo.itch.io/fairing",
-   "kind": "site",
-   "store": "itch.io",
-   "lastDeploy": null
-  },
-  {
-   "name": "Ascend",
-   "domain": "sudosilo.itch.io/ascend",
-   "kind": "site",
-   "store": "itch.io",
-   "lastDeploy": null
-  },
-  {
-   "name": "Tile-topia",
-   "domain": "sudosilo.itch.io/tile-topia",
-   "kind": "site",
-   "store": "itch.io",
-   "lastDeploy": null
-  },
-  {
-   "name": "Packet Baron",
-   "domain": "sudosilo.itch.io/packet-baron",
-   "kind": "site",
-   "store": "itch.io",
-   "lastDeploy": null
-  },
-  {
-   "name": "MobbyHill",
-   "domain": "sudosilo.itch.io/mobbyhill",
-   "kind": "site",
-   "store": "itch.io",
-   "lastDeploy": null
-  },
-  {
-   "name": "Sky Flow",
-   "domain": "sudosilo.itch.io/skyflow-orange",
-   "kind": "site",
-   "store": "itch.io",
-   "lastDeploy": null
-  },
-  {
-   "name": "Mill-ionaire",
-   "domain": "sudosilo.itch.io/mill-ionaire",
-   "kind": "site",
-   "store": "itch.io",
-   "lastDeploy": null
-  },
-  {
-   "name": "Gladhand Dockyard",
-   "domain": "sudosilo.itch.io/gladhand-dockyard",
-   "kind": "site",
-   "store": "itch.io",
-   "lastDeploy": null
-  },
-  {
-   "name": "EDMIA",
-   "domain": "sudosilo.itch.io/edmia",
-   "kind": "site",
-   "store": "itch.io",
-   "lastDeploy": null
-  },
   {
    "name": "Boaty McBoat Game, Funny Boat Driving and Racing Game, Browser Game Digital Download Zip, Plays on Phone or Desktop",
    "domain": "www.etsy.com/listing/4651736132/boaty-mcboat-game-funny-boat-driving-and",
@@ -356,6 +265,97 @@
    "domain": "silosurge.gumroad.com/l/qyote",
    "kind": "site",
    "store": "Gumroad",
+   "lastDeploy": null
+  },
+  {
+   "name": "Boaty McBoat Game",
+   "domain": "sudosilo.itch.io/boaty-mcboat",
+   "kind": "site",
+   "store": "itch.io",
+   "lastDeploy": null
+  },
+  {
+   "name": "Full Meta Packet",
+   "domain": "sudosilo.itch.io/full-meta-packet",
+   "kind": "site",
+   "store": "itch.io",
+   "lastDeploy": null
+  },
+  {
+   "name": "Raineurysm",
+   "domain": "sudosilo.itch.io/raineurysm",
+   "kind": "site",
+   "store": "itch.io",
+   "lastDeploy": null
+  },
+  {
+   "name": "Floor Scrubber Simulator",
+   "domain": "sudosilo.itch.io/floor-scrubber",
+   "kind": "site",
+   "store": "itch.io",
+   "lastDeploy": null
+  },
+  {
+   "name": "FAIRING",
+   "domain": "sudosilo.itch.io/fairing",
+   "kind": "site",
+   "store": "itch.io",
+   "lastDeploy": null
+  },
+  {
+   "name": "Ascend",
+   "domain": "sudosilo.itch.io/ascend",
+   "kind": "site",
+   "store": "itch.io",
+   "lastDeploy": null
+  },
+  {
+   "name": "Tile-topia",
+   "domain": "sudosilo.itch.io/tile-topia",
+   "kind": "site",
+   "store": "itch.io",
+   "lastDeploy": null
+  },
+  {
+   "name": "Packet Baron",
+   "domain": "sudosilo.itch.io/packet-baron",
+   "kind": "site",
+   "store": "itch.io",
+   "lastDeploy": null
+  },
+  {
+   "name": "MobbyHill",
+   "domain": "sudosilo.itch.io/mobbyhill",
+   "kind": "site",
+   "store": "itch.io",
+   "lastDeploy": null
+  },
+  {
+   "name": "Sky Flow",
+   "domain": "sudosilo.itch.io/skyflow-orange",
+   "kind": "site",
+   "store": "itch.io",
+   "lastDeploy": null
+  },
+  {
+   "name": "Mill-ionaire",
+   "domain": "sudosilo.itch.io/mill-ionaire",
+   "kind": "site",
+   "store": "itch.io",
+   "lastDeploy": null
+  },
+  {
+   "name": "Gladhand Dockyard",
+   "domain": "sudosilo.itch.io/gladhand-dockyard",
+   "kind": "site",
+   "store": "itch.io",
+   "lastDeploy": null
+  },
+  {
+   "name": "EDMIA",
+   "domain": "sudosilo.itch.io/edmia",
+   "kind": "site",
+   "store": "itch.io",
    "lastDeploy": null
   }
  ]
