@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T07:01:09.046Z",
+ "generated": "2027-01-02T16:33:19.842Z",
  "sites": [
   {
    "name": "2026-12-03-blue-printscout-backend",
@@ -227,7 +227,7 @@
    "domain": "fieldtwin-api-production.up.railway.app",
    "kind": "api",
    "code": 200,
-   "status": "SUCCESS",
+   "status": "SLEEPING",
    "lastDeploy": "2026-11-16",
    "repo": null,
    "sleeping": true
@@ -293,7 +293,7 @@
    "domain": "qsr-tracker-backend-production.up.railway.app",
    "kind": "api",
    "code": 200,
-   "status": "SUCCESS",
+   "status": "SLEEPING",
    "lastDeploy": "2026-12-22",
    "repo": "sudosilo/qsr-tracker-backend",
    "sleeping": true
