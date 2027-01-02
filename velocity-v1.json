@@ -1,11 +1,11 @@
 {
- "generated": "2027-01-01T20:32:07.044Z",
+ "generated": "2027-01-02T18:49:21.927Z",
  "start": "2026-04-05",
  "linesPerHour": 15,
  "hoursPerPersonMonth": 152,
  "sessionGapMinutes": 45,
- "realHours": 625,
- "sessions": 639,
+ "realHours": 628.3,
+ "sessions": 644,
  "repos": [
   {
    "name": "2026-12-17-blue-broadside",
@@ -46,19 +46,19 @@
   {
    "name": "2026-11-25-blue-cliprig",
    "created": "2026-11-25",
-   "pushed": "2027-01-01",
+   "pushed": "2027-01-02",
    "files": 73,
    "lines": 9128,
    "hours": 609,
    "cocomo": 3719,
-   "commits": 182,
-   "sessions": 37,
-   "realHours": 17.3
+   "commits": 185,
+   "sessions": 38,
+   "realHours": 17.5
   },
   {
    "name": "mohavetech-website",
    "created": "2026-09-05",
-   "pushed": "2027-01-01",
+   "pushed": "2027-01-02",
    "files": 111,
    "lines": 6866,
    "hours": 458,
@@ -154,7 +154,7 @@
   {
    "name": "2027-01-01-orange-gamefactory",
    "created": "2027-01-01",
-   "pushed": "2027-01-01",
+   "pushed": "2027-01-02",
    "files": 1,
    "lines": 3942,
    "hours": 263,
@@ -202,7 +202,7 @@
   {
    "name": "itchy-troll",
    "created": "2026-10-21",
-   "pushed": "2027-01-01",
+   "pushed": "2027-01-02",
    "files": 15,
    "lines": 3523,
    "hours": 235,
@@ -382,7 +382,7 @@
   {
    "name": "2026-12-20-orange-pajamastan-avionics",
    "created": "2026-12-21",
-   "pushed": "2027-01-01",
+   "pushed": "2027-01-02",
    "files": 9,
    "lines": 2287,
    "hours": 152,
@@ -476,6 +476,18 @@
    "realHours": 0.5
   },
   {
+   "name": "mohave-wtf",
+   "created": "2026-10-17",
+   "pushed": "2027-01-02",
+   "files": 2,
+   "lines": 2079,
+   "hours": 139,
+   "cocomo": 787,
+   "commits": 9,
+   "sessions": 5,
+   "realHours": 2.7
+  },
+  {
    "name": "downfree-foundry",
    "created": "2026-11-07",
    "pushed": "2026-12-23",
@@ -510,18 +522,6 @@
    "commits": 14,
    "sessions": 4,
    "realHours": 2.6
-  },
-  {
-   "name": "mohave-wtf",
-   "created": "2026-10-17",
-   "pushed": "2027-01-01",
-   "files": 2,
-   "lines": 2003,
-   "hours": 134,
-   "cocomo": 757,
-   "commits": 9,
-   "sessions": 5,
-   "realHours": 2.7
   },
   {
    "name": "pajamastan-space-administration",
@@ -634,14 +634,14 @@
   {
    "name": "2026-10-18-orange-testbed",
    "created": "2026-10-19",
-   "pushed": "2027-01-01",
+   "pushed": "2027-01-02",
    "files": 21,
    "lines": 1828,
    "hours": 122,
    "cocomo": 687,
-   "commits": 296,
-   "sessions": 209,
-   "realHours": 67
+   "commits": 299,
+   "sessions": 211,
+   "realHours": 68
   },
   {
    "name": "2026-12-26-green-win98-scavenger",
@@ -896,6 +896,18 @@
    "realHours": 3.9
   },
   {
+   "name": "2026-12-31-blue-phonepower",
+   "created": "2027-01-01",
+   "pushed": "2027-01-02",
+   "files": 16,
+   "lines": 1305,
+   "hours": 87,
+   "cocomo": 482,
+   "commits": 7,
+   "sessions": 3,
+   "realHours": 1.1
+  },
+  {
    "name": "flipcount-game",
    "created": "2026-11-09",
    "pushed": "2026-12-23",
@@ -910,7 +922,7 @@
   {
    "name": "blue-agent",
    "created": "2026-10-19",
-   "pushed": "2027-01-01",
+   "pushed": "2027-01-02",
    "files": 22,
    "lines": 1294,
    "hours": 86,
@@ -946,14 +958,14 @@
   {
    "name": "beewars",
    "created": "2026-11-18",
-   "pushed": "2026-12-29",
+   "pushed": "2027-01-02",
    "files": 1,
    "lines": 1257,
    "hours": 84,
    "cocomo": 464,
-   "commits": 2,
-   "sessions": 2,
-   "realHours": 0.5
+   "commits": 3,
+   "sessions": 3,
+   "realHours": 0.8
   },
   {
    "name": "2026-11-26-green-ghostwing",
@@ -978,6 +990,18 @@
    "commits": 6,
    "sessions": 4,
    "realHours": 1.3
+  },
+  {
+   "name": "2027-01-01-blue-meshtastic",
+   "created": "2027-01-02",
+   "pushed": "2027-01-02",
+   "files": 7,
+   "lines": 1199,
+   "hours": 80,
+   "cocomo": 441,
+   "commits": 2,
+   "sessions": 1,
+   "realHours": 0.5
   },
   {
    "name": "skwiggle-v105",
@@ -1160,21 +1184,9 @@
    "realHours": 1.1
   },
   {
-   "name": "2026-12-31-blue-phonepower",
-   "created": "2027-01-01",
-   "pushed": "2027-01-01",
-   "files": 12,
-   "lines": 1024,
-   "hours": 68,
-   "cocomo": 374,
-   "commits": 6,
-   "sessions": 2,
-   "realHours": 0.8
-  },
-  {
    "name": "2026-12-26-green-binder",
    "created": "2026-12-27",
-   "pushed": "2027-01-01",
+   "pushed": "2027-01-02",
    "files": 1,
    "lines": 1003,
    "hours": 67,
@@ -1390,7 +1402,7 @@
   {
    "name": "control-troll",
    "created": "2026-10-12",
-   "pushed": "2027-01-01",
+   "pushed": "2027-01-02",
    "files": 9,
    "lines": 878,
    "hours": 59,
@@ -1604,6 +1616,18 @@
    "realHours": 1.1
   },
   {
+   "name": "2027-01-01-blue-moonzip",
+   "created": "2027-01-01",
+   "pushed": "2027-01-02",
+   "files": 1,
+   "lines": 778,
+   "hours": 52,
+   "cocomo": 280,
+   "commits": 1,
+   "sessions": 1,
+   "realHours": 0.3
+  },
+  {
    "name": "2026-11-28-orange-balloondrop",
    "created": "2026-11-29",
    "pushed": "2026-12-29",
@@ -1738,7 +1762,7 @@
   {
    "name": "2027-01-01-blue-teleprompter",
    "created": "2027-01-01",
-   "pushed": "2027-01-01",
+   "pushed": "2027-01-02",
    "files": 6,
    "lines": 731,
    "hours": 49,
@@ -1978,14 +2002,14 @@
   {
    "name": "steward-repo",
    "created": "2026-10-19",
-   "pushed": "2027-01-01",
+   "pushed": "2027-01-02",
    "files": 4,
    "lines": 644,
    "hours": 43,
    "cocomo": 230,
-   "commits": 34,
-   "sessions": 27,
-   "realHours": 8
+   "commits": 35,
+   "sessions": 28,
+   "realHours": 8.3
   },
   {
    "name": "mission-operator",
@@ -2386,7 +2410,7 @@
   {
    "name": "2026-12-19-green-apartment-complex-simulator",
    "created": "2026-12-19",
-   "pushed": "2026-12-27",
+   "pushed": "2027-01-02",
    "files": 3,
    "lines": 513,
    "hours": 34,
@@ -2470,7 +2494,7 @@
   {
    "name": "2026-12-13-blue-snowball",
    "created": "2026-12-13",
-   "pushed": "2027-01-01",
+   "pushed": "2027-01-02",
    "files": 2,
    "lines": 479,
    "hours": 32,
@@ -2482,7 +2506,7 @@
   {
    "name": "heckle-troll",
    "created": "2026-10-15",
-   "pushed": "2027-01-01",
+   "pushed": "2027-01-02",
    "files": 3,
    "lines": 478,
    "hours": 32,
@@ -2526,6 +2550,18 @@
    "commits": 3,
    "sessions": 2,
    "realHours": 0.6
+  },
+  {
+   "name": "2027-01-01-blue-snakeskins",
+   "created": "2027-01-01",
+   "pushed": "2027-01-02",
+   "files": 1,
+   "lines": 466,
+   "hours": 31,
+   "cocomo": 164,
+   "commits": 1,
+   "sessions": 1,
+   "realHours": 0.3
   },
   {
    "name": "2026-12-05-blue-patchwatch",
@@ -2650,14 +2686,14 @@
   {
    "name": "2026-12-15-orange-zionstats",
    "created": "2026-12-16",
-   "pushed": "2027-01-01",
+   "pushed": "2027-01-02",
    "files": 5,
    "lines": 422,
    "hours": 28,
    "cocomo": 147,
-   "commits": 18,
-   "sessions": 18,
-   "realHours": 4.5
+   "commits": 19,
+   "sessions": 19,
+   "realHours": 4.8
   },
   {
    "name": "2026-12-21-orange-monolith",
@@ -2670,6 +2706,18 @@
    "commits": 3,
    "sessions": 3,
    "realHours": 0.8
+  },
+  {
+   "name": "2026-12-31-green-helicopter",
+   "created": "2027-01-01",
+   "pushed": "2027-01-02",
+   "files": 5,
+   "lines": 421,
+   "hours": 28,
+   "cocomo": 147,
+   "commits": 2,
+   "sessions": 1,
+   "realHours": 0.3
   },
   {
    "name": "2026-12-26-green-downhill-skiing",
@@ -2710,7 +2758,7 @@
   {
    "name": "2026-12-24-orange-irrigation",
    "created": "2026-12-25",
-   "pushed": "2026-12-28",
+   "pushed": "2027-01-02",
    "files": 1,
    "lines": 403,
    "hours": 27,
@@ -2826,6 +2874,18 @@
    "commits": 13,
    "sessions": 6,
    "realHours": 3
+  },
+  {
+   "name": "2027-01-01-blue-aerosim",
+   "created": "2027-01-02",
+   "pushed": "2027-01-02",
+   "files": 1,
+   "lines": 382,
+   "hours": 25,
+   "cocomo": 133,
+   "commits": 1,
+   "sessions": 1,
+   "realHours": 0.3
   },
   {
    "name": "scope-listener",
@@ -4057,6 +4117,7 @@
     "2026-12-20-blue-keyloop",
     "2026-12-11-orange-fingerlift",
     "2026-12-11-orange-orehauler",
+    "2026-12-31-blue-phonepower",
     "blue-agent",
     "beewars",
     "2026-11-26-green-ghostwing",
@@ -4070,7 +4131,6 @@
     "2026-12-06-blue-trailscope",
     "2026-12-11-orange-ghost-wall",
     "cross-venue-equivalence-engine",
-    "2026-12-31-blue-phonepower",
     "2026-12-26-green-binder",
     "2026-12-24-blue-coldsoup",
     "2026-12-10-green-muster",
@@ -4186,15 +4246,20 @@
    "newLines": 103316
   },
   "2027-01": {
-   "commits": 19,
-   "sessions": 3,
-   "realHours": 3.1,
+   "commits": 36,
+   "sessions": 8,
+   "realHours": 6.5,
    "created": [
     "2027-01-01-orange-gamefactory",
-    "2026-12-31-blue-blueplot",
     "2026-12-31-blue-phonepower",
+    "2027-01-01-blue-meshtastic",
+    "2026-12-31-blue-blueplot",
+    "2027-01-01-blue-moonzip",
     "2027-01-01-blue-teleprompter",
+    "2027-01-01-blue-snakeskins",
+    "2026-12-31-green-helicopter",
     "2026-12-27-orange-micarray",
+    "2027-01-01-blue-aerosim",
     "2026-12-31-purple-phaistos-disc"
    ],
    "touched": [
@@ -4205,11 +4270,18 @@
     "2026-12-20-orange-pajamastan-avionics",
     "2026-10-18-orange-testbed",
     "2026-12-31-blue-phonepower",
+    "beewars",
+    "2027-01-01-blue-meshtastic",
+    "2027-01-01-blue-moonzip",
     "2027-01-01-blue-teleprompter",
     "steward-repo",
-    "2026-12-30-purple-pullup"
+    "2026-12-30-purple-pullup",
+    "2027-01-01-blue-snakeskins",
+    "2026-12-15-orange-zionstats",
+    "2026-12-31-green-helicopter",
+    "2027-01-01-blue-aerosim"
    ],
-   "newLines": 7646
+   "newLines": 11173
   },
   "2026-11": {
    "commits": 1347,
@@ -4324,10 +4396,10 @@
     "raineurysm",
     "ordersim",
     "2026-11-24-blue-estate-dossier",
+    "mohave-wtf",
     "downfree-foundry",
     "tilespinneratlas",
     "pajamastan-badge-tool",
-    "mohave-wtf",
     "pajamastan-space-administration",
     "smash-bender",
     "2026-11-26-orange-rocketbench",
@@ -4635,7 +4707,7 @@
     "pajamastan",
     "welcome-to-the-madness"
    ],
-   "newLines": 92275
+   "newLines": 92351
   },
   "2026-09": {
    "commits": 152,
@@ -4822,9 +4894,9 @@
  "fieldTwin": {
   "tickets": 3,
   "from": "2026-11-15",
-  "sessions": 415,
+  "sessions": 421,
   "onTicketHours": 13.6,
-  "offTicketHours": 262.5,
+  "offTicketHours": 265.4,
   "byHour": [
    2.6,
    4.1,
@@ -4832,21 +4904,21 @@
    2.2,
    1,
    0.4,
-   10.3,
+   10.5,
    4.9,
    10.2,
-   23.1,
-   19.8,
+   23.3,
+   20.4,
    17.3,
    18.6,
    19.6,
-   19.2,
+   19.5,
    16.1,
-   15.3,
-   17,
-   16.7,
+   15.9,
+   17.6,
+   16.9,
    18.4,
-   16.3,
+   16.6,
    11.7,
    10.7,
    7.2
