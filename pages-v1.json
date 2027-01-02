@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T07:17:17.763Z",
+ "generated": "2027-01-02T16:41:50.463Z",
  "sites": [
   {
    "name": "2026-04-20-blue-dustdevil",
@@ -515,8 +515,8 @@
    "name": "2026-12-19-green-apartment-complex-simulator",
    "url": "sudosilo.github.io/2026-12-19-green-apartment-complex-simulator/",
    "repo": "sudosilo/2026-12-19-green-apartment-complex-simulator",
-   "pushed": "2026-12-27",
-   "built": "2026-12-27",
+   "pushed": "2027-01-02",
+   "built": "2027-01-02",
    "source": "main",
    "status": "built",
    "description": "A tycoon game about buying land, building apartments and setting rents."
@@ -615,7 +615,7 @@
    "name": "2026-12-20-orange-pajamastan-avionics",
    "url": "sudosilo.github.io/2026-12-20-orange-pajamastan-avionics/",
    "repo": "sudosilo/2026-12-20-orange-pajamastan-avionics",
-   "pushed": "2027-01-01",
+   "pushed": "2027-01-02",
    "built": "2027-01-01",
    "source": "main",
    "status": "built",
@@ -775,8 +775,8 @@
    "name": "2026-12-24-orange-irrigation",
    "url": "sudosilo.github.io/2026-12-24-orange-irrigation/",
    "repo": "sudosilo/2026-12-24-orange-irrigation",
-   "pushed": "2026-12-28",
-   "built": "2026-12-28",
+   "pushed": "2027-01-02",
+   "built": "2027-01-02",
    "source": "main",
    "status": "built",
    "description": "A driving and building game where you lay out sprinklers to save a neighbor's lawn."
@@ -805,8 +805,8 @@
    "name": "2026-12-26-green-binder",
    "url": "sudosilo.github.io/2026-12-26-green-binder/",
    "repo": "sudosilo/2026-12-26-green-binder",
-   "pushed": "2027-01-01",
-   "built": "2027-01-01",
+   "pushed": "2027-01-02",
+   "built": "2027-01-02",
    "source": "main",
    "status": "built",
    "description": "A verse writing tool that turns words into painted blocks, with rhyme tools and rap battles."
@@ -985,11 +985,11 @@
    "name": "2026-12-31-green-helicopter",
    "url": "sudosilo.github.io/2026-12-31-green-helicopter/",
    "repo": "sudosilo/2026-12-31-green-helicopter",
-   "pushed": "2027-01-01",
-   "built": "2027-01-01",
+   "pushed": "2027-01-02",
+   "built": "2027-01-02",
    "source": "main",
    "status": "built",
-   "description": ""
+   "description": "A phone helicopter simulator for practicing hovering, landings and engine failures"
   },
   {
    "name": "2026-12-31-orange-autodirector",
@@ -1029,47 +1029,47 @@
    "built": "2027-01-02",
    "source": "main",
    "status": "built",
-   "description": ""
+   "description": "A learning game about placing radio nodes so messages hop across a map"
   },
   {
    "name": "2027-01-01-blue-moonzip",
    "url": "sudosilo.github.io/2027-01-01-blue-moonzip/",
    "repo": "sudosilo/2027-01-01-blue-moonzip",
-   "pushed": "2027-01-01",
-   "built": "2027-01-01",
+   "pushed": "2027-01-02",
+   "built": "2027-01-02",
    "source": "main",
    "status": "built",
-   "description": ""
+   "description": "A phone game about running a lunar zipline and catching falling tourists"
   },
   {
    "name": "2027-01-01-blue-snakeskins",
    "url": "sudosilo.github.io/2027-01-01-blue-snakeskins/",
    "repo": "sudosilo/2027-01-01-blue-snakeskins",
-   "pushed": "2027-01-01",
-   "built": "2027-01-01",
+   "pushed": "2027-01-02",
+   "built": "2027-01-02",
    "source": "main",
    "status": "built",
-   "description": ""
+   "description": "A snake game for phones where you pick your own skin and color"
   },
   {
    "name": "2027-01-01-blue-teleprompter",
    "url": "sudosilo.github.io/2027-01-01-blue-teleprompter/",
    "repo": "sudosilo/2027-01-01-blue-teleprompter",
-   "pushed": "2027-01-01",
-   "built": "2027-01-01",
+   "pushed": "2027-01-02",
+   "built": "2027-01-02",
    "source": "main",
    "status": "built",
-   "description": ""
+   "description": "A phone teleprompter with front camera recording and a script editor"
   },
   {
    "name": "2027-01-01-orange-gamefactory",
    "url": "sudosilo.github.io/2027-01-01-orange-gamefactory/",
    "repo": "sudosilo/2027-01-01-orange-gamefactory",
-   "pushed": "2027-01-01",
-   "built": "2027-01-01",
+   "pushed": "2027-01-02",
+   "built": "2027-01-02",
    "source": "main",
    "status": "built",
-   "description": ""
+   "description": "A phone game maker: pick a kind of game, choose a look, and play it"
   },
   {
    "name": "67-press-proccessor",
@@ -1108,7 +1108,7 @@
    "pushed": "2027-01-02",
    "built": "2027-01-02",
    "source": "main",
-   "status": "building",
+   "status": "errored",
    "description": "A territory control game where two bee colonies compete for pollen and land."
   },
   {
