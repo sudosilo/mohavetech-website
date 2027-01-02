@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T17:48:42.309Z",
+ "generated": "2027-01-02T00:18:45.380Z",
  "sites": [
   {
    "name": "2026-04-20-blue-dustdevil",
@@ -982,6 +982,16 @@
    "description": "A prototype that turns old phones into a fleet and shows their combined speed on a live meter."
   },
   {
+   "name": "2026-12-31-green-helicopter",
+   "url": "sudosilo.github.io/2026-12-31-green-helicopter/",
+   "repo": "sudosilo/2026-12-31-green-helicopter",
+   "pushed": "2027-01-01",
+   "built": "2027-01-01",
+   "source": "main",
+   "status": "built",
+   "description": ""
+  },
+  {
    "name": "2026-12-31-orange-autodirector",
    "url": "sudosilo.github.io/2026-12-31-orange-autodirector/",
    "repo": "sudosilo/2026-12-31-orange-autodirector",
@@ -1010,6 +1020,36 @@
    "source": "main",
    "status": "built",
    "description": "A workbench for exploring the Phaistos Disc, with photo views, theories, and a video."
+  },
+  {
+   "name": "2027-01-01-blue-meshtastic",
+   "url": "sudosilo.github.io/2027-01-01-blue-meshtastic/",
+   "repo": "sudosilo/2027-01-01-blue-meshtastic",
+   "pushed": "2027-01-02",
+   "built": "2027-01-02",
+   "source": "main",
+   "status": "built",
+   "description": ""
+  },
+  {
+   "name": "2027-01-01-blue-moonzip",
+   "url": "sudosilo.github.io/2027-01-01-blue-moonzip/",
+   "repo": "sudosilo/2027-01-01-blue-moonzip",
+   "pushed": "2027-01-01",
+   "built": "2027-01-01",
+   "source": "main",
+   "status": "built",
+   "description": ""
+  },
+  {
+   "name": "2027-01-01-blue-snakeskins",
+   "url": "sudosilo.github.io/2027-01-01-blue-snakeskins/",
+   "repo": "sudosilo/2027-01-01-blue-snakeskins",
+   "pushed": "2027-01-01",
+   "built": "2027-01-01",
+   "source": "main",
+   "status": "built",
+   "description": ""
   },
   {
    "name": "2027-01-01-blue-teleprompter",
@@ -1145,8 +1185,8 @@
    "name": "stackloom-meta",
    "url": "sudosilo.github.io/stackloom-meta/",
    "repo": "sudosilo/stackloom-meta",
-   "pushed": "2026-12-30",
-   "built": "2026-12-30",
+   "pushed": "2027-01-01",
+   "built": "2027-01-01",
    "source": "main",
    "status": "built",
    "description": "A studio game with orders, terminals, agents, developers, and offices."
